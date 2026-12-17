@@ -1,0 +1,19 @@
+{"lines": [
+ {"id": "intro",    "char": "shower",      "text": "Brr! It's freezing! Time for a long, hot shower!", "gap": 0.3},
+ {"id": "cosy",     "char": "cells",       "text": "Ooh, toasty!", "gap": 0.25},
+ {"id": "maxheat",  "char": "shower",      "text": "Twenty minutes! Max heat! Steam everywhere!", "gap": 1.1},
+ {"id": "oils",     "char": "cells",       "text": "Wait! It's washing away our oils! We're drying out!", "gap": 0.25},
+ {"id": "wet",      "char": "shower",      "text": "Nonsense. Water is wet. Wet means moisture!", "gap": 0.35},
+ {"id": "towel_in", "char": "towel",       "text": "Hot water strips her skin's natural oils. That's why she's flaky.", "gap": 0.3},
+ {"id": "pat",      "char": "towel",       "text": "And pat with me. Don't scrub like you're sanding a door.", "gap": 0.3},
+ {"id": "patpat",   "char": "cells",       "text": "Pat, pat, pat. Ooh, that's nicer.", "gap": 0.35},
+ {"id": "moist_in", "char": "moisturiser", "text": "Moisturiser here! Straight after drying, while the skin's still a bit damp.", "gap": 0.25},
+ {"id": "seal",     "char": "moisturiser", "text": "I help seal the water in.", "gap": 0.9},
+ {"id": "soft",     "char": "cells",       "text": "Aah. Soft again!", "gap": 1.0},
+ {"id": "remember", "char": "moisturiser", "text": "So remember.", "gap": 0.3},
+ {"id": "rule1",    "char": "moisturiser", "text": "Long, hot showers dry your skin.", "gap": 0.35},
+ {"id": "rule2",    "char": "moisturiser", "text": "Keep it short and warm. Five to ten minutes.", "gap": 0.35},
+ {"id": "rule3",    "char": "moisturiser", "text": "Pat dry. Don't rub.", "gap": 0.35},
+ {"id": "rule4",    "char": "moisturiser", "text": "And moisturise straight after.", "gap": 0.45},
+ {"id": "outro",    "char": "shower",      "text": "Five minutes? I'm barely warmed up!", "gap": 1.2}
+]}

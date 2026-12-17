@@ -1,0 +1,138 @@
+[
+ {
+  "i": 0,
+  "char": "shower",
+  "text": "Brr! It's freezing! Time for a long, hot shower!",
+  "start": 0.25,
+  "end": 2.848,
+  "file": "00_shower.wav"
+ },
+ {
+  "i": 1,
+  "char": "cells",
+  "text": "Ooh, toasty!",
+  "start": 3.148,
+  "end": 4.059,
+  "file": "01_cells.wav"
+ },
+ {
+  "i": 2,
+  "char": "shower",
+  "text": "Twenty minutes! Max heat! Steam everywhere!",
+  "start": 4.309,
+  "end": 6.169,
+  "file": "02_shower.wav"
+ },
+ {
+  "i": 3,
+  "char": "cells",
+  "text": "Wait! It's washing away our oils! We're drying out!",
+  "start": 7.269,
+  "end": 9.599,
+  "file": "03_cells.wav"
+ },
+ {
+  "i": 4,
+  "char": "shower",
+  "text": "Nonsense. Water is wet. Wet means moisture!",
+  "start": 9.849,
+  "end": 11.974,
+  "file": "04_shower.wav"
+ },
+ {
+  "i": 5,
+  "char": "towel",
+  "text": "Hot water strips her skin's natural oils. That's why she's flaky.",
+  "start": 12.324,
+  "end": 16.944,
+  "file": "05_towel.wav"
+ },
+ {
+  "i": 6,
+  "char": "towel",
+  "text": "And pat with me. Don't scrub like you're sanding a door.",
+  "start": 17.244,
+  "end": 20.637,
+  "file": "06_towel.wav"
+ },
+ {
+  "i": 7,
+  "char": "cells",
+  "text": "Pat, pat, pat. Ooh, that's nicer.",
+  "start": 20.937,
+  "end": 22.658,
+  "file": "07_cells.wav"
+ },
+ {
+  "i": 8,
+  "char": "moisturiser",
+  "text": "Moisturiser here! Straight after drying, while the skin's still a bit damp.",
+  "start": 23.008,
+  "end": 27.006,
+  "file": "08_moisturiser.wav"
+ },
+ {
+  "i": 9,
+  "char": "moisturiser",
+  "text": "I help seal the water in.",
+  "start": 27.256,
+  "end": 28.861,
+  "file": "09_moisturiser.wav"
+ },
+ {
+  "i": 10,
+  "char": "cells",
+  "text": "Aah. Soft again!",
+  "start": 29.761,
+  "end": 30.838,
+  "file": "10_cells.wav"
+ },
+ {
+  "i": 11,
+  "char": "moisturiser",
+  "text": "So remember.",
+  "start": 31.838,
+  "end": 32.872,
+  "file": "11_moisturiser.wav"
+ },
+ {
+  "i": 12,
+  "char": "moisturiser",
+  "text": "Long, hot showers dry your skin.",
+  "start": 33.172,
+  "end": 35.14,
+  "file": "12_moisturiser.wav"
+ },
+ {
+  "i": 13,
+  "char": "moisturiser",
+  "text": "Keep it short and warm. Five to ten minutes.",
+  "start": 35.49,
+  "end": 38.096,
+  "file": "13_moisturiser.wav"
+ },
+ {
+  "i": 14,
+  "char": "moisturiser",
+  "text": "Pat dry. Don't rub.",
+  "start": 38.446,
+  "end": 39.884,
+  "file": "14_moisturiser.wav"
+ },
+ {
+  "i": 15,
+  "char": "moisturiser",
+  "text": "And moisturise straight after.",
+  "start": 40.234,
+  "end": 41.986,
+  "file": "15_moisturiser.wav"
+ },
+ {
+  "i": 16,
+  "char": "shower",
+  "text": "Five minutes? I'm barely warmed up!",
+  "start": 42.436,
+  "end": 43.962,
+  "file": "16_shower.wav"
+ }
+]

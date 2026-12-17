@@ -19,6 +19,10 @@ CAST = {
     "cells":      {"voice": "af_nova",    "lang": "en-us", "speed": 1.20, "pitch": 2.0,  "gain": 0.0,
                    "formant": "preserved"},
     "patch":      {"voice": "bf_emma",    "lang": "en-gb", "speed": 0.97, "pitch": 0.0,  "gain": 0.0},
+    # episode 002
+    "shower":     {"voice": "am_puck",    "lang": "en-us", "speed": 1.14, "pitch": 0.5,  "gain": 2.0},
+    "towel":      {"voice": "am_michael", "lang": "en-us", "speed": 0.90, "pitch": -2.5, "gain": 0.0},
+    "moisturiser":{"voice": "bf_emma",    "lang": "en-gb", "speed": 0.97, "pitch": 0.0,  "gain": 0.0},
 }
 
 # British cast (select with VOICE_CAST=uk)

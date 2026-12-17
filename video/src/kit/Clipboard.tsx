@@ -12,8 +12,8 @@ const Tick: React.FC<{ good: boolean; s: number }> = ({ good, s }) => (
 );
 
 /** "SPOT RULES"-style clipboard. Each rule's mark pops in at rule.at (seconds). */
-export const Clipboard: React.FC<{ t: number; title: string; rules: Rule[]; footer?: string; x?: number; y?: number; rot?: number }> = ({
-  t, title, rules, footer, x = 0, y = 0, rot = -2,
+export const Clipboard: React.FC<{ t: number; title: string; rules: Rule[]; footer?: string; x?: number; y?: number; rot?: number; titleSize?: number }> = ({
+  t, title, rules, footer, x = 0, y = 0, rot = -2, titleSize = 96,
 }) => (
   <g transform={`translate(${x} ${y}) rotate(${rot} 510 830)`}>
     <rect x={110} y={330} width={800} height={1010} rx={46} fill="#C9844A" stroke={OUTLINE} strokeWidth={12} />
@@ -21,7 +21,7 @@ export const Clipboard: React.FC<{ t: number; title: string; rules: Rule[]; foot
     {[0, 1, 2, 3].map((i) => <line key={i} x1={180} x2={840} y1={690 + i * 160} y2={690 + i * 160} stroke="#BFE0F2" strokeWidth={4} />)}
     <rect x={380} y={300} width={260} height={100} rx={24} fill="#D5DAE2" stroke={OUTLINE} strokeWidth={10} />
     <rect x={460} y={330} width={100} height={30} rx={12} fill="#9AA3B0" stroke={OUTLINE} strokeWidth={6} />
-    <text x={510} y={520} textAnchor="middle" fontFamily="Luckiest" fontSize={96} fill="#F0524F" stroke={OUTLINE} strokeWidth={8} paintOrder="stroke">{title}</text>
+    <text x={510} y={520} textAnchor="middle" fontFamily="Luckiest" fontSize={titleSize} fill="#F0524F" stroke={OUTLINE} strokeWidth={8} paintOrder="stroke">{title}</text>
     {rules.map((r, i) => {
       const p = clamp((t - r.at) / 0.35);
       const ty = 625 + i * 160;
