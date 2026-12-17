@@ -1,4 +1,4 @@
-# Episode 002 – YouTube Shorts post (SCHEDULED)
+# Episode 002 – YouTube Shorts post (PUBLISHED)
 
 **Title:** Hot showers drying your skin? 🚿
 
@@ -8,7 +8,7 @@
 
 - Made for kids: No · Category 26 (Howto & Style)
 - Buffer post 6b245cedd0b93e2dd25f1da5 asset / post 6b245cfa51188606e6f676df
-- Slot: episode index 1 mod 6 → 10:00 UK, Sat 19 Dec 2026 (GMT, +00:00)
+- Published early on request: 17 Dec 2026 22:47 UK – https://www.youtube.com/shorts/yu_fQjoFADg (was scheduled for 10:00 UK, Sat 19 Dec)
 
 **Sources checked** (nhs.uk / aad.org could not be fetched directly from the session; claims checked via search excerpts of these pages)
 - NHS self-care leaflets (Notts APC, SW London ICB, NHS Wales): warm not hot water, limit bath/shower time, avoid harsh soaps, moisturise straight after washing
