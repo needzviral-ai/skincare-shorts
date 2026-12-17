@@ -1,0 +1,146 @@
+[
+ {
+  "i": 0,
+  "char": "spot",
+  "text": "Hi. I'm a brand new spot.",
+  "start": 0.25,
+  "end": 2.081,
+  "file": "00_spot.wav"
+ },
+ {
+  "i": 1,
+  "char": "toothpaste",
+  "text": "Stand back! I am toothpaste. I dry out spots overnight!",
+  "start": 2.331,
+  "end": 5.139,
+  "file": "01_toothpaste.wav"
+ },
+ {
+  "i": 2,
+  "char": "spot",
+  "text": "You're for teeth.",
+  "start": 5.439,
+  "end": 6.498,
+  "file": "02_spot.wav"
+ },
+ {
+  "i": 3,
+  "char": "toothpaste",
+  "text": "I'm minty. It's basically medicine!",
+  "start": 6.748,
+  "end": 8.287,
+  "file": "03_toothpaste.wav"
+ },
+ {
+  "i": 4,
+  "char": "cells",
+  "text": "Ow! It stings! We're drying out down here!",
+  "start": 9.787,
+  "end": 11.741,
+  "file": "04_cells.wav"
+ },
+ {
+  "i": 5,
+  "char": "toothpaste",
+  "text": "That means it's working!",
+  "start": 11.991,
+  "end": 12.871,
+  "file": "05_toothpaste.wav"
+ },
+ {
+  "i": 6,
+  "char": "spot",
+  "text": "No. It means her skin is irritated. And look. I got bigger!",
+  "start": 13.121,
+  "end": 17.279,
+  "file": "06_spot.wav"
+ },
+ {
+  "i": 7,
+  "char": "patch",
+  "text": "Excuse me. Spot patch, coming through.",
+  "start": 17.629,
+  "end": 19.753,
+  "file": "07_patch.wav"
+ },
+ {
+  "i": 8,
+  "char": "spot",
+  "text": "Oh. That's actually quite cosy.",
+  "start": 21.053,
+  "end": 23.124,
+  "file": "08_spot.wav"
+ },
+ {
+  "i": 9,
+  "char": "patch",
+  "text": "I cover the spot, soak up fluid, and stop her picking it.",
+  "start": 23.374,
+  "end": 26.281,
+  "file": "09_patch.wav"
+ },
+ {
+  "i": 10,
+  "char": "cells",
+  "text": "Aah. Much better!",
+  "start": 26.531,
+  "end": 27.538,
+  "file": "10_cells.wav"
+ },
+ {
+  "i": 11,
+  "char": "spot",
+  "text": "Fine. I was leaving anyway.",
+  "start": 27.788,
+  "end": 29.72,
+  "file": "11_spot.wav"
+ },
+ {
+  "i": 12,
+  "char": "patch",
+  "text": "So remember.",
+  "start": 30.87,
+  "end": 31.904,
+  "file": "12_patch.wav"
+ },
+ {
+  "i": 13,
+  "char": "patch",
+  "text": "Toothpaste can irritate your skin.",
+  "start": 32.204,
+  "end": 34.165,
+  "file": "13_patch.wav"
+ },
+ {
+  "i": 14,
+  "char": "patch",
+  "text": "Wash gently, twice a day.",
+  "start": 34.515,
+  "end": 36.182,
+  "file": "14_patch.wav"
+ },
+ {
+  "i": 15,
+  "char": "patch",
+  "text": "Use a spot patch.",
+  "start": 36.532,
+  "end": 37.834,
+  "file": "15_patch.wav"
+ },
+ {
+  "i": 16,
+  "char": "patch",
+  "text": "And don't pop it!",
+  "start": 38.184,
+  "end": 39.339,
+  "file": "16_patch.wav"
+ },
+ {
+  "i": 17,
+  "char": "toothpaste",
+  "text": "Guess I'll just do teeth, then.",
+  "start": 39.789,
+  "end": 41.048,
+  "file": "17_toothpaste.wav"
+ }
+]

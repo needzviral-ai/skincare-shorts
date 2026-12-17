@@ -1,0 +1,20 @@
+{"lines": [
+ {"id": "intro",    "char": "spot",       "text": "Hi. I'm a brand new spot.", "gap": 0.25},
+ {"id": "tp_enter", "char": "toothpaste", "text": "Stand back! I am toothpaste. I dry out spots overnight!", "gap": 0.3},
+ {"id": "teeth",    "char": "spot",       "text": "You're for teeth.", "gap": 0.25},
+ {"id": "minty",    "char": "toothpaste", "text": "I'm minty. It's basically medicine!", "gap": 1.5},
+ {"id": "ow",       "char": "cells",      "text": "Ow! It stings! We're drying out down here!", "gap": 0.25},
+ {"id": "working",  "char": "toothpaste", "text": "That means it's working!", "gap": 0.25},
+ {"id": "irritated","char": "spot",       "text": "No. It means her skin is irritated. And look. I got bigger!", "gap": 0.35},
+ {"id": "patch_in", "char": "patch",      "text": "Excuse me. Spot patch, coming through.", "gap": 1.3},
+ {"id": "cosy",     "char": "spot",       "text": "Oh. That's actually quite cosy.", "gap": 0.25},
+ {"id": "explain",  "char": "patch",      "text": "I cover the spot, soak up fluid, and stop her picking it.", "gap": 0.25},
+ {"id": "better",   "char": "cells",      "text": "Aah. Much better!", "gap": 0.25},
+ {"id": "leaving",  "char": "spot",       "text": "Fine. I was leaving anyway.", "gap": 1.15},
+ {"id": "remember", "char": "patch",      "text": "So remember.", "gap": 0.3},
+ {"id": "rule1",    "char": "patch",      "text": "Toothpaste can irritate your skin.", "gap": 0.35},
+ {"id": "rule2",    "char": "patch",      "text": "Wash gently, twice a day.", "gap": 0.35},
+ {"id": "rule3",    "char": "patch",      "text": "Use a spot patch.", "gap": 0.35},
+ {"id": "rule4",    "char": "patch",      "text": "And don't pop it!", "gap": 0.45},
+ {"id": "outro",    "char": "toothpaste", "text": "Guess I'll just do teeth, then.", "gap": 1.2}
+]}

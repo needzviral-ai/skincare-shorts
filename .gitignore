@@ -1,0 +1,7 @@
+node_modules/
+voice/models/
+out/
+video/out/
+*.pyc
+__pycache__/
+video/public/*/premaster.wav

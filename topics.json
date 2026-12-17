@@ -1,0 +1,27 @@
+{
+ "rotation_uk": [
+  "08:00",
+  "10:00",
+  "12:00",
+  "14:00",
+  "16:00",
+  "18:00"
+ ],
+ "episodes": [
+  {
+   "n": 1,
+   "slug": "001-toothpaste",
+   "topic": "Toothpaste on spots",
+   "posted_for": "2026-12-18T08:00:00+00:00"
+  }
+ ],
+ "ideas_not_yet_used": [
+  "Oily skin doesn't need moisturiser",
+  "Pores open and close",
+  "No SPF on cloudy days",
+  "Scrubbing clears acne",
+  "Natural means gentle",
+  "Tight skin means clean",
+  "More products means better skin"
+ ]
+}

@@ -1,0 +1,20 @@
+[
+ {"name": "spot_pop",      "sfx": "pop",        "line": "intro",     "anchor": "start", "offset": -0.2, "gain": 0.6},
+ {"name": "tp_enter",      "sfx": "whoosh",     "line": "tp_enter",  "anchor": "start", "offset": -0.35, "gain": 0.6},
+ {"name": "squirt",        "sfx": "squirt",     "line": "minty",     "anchor": "end",   "offset": 0.15, "gain": 0.6},
+ {"name": "splat",         "sfx": "splat",      "line": "minty",     "anchor": "end",   "offset": 0.55, "gain": 0.6},
+ {"name": "crack",         "sfx": "crack",      "line": "minty",     "anchor": "end",   "offset": 1.0,  "gain": 0.6},
+ {"name": "no_buzz",       "sfx": "buzzer",     "line": "irritated", "anchor": "word", "word": "No", "offset": 0.0, "gain": 0.35},
+ {"name": "grow",          "sfx": "pop_low",    "line": "irritated", "anchor": "word", "word": "bigger", "offset": 0.05, "gain": 0.6},
+ {"name": "patch_enter",   "sfx": "whoosh",     "line": "patch_in",  "anchor": "start", "offset": -0.35, "gain": 0.55},
+ {"name": "patch_settle",  "sfx": "splat",      "line": "patch_in",  "anchor": "end",   "offset": 0.25, "gain": 0.4},
+ {"name": "calm",                               "line": "patch_in",  "anchor": "end",   "offset": 0.5},
+ {"name": "better_ding",   "sfx": "ding",       "line": "better",    "anchor": "start", "offset": 0.3, "gain": 0.4},
+ {"name": "shrink",        "sfx": "shrink",     "line": "leaving",   "anchor": "end",   "offset": 0.05, "gain": 0.7},
+ {"name": "clipboard",     "sfx": "whoosh",     "line": "remember",  "anchor": "start", "offset": -0.3, "gain": 0.55},
+ {"name": "rule1",         "sfx": "buzzer",     "line": "rule1",     "anchor": "start", "offset": 0.1, "gain": 0.3},
+ {"name": "rule2",         "sfx": "ding",       "line": "rule2",     "anchor": "start", "offset": 0.1, "gain": 0.4},
+ {"name": "rule3",         "sfx": "ding",       "line": "rule3",     "anchor": "start", "offset": 0.1, "gain": 0.4},
+ {"name": "rule4",         "sfx": "buzzer",     "line": "rule4",     "anchor": "start", "offset": 0.1, "gain": 0.3},
+ {"name": "tp_sulk",                            "line": "outro",     "anchor": "start", "offset": 0.0}
+]

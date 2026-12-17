@@ -1,0 +1,7 @@
+{"lines": [
+ {"char": "spot", "text": "Hi, I'm a brand new spot.", "gap": 0.15},
+ {"char": "toothpaste", "text": "Stand back! I am toothpaste, I dry out spots overnight!", "gap": 0.2},
+ {"char": "spot", "text": "...You're for teeth.", "gap": 0.12},
+ {"char": "cells", "text": "Ow! It stings! We're drying out down here!", "gap": 0.15},
+ {"char": "patch", "text": "Excuse me, spot patch, coming through!", "gap": 0.2}
+]}
