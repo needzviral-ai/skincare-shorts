@@ -12,13 +12,15 @@
    "n": 1,
    "slug": "001-toothpaste",
    "topic": "Toothpaste on spots",
-   "posted_for": "2026-12-18T08:00:00+00:00"
+   "posted_for": null,
+   "note": "Approved reference episode (Chatterbox v2). Posted manually by the user."
   },
   {
    "n": 2,
    "slug": "002-hot-showers",
    "topic": "Long hot showers dry out winter skin",
-   "posted_for": "2026-12-17T22:47:59+00:00"
+   "posted_for": "2026-12-17T22:47:59+00:00",
+   "note": "Posted immediately by mistake; made with the old Kokoro voices, before the quality gate."
   }
  ],
  "ideas_not_yet_used": [

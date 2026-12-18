@@ -1,7 +1,9 @@
 # Daily skincare Shorts – brief for each daily run
 
-You are making ONE new animated YouTube Short and scheduling it through Buffer. Episode 001 is the approved
-reference: match its look, voices, pacing, captions and sound (`video/src/episodes/Ep001Toothpaste.tsx`).
+You are making ONE new animated YouTube Short and scheduling it through Buffer. Episode 001 (Chatterbox v2,
+`out` is not in git: render it from `video/src/episodes/Ep001Toothpaste.tsx`) is the user-approved GOLD
+STANDARD: "perfect". Match its look, voices, natural flow (no random stops mid-sentence), comic timing,
+captions and sound exactly. Nothing below may be relaxed.
 
 ## 1. Pick the topic
 - Read `topics.json`. Never repeat a topic already in `episodes`.
@@ -48,17 +50,28 @@ python3 pipeline/build_audio.py episodes/NNN-slug video/public   # mix.wav (-14 
   --audio-bitrate=192k --concurrency=4 --browser-executable=/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell`
 - Verify: 1080x1920, 30 fps, H.264 + AAC, 35–60 s, < 100 MB, about -14 LUFS (`ffmpeg -af ebur128`).
 
-## 5. Schedule on Buffer (YouTube Shorts only)
+## 5. Quality gate (must pass before scheduling)
+- Write `episodes/NNN-slug/post.json`: {"title", "description" (1–2 sentences, ends by pointing to a
+  pharmacist or GP when relevant), "hashtags": [exactly 5, e.g. "#skincare"]}.
+- Run `python3 pipeline/check_episode.py episodes/NNN-slug out/final/<file>.mp4`. It MUST print
+  "N/N checks passed" with no FAIL. Fix and re-render until it does (re-voice single lines with
+  `cb_tts.py ... <line indexes>`). Never edit the checker's limits to make an episode pass.
+- Also confirm by looking at stills: captions never over a face, nothing in the bottom 20 % or at the right
+  edge, every character has blinking eyes and a moving mouth, ticks/crosses land as each rule is spoken.
+- If it still fails, do NOT schedule: save the post as a Buffer draft and explain in your final message.
+
+## 6. Schedule on Buffer (YouTube Shorts only)
 - Buffer: `get_account` -> organization "My organization"; `list_channels` -> the YouTube channel "fayzed.".
 - Upload: `upload_asset` with `file` {name, size}, then `curl --fail-with-body -X PUT --data-binary @file <url>`.
-- `create_post`: schedulingType automatic, mode customScheduled, dueAt = next rotation slot (Europe/London
-  offset!) – slot index = number of episodes so far mod 6 in `rotation_uk`, on the day after the previous post.
+- `create_post`: schedulingType automatic, mode customScheduled. dueAt = TOMORROW (the UK date after the run)
+  at rotation_uk[number of episodes already in topics.json mod 6], with the correct Europe/London offset
+  (+00:00 in winter, +01:00 in summer). It must be in the future.
 - metadata.youtube: type short, title (short, punchy), categoryId "26", madeForKids false, privacy public.
 - text: 1–2 sentence description, blank line, exactly 5 relevant hashtags written in full, no spaces.
   Check the returned annotations list all 5 as hashtags.
 - NEVER use mode shareNow or shareNext and never publish immediately. Only customScheduled with a future dueAt.
   After create_post, confirm status is "scheduled" and dueAt is the intended slot; if not, move it to draft.
 
-## 6. Record
+## 7. Record
 Append the episode to `topics.json` (n, slug, topic, posted_for), remove the idea if used,
 commit everything (except ignored files) and push to the default branch.
