@@ -1,0 +1,939 @@
+[
+ {
+  "i": 0,
+  "char": "lips",
+  "text": "Oh no.  It's freezing, and we're so dry we're cracking.",
+  "start": 0.25,
+  "end": 4.048,
+  "file": "00_lips.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Oh",
+    "start": 0.25,
+    "end": 0.41
+   },
+   {
+    "w": "no.",
+    "start": 0.41,
+    "end": 0.61
+   },
+   {
+    "w": "It's",
+    "start": 1.26,
+    "end": 1.66
+   },
+   {
+    "w": "freezing,",
+    "start": 1.66,
+    "end": 1.9
+   },
+   {
+    "w": "and",
+    "start": 1.9,
+    "end": 2.42
+   },
+   {
+    "w": "we're",
+    "start": 2.42,
+    "end": 2.58
+   },
+   {
+    "w": "so",
+    "start": 2.58,
+    "end": 2.78
+   },
+   {
+    "w": "dry",
+    "start": 2.78,
+    "end": 3.1
+   },
+   {
+    "w": "we're",
+    "start": 3.1,
+    "end": 3.34
+   },
+   {
+    "w": "cracking.",
+    "start": 3.34,
+    "end": 3.62
+   }
+  ]
+ },
+ {
+  "i": 1,
+  "char": "tongue",
+  "text": "Don't worry, lips! I've got this! One big lick, coming up!",
+  "start": 4.348,
+  "end": 7.313,
+  "file": "01_tongue.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Don't",
+    "start": 4.348,
+    "end": 4.468
+   },
+   {
+    "w": "worry,",
+    "start": 4.468,
+    "end": 4.608
+   },
+   {
+    "w": "lips!",
+    "start": 4.608,
+    "end": 4.888
+   },
+   {
+    "w": "I've",
+    "start": 5.308,
+    "end": 5.468
+   },
+   {
+    "w": "got",
+    "start": 5.468,
+    "end": 5.588
+   },
+   {
+    "w": "this!",
+    "start": 5.588,
+    "end": 5.868
+   },
+   {
+    "w": "One",
+    "start": 6.088,
+    "end": 6.208
+   },
+   {
+    "w": "big",
+    "start": 6.208,
+    "end": 6.448
+   },
+   {
+    "w": "lick,",
+    "start": 6.448,
+    "end": 6.688
+   },
+   {
+    "w": "coming",
+    "start": 6.688,
+    "end": 6.968
+   },
+   {
+    "w": "up!",
+    "start": 6.968,
+    "end": 7.208
+   }
+  ]
+ },
+ {
+  "i": 2,
+  "char": "lips",
+  "text": "Ooh, nice and wet.  Wait, now we're even colder.",
+  "start": 8.213,
+  "end": 11.024,
+  "file": "02_lips.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Ooh,",
+    "start": 8.213,
+    "end": 8.453
+   },
+   {
+    "w": "nice",
+    "start": 8.593,
+    "end": 8.673
+   },
+   {
+    "w": "and",
+    "start": 8.673,
+    "end": 8.913
+   },
+   {
+    "w": "wet.",
+    "start": 8.913,
+    "end": 9.153
+   },
+   {
+    "w": "Wait,",
+    "start": 9.713,
+    "end": 9.773
+   },
+   {
+    "w": "now",
+    "start": 9.933,
+    "end": 10.033
+   },
+   {
+    "w": "we're",
+    "start": 10.033,
+    "end": 10.213
+   },
+   {
+    "w": "even",
+    "start": 10.213,
+    "end": 10.353
+   },
+   {
+    "w": "colder.",
+    "start": 10.353,
+    "end": 10.633
+   }
+  ]
+ },
+ {
+  "i": 3,
+  "char": "tongue",
+  "text": "Then more licking!",
+  "start": 11.274,
+  "end": 12.54,
+  "file": "03_tongue.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Then",
+    "start": 11.274,
+    "end": 11.494
+   },
+   {
+    "w": "more",
+    "start": 11.494,
+    "end": 11.734
+   },
+   {
+    "w": "licking!",
+    "start": 11.734,
+    "end": 12.114
+   }
+  ]
+ },
+ {
+  "i": 4,
+  "char": "lips",
+  "text": "Ow! We're drier than before!",
+  "start": 13.34,
+  "end": 15.312,
+  "file": "04_lips.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Ow!",
+    "start": 13.34,
+    "end": 13.66
+   },
+   {
+    "w": "We're",
+    "start": 13.94,
+    "end": 14.02
+   },
+   {
+    "w": "drier",
+    "start": 14.02,
+    "end": 14.44
+   },
+   {
+    "w": "than",
+    "start": 14.44,
+    "end": 14.54
+   },
+   {
+    "w": "before!",
+    "start": 14.54,
+    "end": 14.86
+   }
+  ]
+ },
+ {
+  "i": 5,
+  "char": "balm",
+  "text": "Stop right there, tongue. Spit dries fast and leaves lips even drier.",
+  "start": 15.612,
+  "end": 19.749,
+  "file": "05_balm.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Stop",
+    "start": 15.612,
+    "end": 15.832
+   },
+   {
+    "w": "right",
+    "start": 15.832,
+    "end": 16.032
+   },
+   {
+    "w": "there,",
+    "start": 16.032,
+    "end": 16.232
+   },
+   {
+    "w": "tongue.",
+    "start": 16.232,
+    "end": 16.512
+   },
+   {
+    "w": "Spit",
+    "start": 16.932,
+    "end": 17.152
+   },
+   {
+    "w": "dries",
+    "start": 17.152,
+    "end": 17.572
+   },
+   {
+    "w": "fast",
+    "start": 17.572,
+    "end": 17.792
+   },
+   {
+    "w": "and",
+    "start": 17.792,
+    "end": 18.172
+   },
+   {
+    "w": "leaves",
+    "start": 18.172,
+    "end": 18.372
+   },
+   {
+    "w": "lips",
+    "start": 18.372,
+    "end": 18.732
+   },
+   {
+    "w": "even",
+    "start": 18.732,
+    "end": 19.112
+   },
+   {
+    "w": "drier.",
+    "start": 19.112,
+    "end": 19.672
+   }
+  ]
+ },
+ {
+  "i": 6,
+  "char": "tongue",
+  "text": "But I'm so helpful!",
+  "start": 20.049,
+  "end": 21.145,
+  "file": "06_tongue.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "But",
+    "start": 20.049,
+    "end": 20.149
+   },
+   {
+    "w": "I'm",
+    "start": 20.149,
+    "end": 20.349
+   },
+   {
+    "w": "so",
+    "start": 20.349,
+    "end": 20.569
+   },
+   {
+    "w": "helpful!",
+    "start": 20.569,
+    "end": 20.849
+   }
+  ]
+ },
+ {
+  "i": 7,
+  "char": "balm",
+  "text": "You're great with sandwiches.  Leave the lips to me.",
+  "start": 21.395,
+  "end": 24.279,
+  "file": "07_balm.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "You're",
+    "start": 21.395,
+    "end": 21.555
+   },
+   {
+    "w": "great",
+    "start": 21.555,
+    "end": 21.795
+   },
+   {
+    "w": "with",
+    "start": 21.795,
+    "end": 22.035
+   },
+   {
+    "w": "sandwiches.",
+    "start": 22.035,
+    "end": 22.615
+   },
+   {
+    "w": "Leave",
+    "start": 23.015,
+    "end": 23.305
+   },
+   {
+    "w": "the",
+    "start": 23.305,
+    "end": 23.485
+   },
+   {
+    "w": "lips",
+    "start": 23.485,
+    "end": 23.605
+   },
+   {
+    "w": "to",
+    "start": 23.605,
+    "end": 23.905
+   },
+   {
+    "w": "me.",
+    "start": 23.905,
+    "end": 24.045
+   }
+  ]
+ },
+ {
+  "i": 8,
+  "char": "lips",
+  "text": "Who are you?",
+  "start": 24.579,
+  "end": 25.919,
+  "file": "08_lips.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Who",
+    "start": 24.579,
+    "end": 24.839
+   },
+   {
+    "w": "are",
+    "start": 24.839,
+    "end": 25.299
+   },
+   {
+    "w": "you?",
+    "start": 25.299,
+    "end": 25.699
+   }
+  ]
+ },
+ {
+  "i": 9,
+  "char": "balm",
+  "text": "Fragrance free lip balm. I seal the moisture in.",
+  "start": 26.169,
+  "end": 29.533,
+  "file": "09_balm.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Fragrance",
+    "start": 26.169,
+    "end": 26.629
+   },
+   {
+    "w": "free",
+    "start": 26.629,
+    "end": 26.949
+   },
+   {
+    "w": "lip",
+    "start": 26.949,
+    "end": 27.369
+   },
+   {
+    "w": "balm.",
+    "start": 27.369,
+    "end": 27.809
+   },
+   {
+    "w": "I",
+    "start": 28.169,
+    "end": 28.289
+   },
+   {
+    "w": "seal",
+    "start": 28.289,
+    "end": 28.529
+   },
+   {
+    "w": "the",
+    "start": 28.529,
+    "end": 28.729
+   },
+   {
+    "w": "moisture",
+    "start": 28.729,
+    "end": 28.949
+   },
+   {
+    "w": "in.",
+    "start": 28.949,
+    "end": 29.309
+   }
+  ]
+ },
+ {
+  "i": 10,
+  "char": "lips",
+  "text": "Oh wow, we feel like lips again!",
+  "start": 30.533,
+  "end": 32.481,
+  "file": "10_lips.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Oh",
+    "start": 30.533,
+    "end": 30.673
+   },
+   {
+    "w": "wow,",
+    "start": 30.673,
+    "end": 30.933
+   },
+   {
+    "w": "we",
+    "start": 31.153,
+    "end": 31.193
+   },
+   {
+    "w": "feel",
+    "start": 31.193,
+    "end": 31.413
+   },
+   {
+    "w": "like",
+    "start": 31.413,
+    "end": 31.513
+   },
+   {
+    "w": "lips",
+    "start": 31.513,
+    "end": 31.773
+   },
+   {
+    "w": "again!",
+    "start": 31.773,
+    "end": 32.213
+   }
+  ]
+ },
+ {
+  "i": 11,
+  "char": "lips",
+  "text": "Can I pick this flaky bit?",
+  "start": 32.781,
+  "end": 34.099,
+  "file": "11_lips.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Can",
+    "start": 32.781,
+    "end": 32.901
+   },
+   {
+    "w": "I",
+    "start": 32.901,
+    "end": 32.981
+   },
+   {
+    "w": "pick",
+    "start": 32.981,
+    "end": 33.141
+   },
+   {
+    "w": "this",
+    "start": 33.141,
+    "end": 33.361
+   },
+   {
+    "w": "flaky",
+    "start": 33.361,
+    "end": 33.761
+   },
+   {
+    "w": "bit?",
+    "start": 33.761,
+    "end": 33.981
+   }
+  ]
+ },
+ {
+  "i": 12,
+  "char": "balm",
+  "text": "No. Picking slows healing.",
+  "start": 34.349,
+  "end": 36.358,
+  "file": "12_balm.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "No.",
+    "start": 34.349,
+    "end": 34.669
+   },
+   {
+    "w": "Picking",
+    "start": 35.169,
+    "end": 35.419
+   },
+   {
+    "w": "slows",
+    "start": 35.419,
+    "end": 35.819
+   },
+   {
+    "w": "healing.",
+    "start": 35.819,
+    "end": 36.059
+   }
+  ]
+ },
+ {
+  "i": 13,
+  "char": "tongue",
+  "text": "Can I lick the lip balm?",
+  "start": 36.708,
+  "end": 37.707,
+  "file": "13_tongue.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Can",
+    "start": 36.708,
+    "end": 36.808
+   },
+   {
+    "w": "I",
+    "start": 36.808,
+    "end": 36.908
+   },
+   {
+    "w": "lick",
+    "start": 36.908,
+    "end": 37.028
+   },
+   {
+    "w": "the",
+    "start": 37.028,
+    "end": 37.148
+   },
+   {
+    "w": "lip",
+    "start": 37.148,
+    "end": 37.268
+   },
+   {
+    "w": "balm?",
+    "start": 37.268,
+    "end": 37.608
+   }
+  ]
+ },
+ {
+  "i": 14,
+  "char": "balm",
+  "text": "Absolutely not.",
+  "start": 37.957,
+  "end": 39.036,
+  "file": "14_balm.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Absolutely",
+    "start": 37.957,
+    "end": 38.477
+   },
+   {
+    "w": "not.",
+    "start": 38.477,
+    "end": 38.897
+   }
+  ]
+ },
+ {
+  "i": 15,
+  "char": "lips",
+  "text": "Busted.",
+  "start": 39.236,
+  "end": 40.376,
+  "file": "15_lips.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Busted.",
+    "start": 39.616,
+    "end": 40.096
+   }
+  ]
+ },
+ {
+  "i": 16,
+  "char": "balm",
+  "text": "Dry lip rules.",
+  "start": 41.376,
+  "end": 42.572,
+  "file": "16_balm.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Dry",
+    "start": 41.376,
+    "end": 41.576
+   },
+   {
+    "w": "lip",
+    "start": 41.576,
+    "end": 41.856
+   },
+   {
+    "w": "rules.",
+    "start": 41.856,
+    "end": 42.196
+   }
+  ]
+ },
+ {
+  "i": 17,
+  "char": "balm",
+  "text": "Don't lick your lips.",
+  "start": 42.872,
+  "end": 44.052,
+  "file": "17_balm.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Don't",
+    "start": 42.872,
+    "end": 43.132
+   },
+   {
+    "w": "lick",
+    "start": 43.132,
+    "end": 43.252
+   },
+   {
+    "w": "your",
+    "start": 43.252,
+    "end": 43.472
+   },
+   {
+    "w": "lips.",
+    "start": 43.472,
+    "end": 43.692
+   }
+  ]
+ },
+ {
+  "i": 18,
+  "char": "balm",
+  "text": "Use a balm with no fragrance, or petroleum jelly.",
+  "start": 44.402,
+  "end": 47.092,
+  "file": "18_balm.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Use",
+    "start": 44.402,
+    "end": 44.542
+   },
+   {
+    "w": "a",
+    "start": 44.542,
+    "end": 44.622
+   },
+   {
+    "w": "balm",
+    "start": 44.622,
+    "end": 45.022
+   },
+   {
+    "w": "with",
+    "start": 45.022,
+    "end": 45.102
+   },
+   {
+    "w": "no",
+    "start": 45.102,
+    "end": 45.282
+   },
+   {
+    "w": "fragrance,",
+    "start": 45.282,
+    "end": 45.622
+   },
+   {
+    "w": "or",
+    "start": 45.622,
+    "end": 46.122
+   },
+   {
+    "w": "petroleum",
+    "start": 46.122,
+    "end": 46.362
+   },
+   {
+    "w": "jelly.",
+    "start": 46.362,
+    "end": 46.822
+   }
+  ]
+ },
+ {
+  "i": 19,
+  "char": "balm",
+  "text": "Don't pick the flaky bits.",
+  "start": 47.442,
+  "end": 48.925,
+  "file": "19_balm.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Don't",
+    "start": 47.442,
+    "end": 47.682
+   },
+   {
+    "w": "pick",
+    "start": 47.682,
+    "end": 47.822
+   },
+   {
+    "w": "the",
+    "start": 47.822,
+    "end": 48.042
+   },
+   {
+    "w": "flaky",
+    "start": 48.042,
+    "end": 48.362
+   },
+   {
+    "w": "bits.",
+    "start": 48.362,
+    "end": 48.582
+   }
+  ]
+ },
+ {
+  "i": 20,
+  "char": "balm",
+  "text": "And wear an SPF lip balm outdoors, even in winter.",
+  "start": 49.275,
+  "end": 52.644,
+  "file": "20_balm.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "And",
+    "start": 49.275,
+    "end": 49.395
+   },
+   {
+    "w": "wear",
+    "start": 49.395,
+    "end": 49.575
+   },
+   {
+    "w": "an",
+    "start": 49.575,
+    "end": 49.775
+   },
+   {
+    "w": "SPF",
+    "start": 49.775,
+    "end": 50.375
+   },
+   {
+    "w": "lip",
+    "start": 50.375,
+    "end": 50.595
+   },
+   {
+    "w": "balm",
+    "start": 50.595,
+    "end": 51.015
+   },
+   {
+    "w": "outdoors,",
+    "start": 51.015,
+    "end": 51.395
+   },
+   {
+    "w": "even",
+    "start": 51.395,
+    "end": 51.995
+   },
+   {
+    "w": "in",
+    "start": 51.995,
+    "end": 52.115
+   },
+   {
+    "w": "winter.",
+    "start": 52.115,
+    "end": 52.295
+   }
+  ]
+ },
+ {
+  "i": 21,
+  "char": "tongue",
+  "text": "Fine. I'll go back to tasting soup.",
+  "start": 53.094,
+  "end": 54.755,
+  "file": "21_tongue.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Fine.",
+    "start": 53.094,
+    "end": 53.394
+   },
+   {
+    "w": "I'll",
+    "start": 53.614,
+    "end": 53.714
+   },
+   {
+    "w": "go",
+    "start": 53.714,
+    "end": 53.814
+   },
+   {
+    "w": "back",
+    "start": 53.814,
+    "end": 53.954
+   },
+   {
+    "w": "to",
+    "start": 53.954,
+    "end": 54.074
+   },
+   {
+    "w": "tasting",
+    "start": 54.074,
+    "end": 54.294
+   },
+   {
+    "w": "soup.",
+    "start": 54.294,
+    "end": 54.594
+   }
+  ]
+ }
+]

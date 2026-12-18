@@ -1,0 +1,18 @@
+[
+ {"name": "lips_pop",   "sfx": "pop",      "line": "cold",      "anchor": "start", "offset": -0.3, "gain": 0.55},
+ {"name": "tongue_in",  "sfx": "whoosh",   "line": "tongue_in", "anchor": "start", "offset": -0.4, "gain": 0.6},
+ {"name": "lick1",      "sfx": "splat",    "line": "tongue_in", "anchor": "end",   "offset": 0.1, "gain": 0.5},
+ {"name": "freeze",     "sfx": "crack",    "line": "nice",      "anchor": "word", "word": "colder", "offset": -0.1, "gain": 0.45},
+ {"name": "lick2",      "sfx": "splat",    "line": "more",      "anchor": "end",   "offset": 0.1, "gain": 0.5},
+ {"name": "crack2",     "sfx": "crack",    "line": "ow",        "anchor": "start", "offset": -0.15, "gain": 0.5},
+ {"name": "balm_in",    "sfx": "whoosh",   "line": "stop",      "anchor": "start", "offset": -0.4, "gain": 0.55},
+ {"name": "apply",      "sfx": "squirt",   "line": "seal",      "anchor": "end",   "offset": 0.1, "gain": 0.5},
+ {"name": "glossy",     "sfx": "ding",     "line": "smooth",    "anchor": "start", "offset": -0.2, "gain": 0.4},
+ {"name": "nope",       "sfx": "buzzer",   "line": "absolutely","anchor": "end",   "offset": 0.0, "gain": 0.25},
+ {"name": "clipboard",  "sfx": "whoosh",   "line": "remember",  "anchor": "start", "offset": -0.3, "gain": 0.55},
+ {"name": "rule1",      "sfx": "buzzer",   "line": "rule1",     "anchor": "start", "offset": 0.1, "gain": 0.3},
+ {"name": "rule2",      "sfx": "ding",     "line": "rule2",     "anchor": "start", "offset": 0.1, "gain": 0.4},
+ {"name": "rule3",      "sfx": "buzzer",   "line": "rule3",     "anchor": "start", "offset": 0.1, "gain": 0.3},
+ {"name": "rule4",      "sfx": "ding",     "line": "rule4",     "anchor": "start", "offset": 0.1, "gain": 0.4},
+ {"name": "peek",                          "line": "outro",     "anchor": "start", "offset": 0.0}
+]

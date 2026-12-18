@@ -1,0 +1,136 @@
+{
+ "lines": [
+  {
+   "id": "cold",
+   "char": "lips",
+   "text": "Oh no. [sigh] It's freezing, and we're so dry we're cracking.",
+   "gap": 0.3
+  },
+  {
+   "id": "tongue_in",
+   "char": "tongue",
+   "text": "Don't worry, lips! I've got this! One big lick, coming up!",
+   "gap": 0.9
+  },
+  {
+   "id": "nice",
+   "char": "lips",
+   "text": "Ooh, nice and wet. [pause 0.4] Wait, now we're even colder.",
+   "gap": 0.25
+  },
+  {
+   "id": "more",
+   "char": "tongue",
+   "text": "Then more licking!",
+   "gap": 0.8
+  },
+  {
+   "id": "ow",
+   "char": "lips",
+   "text": "Ow! We're drier than before!",
+   "gap": 0.3
+  },
+  {
+   "id": "stop",
+   "char": "balm",
+   "text": "Stop right there, tongue. Spit dries fast and leaves lips even drier.",
+   "gap": 0.3
+  },
+  {
+   "id": "helpful",
+   "char": "tongue",
+   "text": "But I'm so helpful!",
+   "gap": 0.25
+  },
+  {
+   "id": "sandwich",
+   "char": "balm",
+   "text": "You're great with sandwiches. [pause 0.3] Leave the lips to me.",
+   "gap": 0.3
+  },
+  {
+   "id": "who",
+   "char": "lips",
+   "text": "Who are you?",
+   "gap": 0.25
+  },
+  {
+   "id": "seal",
+   "char": "balm",
+   "text": "Fragrance free lip balm. I seal the moisture in.",
+   "gap": 1.0
+  },
+  {
+   "id": "smooth",
+   "char": "lips",
+   "text": "Oh wow, we feel like lips again!",
+   "gap": 0.3
+  },
+  {
+   "id": "pick",
+   "char": "lips",
+   "text": "Can I pick this flaky bit?",
+   "gap": 0.25
+  },
+  {
+   "id": "nopick",
+   "char": "balm",
+   "text": "No. Picking slows healing.",
+   "gap": 0.35
+  },
+  {
+   "id": "lickbalm",
+   "char": "tongue",
+   "text": "Can I lick the lip balm?",
+   "gap": 0.25
+  },
+  {
+   "id": "absolutely",
+   "char": "balm",
+   "text": "Absolutely not.",
+   "gap": 0.2
+  },
+  {
+   "id": "giggle",
+   "char": "lips",
+   "text": "[laugh] Busted.",
+   "gap": 1.0
+  },
+  {
+   "id": "remember",
+   "char": "balm",
+   "text": "Dry lip rules.",
+   "gap": 0.3
+  },
+  {
+   "id": "rule1",
+   "char": "balm",
+   "text": "Don't lick your lips.",
+   "gap": 0.35
+  },
+  {
+   "id": "rule2",
+   "char": "balm",
+   "text": "Use a balm with no fragrance, or petroleum jelly.",
+   "gap": 0.35
+  },
+  {
+   "id": "rule3",
+   "char": "balm",
+   "text": "Don't pick the flaky bits.",
+   "gap": 0.35
+  },
+  {
+   "id": "rule4",
+   "char": "balm",
+   "text": "And wear an SPF lip balm outdoors, even in winter.",
+   "gap": 0.45
+  },
+  {
+   "id": "outro",
+   "char": "tongue",
+   "text": "Fine. I'll go back to tasting soup.",
+   "gap": 1.2
+  }
+ ]
+}
