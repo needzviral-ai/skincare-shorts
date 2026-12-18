@@ -193,11 +193,13 @@ def main(ep_dir, public_dir):
     for e in events:
         l = by_id[e["line"]]
         if e["anchor"] == "word":
-            w = next(x for x in l["words"] if re.sub(r"\W", "", x["w"]).lower() == e["word"].lower())
+            k = lambda s: re.sub(r"\W", "", s).lower().replace("z", "s")
+            w = next((x for x in l["words"] if k(x["w"]) == k(e["word"])), None) \
+                or next(x for x in l["words"] if k(x["w"]).startswith(k(e["word"])[:4]))
             t0 = w["start"]
         else:
             t0 = l[e["anchor"]]
-        ev_out[e["name"]] = round(t0 + e.get("offset", 0.0), 3)
+        ev_out[e["name"]] = round(max(0.0, t0 + e.get("offset", 0.0)), 3)  # never before the video starts
 
     total = timings[-1]["end"] + script[-1].get("gap", 1.0)
     n = int(total * SR)

@@ -1,0 +1,714 @@
+[
+ {
+  "i": 0,
+  "char": "filament",
+  "text": "Hey. I'm a sebaceous filament. I live in this pore.",
+  "start": 0.25,
+  "end": 3.8,
+  "file": "00_filament.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Hey.",
+    "start": 0.25,
+    "end": 0.45
+   },
+   {
+    "w": "I'm",
+    "start": 0.79,
+    "end": 1.1
+   },
+   {
+    "w": "a",
+    "start": 1.1,
+    "end": 1.16
+   },
+   {
+    "w": "sebaceous",
+    "start": 1.16,
+    "end": 1.68
+   },
+   {
+    "w": "filament.",
+    "start": 1.68,
+    "end": 1.98
+   },
+   {
+    "w": "I",
+    "start": 2.68,
+    "end": 2.7
+   },
+   {
+    "w": "live",
+    "start": 2.7,
+    "end": 2.9
+   },
+   {
+    "w": "in",
+    "start": 2.9,
+    "end": 3.06
+   },
+   {
+    "w": "this",
+    "start": 3.06,
+    "end": 3.18
+   },
+   {
+    "w": "pore.",
+    "start": 3.18,
+    "end": 3.46
+   }
+  ]
+ },
+ {
+  "i": 1,
+  "char": "strip",
+  "text": "Not for long!  Pore strip, ready to rip!",
+  "start": 4.05,
+  "end": 7.063,
+  "file": "01_strip.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Not",
+    "start": 4.05,
+    "end": 4.23
+   },
+   {
+    "w": "for",
+    "start": 4.23,
+    "end": 4.43
+   },
+   {
+    "w": "long!",
+    "start": 4.43,
+    "end": 4.63
+   },
+   {
+    "w": "Pore",
+    "start": 5.9,
+    "end": 5.9
+   },
+   {
+    "w": "strip,",
+    "start": 5.9,
+    "end": 6.16
+   },
+   {
+    "w": "ready",
+    "start": 6.16,
+    "end": 6.5
+   },
+   {
+    "w": "to",
+    "start": 6.5,
+    "end": 6.72
+   },
+   {
+    "w": "rip!",
+    "start": 6.72,
+    "end": 6.88
+   }
+  ]
+ },
+ {
+  "i": 2,
+  "char": "filament",
+  "text": "Dude, I'm not a blackhead. I'm meant to be here.",
+  "start": 7.313,
+  "end": 10.11,
+  "file": "02_filament.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Dude,",
+    "start": 7.313,
+    "end": 7.513
+   },
+   {
+    "w": "I'm",
+    "start": 7.833,
+    "end": 8.063
+   },
+   {
+    "w": "not",
+    "start": 8.063,
+    "end": 8.203
+   },
+   {
+    "w": "a",
+    "start": 8.203,
+    "end": 8.283
+   },
+   {
+    "w": "blackhead.",
+    "start": 8.283,
+    "end": 8.823
+   },
+   {
+    "w": "I'm",
+    "start": 9.183,
+    "end": 9.303
+   },
+   {
+    "w": "meant",
+    "start": 9.303,
+    "end": 9.423
+   },
+   {
+    "w": "to",
+    "start": 9.423,
+    "end": 9.583
+   },
+   {
+    "w": "be",
+    "start": 9.583,
+    "end": 9.743
+   },
+   {
+    "w": "here.",
+    "start": 9.743,
+    "end": 9.983
+   }
+  ]
+ },
+ {
+  "i": 3,
+  "char": "strip",
+  "text": "Three, two, one!",
+  "start": 10.36,
+  "end": 12.16,
+  "file": "03_strip.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Three,",
+    "start": 10.36,
+    "end": 10.6
+   },
+   {
+    "w": "two,",
+    "start": 10.96,
+    "end": 11.16
+   },
+   {
+    "w": "one!",
+    "start": 11.54,
+    "end": 11.9
+   }
+  ]
+ },
+ {
+  "i": 4,
+  "char": "strip",
+  "text": "Look at all that gunk! Pores cleared forever!",
+  "start": 13.16,
+  "end": 16.435,
+  "file": "04_strip.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Look",
+    "start": 13.16,
+    "end": 13.32
+   },
+   {
+    "w": "at",
+    "start": 13.32,
+    "end": 13.48
+   },
+   {
+    "w": "all",
+    "start": 13.48,
+    "end": 13.66
+   },
+   {
+    "w": "that",
+    "start": 13.66,
+    "end": 13.88
+   },
+   {
+    "w": "gunk!",
+    "start": 13.88,
+    "end": 14.6
+   },
+   {
+    "w": "Pores",
+    "start": 14.91,
+    "end": 15.23
+   },
+   {
+    "w": "cleared",
+    "start": 15.23,
+    "end": 15.67
+   },
+   {
+    "w": "forever!",
+    "start": 15.67,
+    "end": 16.11
+   }
+  ]
+ },
+ {
+  "i": 5,
+  "char": "filament",
+  "text": "I'll be back in a few weeks.",
+  "start": 16.685,
+  "end": 18.613,
+  "file": "05_filament.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "I'll",
+    "start": 16.685,
+    "end": 17.365
+   },
+   {
+    "w": "be",
+    "start": 17.365,
+    "end": 17.465
+   },
+   {
+    "w": "back",
+    "start": 17.465,
+    "end": 17.645
+   },
+   {
+    "w": "in",
+    "start": 17.645,
+    "end": 17.805
+   },
+   {
+    "w": "a",
+    "start": 17.805,
+    "end": 17.865
+   },
+   {
+    "w": "few",
+    "start": 17.865,
+    "end": 18.005
+   },
+   {
+    "w": "weeks.",
+    "start": 18.005,
+    "end": 18.265
+   }
+  ]
+ },
+ {
+  "i": 6,
+  "char": "cells",
+  "text": "And now we're red and sore!",
+  "start": 18.863,
+  "end": 21.664,
+  "file": "06_cells.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "And",
+    "start": 18.863,
+    "end": 18.983
+   },
+   {
+    "w": "now",
+    "start": 18.983,
+    "end": 19.343
+   },
+   {
+    "w": "we're",
+    "start": 19.343,
+    "end": 19.883
+   },
+   {
+    "w": "red",
+    "start": 19.883,
+    "end": 20.263
+   },
+   {
+    "w": "and",
+    "start": 20.263,
+    "end": 20.743
+   },
+   {
+    "w": "sore!",
+    "start": 20.743,
+    "end": 21.243
+   }
+  ]
+ },
+ {
+  "i": 7,
+  "char": "bha",
+  "text": "Easy there. Salicylic acid. I work inside the pore.",
+  "start": 21.964,
+  "end": 25.693,
+  "file": "07_bha.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Easy",
+    "start": 21.964,
+    "end": 22.224
+   },
+   {
+    "w": "there.",
+    "start": 22.224,
+    "end": 22.484
+   },
+   {
+    "w": "Salicylic",
+    "start": 22.824,
+    "end": 23.404
+   },
+   {
+    "w": "acid.",
+    "start": 23.404,
+    "end": 23.704
+   },
+   {
+    "w": "I",
+    "start": 24.254,
+    "end": 24.344
+   },
+   {
+    "w": "work",
+    "start": 24.344,
+    "end": 24.544
+   },
+   {
+    "w": "inside",
+    "start": 24.544,
+    "end": 24.864
+   },
+   {
+    "w": "the",
+    "start": 24.864,
+    "end": 25.164
+   },
+   {
+    "w": "pore.",
+    "start": 25.164,
+    "end": 25.444
+   }
+  ]
+ },
+ {
+  "i": 8,
+  "char": "strip",
+  "text": "Inside? Show off.",
+  "start": 25.993,
+  "end": 27.948,
+  "file": "08_strip.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Inside?",
+    "start": 25.993,
+    "end": 26.493
+   },
+   {
+    "w": "Show",
+    "start": 26.993,
+    "end": 27.373
+   },
+   {
+    "w": "off.",
+    "start": 27.373,
+    "end": 27.673
+   }
+  ]
+ },
+ {
+  "i": 9,
+  "char": "bha",
+  "text": "I help loosen oil, gently, without ripping her skin.",
+  "start": 28.198,
+  "end": 31.274,
+  "file": "09_bha.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "I",
+    "start": 28.198,
+    "end": 28.338
+   },
+   {
+    "w": "help",
+    "start": 28.338,
+    "end": 28.518
+   },
+   {
+    "w": "loosen",
+    "start": 28.518,
+    "end": 28.758
+   },
+   {
+    "w": "oil,",
+    "start": 28.758,
+    "end": 29.118
+   },
+   {
+    "w": "gently,",
+    "start": 29.118,
+    "end": 29.618
+   },
+   {
+    "w": "without",
+    "start": 29.618,
+    "end": 30.138
+   },
+   {
+    "w": "ripping",
+    "start": 30.138,
+    "end": 30.498
+   },
+   {
+    "w": "her",
+    "start": 30.498,
+    "end": 30.678
+   },
+   {
+    "w": "skin.",
+    "start": 30.678,
+    "end": 30.898
+   }
+  ]
+ },
+ {
+  "i": 10,
+  "char": "filament",
+  "text": "And she leaves me alone. I'm normal!",
+  "start": 31.524,
+  "end": 34.008,
+  "file": "10_filament.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "And",
+    "start": 31.524,
+    "end": 31.784
+   },
+   {
+    "w": "she",
+    "start": 31.784,
+    "end": 31.984
+   },
+   {
+    "w": "leaves",
+    "start": 31.984,
+    "end": 32.224
+   },
+   {
+    "w": "me",
+    "start": 32.224,
+    "end": 32.444
+   },
+   {
+    "w": "alone.",
+    "start": 32.444,
+    "end": 32.804
+   },
+   {
+    "w": "I'm",
+    "start": 33.254,
+    "end": 33.484
+   },
+   {
+    "w": "normal!",
+    "start": 33.484,
+    "end": 33.704
+   }
+  ]
+ },
+ {
+  "i": 11,
+  "char": "bha",
+  "text": "Pore rules.",
+  "start": 35.008,
+  "end": 35.89,
+  "file": "11_bha.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Pore",
+    "start": 35.008,
+    "end": 35.228
+   },
+   {
+    "w": "rules.",
+    "start": 35.228,
+    "end": 35.528
+   }
+  ]
+ },
+ {
+  "i": 12,
+  "char": "bha",
+  "text": "Filaments are normal.",
+  "start": 36.19,
+  "end": 37.252,
+  "file": "12_bha.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Filaments",
+    "start": 36.19,
+    "end": 36.47
+   },
+   {
+    "w": "are",
+    "start": 36.47,
+    "end": 36.71
+   },
+   {
+    "w": "normal.",
+    "start": 36.71,
+    "end": 37.01
+   }
+  ]
+ },
+ {
+  "i": 13,
+  "char": "bha",
+  "text": "Don't rely on pore strips.",
+  "start": 37.602,
+  "end": 39.109,
+  "file": "13_bha.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Don't",
+    "start": 37.602,
+    "end": 37.822
+   },
+   {
+    "w": "rely",
+    "start": 37.822,
+    "end": 38.002
+   },
+   {
+    "w": "on",
+    "start": 38.002,
+    "end": 38.262
+   },
+   {
+    "w": "pore",
+    "start": 38.262,
+    "end": 38.462
+   },
+   {
+    "w": "strips.",
+    "start": 38.462,
+    "end": 38.742
+   }
+  ]
+ },
+ {
+  "i": 14,
+  "char": "bha",
+  "text": "Try salicylic acid, slowly.",
+  "start": 39.459,
+  "end": 41.556,
+  "file": "14_bha.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Try",
+    "start": 39.459,
+    "end": 39.639
+   },
+   {
+    "w": "salicylic",
+    "start": 39.639,
+    "end": 40.379
+   },
+   {
+    "w": "acid,",
+    "start": 40.379,
+    "end": 40.659
+   },
+   {
+    "w": "slowly.",
+    "start": 40.659,
+    "end": 41.199
+   }
+  ]
+ },
+ {
+  "i": 15,
+  "char": "bha",
+  "text": "And don't squeeze your pores.",
+  "start": 41.906,
+  "end": 43.511,
+  "file": "15_bha.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "And",
+    "start": 41.906,
+    "end": 42.066
+   },
+   {
+    "w": "don't",
+    "start": 42.066,
+    "end": 42.446
+   },
+   {
+    "w": "squeeze",
+    "start": 42.446,
+    "end": 42.666
+   },
+   {
+    "w": "your",
+    "start": 42.666,
+    "end": 42.886
+   },
+   {
+    "w": "pores.",
+    "start": 42.886,
+    "end": 43.126
+   }
+  ]
+ },
+ {
+  "i": 16,
+  "char": "strip",
+  "text": "So I'm just a sticker now.",
+  "start": 43.961,
+  "end": 45.196,
+  "file": "16_strip.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "So",
+    "start": 43.961,
+    "end": 44.041
+   },
+   {
+    "w": "I'm",
+    "start": 44.041,
+    "end": 44.281
+   },
+   {
+    "w": "just",
+    "start": 44.281,
+    "end": 44.401
+   },
+   {
+    "w": "a",
+    "start": 44.401,
+    "end": 44.521
+   },
+   {
+    "w": "sticker",
+    "start": 44.521,
+    "end": 44.781
+   },
+   {
+    "w": "now.",
+    "start": 44.781,
+    "end": 45.061
+   }
+  ]
+ }
+]

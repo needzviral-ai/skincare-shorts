@@ -1,0 +1,18 @@
+[
+ {"name": "scrub_in",   "sfx": "whoosh",   "line": "grind",     "anchor": "start", "offset": -0.4, "gain": 0.6},
+ {"name": "hard",       "sfx": "pop_low",  "line": "grind",     "anchor": "word", "word": "Hard", "offset": 0.0, "gain": 0.6},
+ {"name": "scrub_go",   "sfx": "whoosh_down", "line": "results", "anchor": "end",  "offset": 0.05, "gain": 0.55},
+ {"name": "crack1",     "sfx": "crack",    "line": "loose",     "anchor": "start", "offset": -0.15, "gain": 0.5},
+ {"name": "cream_in",   "sfx": "whoosh",   "line": "cream_in",  "anchor": "start", "offset": -0.4, "gain": 0.55},
+ {"name": "sand_buzz",  "sfx": "buzzer",   "line": "cream_in",  "anchor": "word", "word": "sandpaper", "offset": 0.0, "gain": 0.25},
+ {"name": "fix",        "sfx": "squirt",   "line": "fix",       "anchor": "word", "word": "moisturiser", "offset": 0.0, "gain": 0.55},
+ {"name": "splat",      "sfx": "splat",    "line": "fix",       "anchor": "end",   "offset": 0.1, "gain": 0.45},
+ {"name": "better_ding","sfx": "ding",     "line": "better",    "anchor": "start", "offset": 0.3, "gain": 0.4},
+ {"name": "clipboard",  "sfx": "whoosh",   "line": "remember",  "anchor": "start", "offset": -0.3, "gain": 0.55},
+ {"name": "rule1",      "sfx": "buzzer",   "line": "rule1",     "anchor": "start", "offset": 0.1, "gain": 0.3},
+ {"name": "rule2",      "sfx": "ding",     "line": "rule2",     "anchor": "start", "offset": 0.1, "gain": 0.4},
+ {"name": "rule3",      "sfx": "ding",     "line": "rule3",     "anchor": "start", "offset": 0.1, "gain": 0.4},
+ {"name": "rule4",      "sfx": "buzzer",   "line": "rule4",     "anchor": "start", "offset": 0.1, "gain": 0.3},
+ {"name": "peek",                          "line": "outro",     "anchor": "start", "offset": 0.0},
+ {"name": "legday",     "sfx": "pop_low",  "line": "outro",     "anchor": "word", "word": "leg", "offset": 0.0, "gain": 0.5}
+]

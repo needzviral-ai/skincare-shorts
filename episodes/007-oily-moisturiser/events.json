@@ -1,0 +1,17 @@
+[
+ {"name": "oil_pop",    "sfx": "pop",      "line": "hey",       "anchor": "start", "offset": -0.3, "gain": 0.55},
+ {"name": "toner_in",   "sfx": "whoosh",   "line": "toner_in",  "anchor": "start", "offset": -0.4, "gain": 0.6},
+ {"name": "spray",      "sfx": "squirt",   "line": "toner_in",  "anchor": "word", "word": "Strip", "offset": 0.0, "gain": 0.55},
+ {"name": "blast",      "sfx": "whoosh",   "line": "toner_in",  "anchor": "end",   "offset": 0.05, "gain": 0.5},
+ {"name": "shiny_back", "sfx": "pop_low",  "line": "flaky",     "anchor": "word", "word": "shiny", "offset": -0.35, "gain": 0.55},
+ {"name": "gel_in",     "sfx": "whoosh",   "line": "hold",      "anchor": "start", "offset": -0.4, "gain": 0.55},
+ {"name": "apply",      "sfx": "squirt",   "line": "water",     "anchor": "end",   "offset": 0.1, "gain": 0.5},
+ {"name": "gel_splat",  "sfx": "splat",    "line": "water",     "anchor": "end",   "offset": 0.5, "gain": 0.5},
+ {"name": "soft_ding",  "sfx": "ding",     "line": "soft",      "anchor": "start", "offset": 0.3, "gain": 0.4},
+ {"name": "clipboard",  "sfx": "whoosh",   "line": "remember",  "anchor": "start", "offset": -0.3, "gain": 0.55},
+ {"name": "rule1",      "sfx": "ding",     "line": "rule1",     "anchor": "start", "offset": 0.1, "gain": 0.4},
+ {"name": "rule2",      "sfx": "ding",     "line": "rule2",     "anchor": "start", "offset": 0.1, "gain": 0.4},
+ {"name": "rule3",      "sfx": "ding",     "line": "rule3",     "anchor": "start", "offset": 0.1, "gain": 0.4},
+ {"name": "rule4",      "sfx": "buzzer",   "line": "rule4",     "anchor": "start", "offset": 0.1, "gain": 0.3},
+ {"name": "peek",                          "line": "outro",     "anchor": "start", "offset": 0.0}
+]

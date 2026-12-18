@@ -1,0 +1,118 @@
+{
+ "lines": [
+  {
+   "id": "hello",
+   "char": "retinol",
+   "text": "Evening, skin. I'm retinol. [pause 0.3] Let's speed things up.",
+   "gap": 0.25
+  },
+  {
+   "id": "whoa",
+   "char": "cells",
+   "text": "Speed what up? Whoa! We're moving!",
+   "gap": 0.3
+  },
+  {
+   "id": "hiding",
+   "char": "clog",
+   "text": "Hey! [gasp] I was hiding down here!",
+   "gap": 1.0
+  },
+  {
+   "id": "spot",
+   "char": "clog",
+   "text": "Great. Now I'm a spot. Thanks a lot.",
+   "gap": 0.25
+  },
+  {
+   "id": "purge",
+   "char": "retinol",
+   "text": "Relax. That's a purge. You were coming out anyway.",
+   "gap": 0.25
+  },
+  {
+   "id": "wait",
+   "char": "clog",
+   "text": "So she just has to wait?",
+   "gap": 0.25
+  },
+  {
+   "id": "weeks",
+   "char": "retinol",
+   "text": "Usually a few weeks, in the places she normally breaks out.",
+   "gap": 0.9
+  },
+  {
+   "id": "newbie",
+   "char": "newbie",
+   "text": "Hi! [chuckle] I'm new here.",
+   "gap": 0.25
+  },
+  {
+   "id": "hmm",
+   "char": "retinol",
+   "text": "Hmm. [pause 0.4] New spot, new place? That's not a purge.",
+   "gap": 0.25
+  },
+  {
+   "id": "what",
+   "char": "newbie",
+   "text": "Then what am I?",
+   "gap": 0.25
+  },
+  {
+   "id": "breakout",
+   "char": "retinol",
+   "text": "A breakout. Or irritation. Something needs to change.",
+   "gap": 0.25
+  },
+  {
+   "id": "burns",
+   "char": "cells",
+   "text": "And it burns! Is burning normal?",
+   "gap": 0.25
+  },
+  {
+   "id": "slow",
+   "char": "retinol",
+   "text": "No. Burning means slow down.",
+   "gap": 1.0
+  },
+  {
+   "id": "remember",
+   "char": "retinol",
+   "text": "Retinol rules.",
+   "gap": 0.3
+  },
+  {
+   "id": "rule1",
+   "char": "retinol",
+   "text": "Start two or three nights a week.",
+   "gap": 0.35
+  },
+  {
+   "id": "rule2",
+   "char": "retinol",
+   "text": "Use a pea sized amount.",
+   "gap": 0.35
+  },
+  {
+   "id": "rule3",
+   "char": "retinol",
+   "text": "Wear sunscreen every morning.",
+   "gap": 0.35
+  },
+  {
+   "id": "rule4",
+   "char": "retinol",
+   "text": "And don't push through burning.",
+   "gap": 0.45
+  },
+  {
+   "id": "outro",
+   "char": "clog",
+   "text": "Fine. [sigh] I'll see myself out.",
+   "gap": 1.2
+  }
+ ]
+}

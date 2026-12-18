@@ -10,7 +10,8 @@ const wavy = (y: number, amp: number, len: number, phase = 0) => {
 };
 
 /** Bathroom above, cross-section of skin below. `redness` tints the area around the spot. */
-export const Background: React.FC<{ redness?: number; spotX?: number }> = ({ redness = 0, spotX = 540 }) => {
+export const Background: React.FC<{ redness?: number; spotX?: number; scene?: "bathroom" | "outdoor"; t?: number; gloom?: number }> = ({
+  redness = 0, spotX = 540, scene = "bathroom", t = 0, gloom = 0 }) => {
   const tiles = [];
   for (let x = 0; x <= 1080; x += 135) tiles.push(<line key={"v" + x} x1={x} x2={x} y1={0} y2={SURFACE_Y} stroke="#A8D8E3" strokeWidth={5} />);
   for (let y = 0; y <= SURFACE_Y; y += 135) tiles.push(<line key={"h" + y} x1={0} x2={1080} y1={y} y2={y} stroke="#A8D8E3" strokeWidth={5} />);
@@ -33,11 +34,28 @@ export const Background: React.FC<{ redness?: number; spotX?: number }> = ({ red
         <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
           <stop offset="0" stopColor="#F4FDFF" /><stop offset="1" stopColor="#A9D9E6" />
         </linearGradient>
+        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stopColor="#7CCBFF" /><stop offset="1" stopColor="#D6F1FF" />
+        </linearGradient>
         <radialGradient id="red" cx="0.5" cy="0.5" r="0.5">
           <stop offset="0" stopColor="#FF3B3B" stopOpacity={0.75} /><stop offset="1" stopColor="#FF3B3B" stopOpacity={0} />
         </radialGradient>
       </defs>
-      {/* bathroom */}
+      {scene === "outdoor" ? (
+        <g>
+          <rect x={0} y={0} width={1080} height={SURFACE_Y} fill="url(#sky)" />
+          <rect x={0} y={0} width={1080} height={SURFACE_Y} fill="#8E9AAE" opacity={0.45 * gloom} />
+          <g transform={`translate(860 190) rotate(${t * 12})`}>
+            {Array.from({ length: 12 }).map((_, i) => (
+              <path key={i} d="M 0 -120 L 16 -178 L -16 -178 Z" fill="#FFD84D" stroke={OUTLINE} strokeWidth={6} strokeLinejoin="round" transform={`rotate(${i * 30})`} />
+            ))}
+            <circle r={104} fill="#FFD84D" stroke={OUTLINE} strokeWidth={10} />
+          </g>
+          <path d="M -40 760 C 160 620 330 640 520 720 C 700 640 900 600 1120 700 L 1120 830 L -40 830 Z" fill="#7FD08A" stroke={OUTLINE} strokeWidth={8} />
+          <path d="M -40 800 C 200 730 420 760 620 790 C 820 760 980 740 1120 770 L 1120 830 L -40 830 Z" fill="#5DBB6E" />
+        </g>
+      ) : (
+        <g>
       <rect x={0} y={0} width={1080} height={SURFACE_Y} fill="url(#bath)" />
       {tiles}
       <rect x={640} y={90} width={340} height={430} rx={60} fill="url(#glass)" stroke={OUTLINE} strokeWidth={10} />
@@ -52,6 +70,8 @@ export const Background: React.FC<{ redness?: number; spotX?: number }> = ({ red
         <path d="M -40 0 L -32 -70 L 32 -70 L 40 0 Z" fill="#FFD36B" stroke={OUTLINE} strokeWidth={8} strokeLinejoin="round" />
         <path d="M 0 -70 C -50 -130 -60 -150 -20 -170 M 0 -70 C 40 -140 60 -150 30 -180 M 0 -70 L 0 -150" stroke="#4DB36B" strokeWidth={14} strokeLinecap="round" fill="none" />
       </g>
+        </g>
+      )}
       {/* skin layers */}
       <rect x={0} y={SURFACE_Y} width={1080} height={1100} fill="#F6C6A9" />
       {epi}

@@ -1,0 +1,18 @@
+[
+ {"name": "retinol_in",  "sfx": "whoosh",   "line": "hello",    "anchor": "start", "offset": -0.4, "gain": 0.6},
+ {"name": "drop",        "sfx": "pop",      "line": "hello",    "anchor": "end",   "offset": 0.05, "gain": 0.5},
+ {"name": "turnover",    "sfx": "whoosh",   "line": "whoa",     "anchor": "start", "offset": -0.1, "gain": 0.45},
+ {"name": "clog_rise",   "sfx": "whoosh",   "line": "hiding",   "anchor": "start", "offset": 0.0, "gain": 0.5},
+ {"name": "become_spot", "sfx": "pop_low",  "line": "spot",     "anchor": "word", "word": "spot", "offset": 0.0, "gain": 0.6},
+ {"name": "newbie_pop",  "sfx": "pop",      "line": "newbie",   "anchor": "start", "offset": -0.25, "gain": 0.6},
+ {"name": "not_purge",   "sfx": "buzzer",   "line": "hmm",      "anchor": "word", "word": "purge", "offset": 0.1, "gain": 0.3},
+ {"name": "burn",        "sfx": "crack",    "line": "burns",    "anchor": "start", "offset": -0.1, "gain": 0.45},
+ {"name": "calm",        "sfx": "shrink",   "line": "slow",     "anchor": "end",   "offset": 0.1, "gain": 0.55},
+ {"name": "clipboard",   "sfx": "whoosh",   "line": "remember", "anchor": "start", "offset": -0.3, "gain": 0.55},
+ {"name": "rule1",       "sfx": "ding",     "line": "rule1",    "anchor": "start", "offset": 0.1, "gain": 0.4},
+ {"name": "rule2",       "sfx": "ding",     "line": "rule2",    "anchor": "start", "offset": 0.1, "gain": 0.4},
+ {"name": "rule3",       "sfx": "ding",     "line": "rule3",    "anchor": "start", "offset": 0.1, "gain": 0.4},
+ {"name": "rule4",       "sfx": "buzzer",   "line": "rule4",    "anchor": "start", "offset": 0.1, "gain": 0.3},
+ {"name": "peek",                           "line": "outro",    "anchor": "start", "offset": 0.0},
+ {"name": "clog_leave",                     "line": "outro",    "anchor": "end",   "offset": 0.1}
+]

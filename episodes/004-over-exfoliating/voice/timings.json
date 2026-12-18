@@ -1,0 +1,816 @@
+[
+ {
+  "i": 0,
+  "char": "scrub",
+  "text": "Rise and grind! I'm scrub, and today we scrub.  Hard!",
+  "start": 0.25,
+  "end": 4.447,
+  "file": "00_scrub.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Rise",
+    "start": 0.25,
+    "end": 0.53
+   },
+   {
+    "w": "and",
+    "start": 0.53,
+    "end": 0.75
+   },
+   {
+    "w": "grind!",
+    "start": 0.75,
+    "end": 0.93
+   },
+   {
+    "w": "I'm",
+    "start": 1.59,
+    "end": 1.67
+   },
+   {
+    "w": "scrub,",
+    "start": 1.67,
+    "end": 2.03
+   },
+   {
+    "w": "and",
+    "start": 2.36,
+    "end": 2.4
+   },
+   {
+    "w": "today",
+    "start": 2.4,
+    "end": 2.7
+   },
+   {
+    "w": "we",
+    "start": 3.04,
+    "end": 3.14
+   },
+   {
+    "w": "scrub.",
+    "start": 3.14,
+    "end": 3.5
+   },
+   {
+    "w": "Hard!",
+    "start": 3.9,
+    "end": 4.22
+   }
+  ]
+ },
+ {
+  "i": 1,
+  "char": "barrier",
+  "text": "Hi. I'm her skin barrier. Please be gentle.",
+  "start": 4.697,
+  "end": 8.314,
+  "file": "01_barrier.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Hi.",
+    "start": 4.697,
+    "end": 5.017
+   },
+   {
+    "w": "I'm",
+    "start": 5.397,
+    "end": 5.777
+   },
+   {
+    "w": "her",
+    "start": 5.777,
+    "end": 5.917
+   },
+   {
+    "w": "skin",
+    "start": 5.917,
+    "end": 6.197
+   },
+   {
+    "w": "barrier.",
+    "start": 6.197,
+    "end": 6.537
+   },
+   {
+    "w": "Please",
+    "start": 7.377,
+    "end": 7.377
+   },
+   {
+    "w": "be",
+    "start": 7.377,
+    "end": 7.617
+   },
+   {
+    "w": "gentle.",
+    "start": 7.617,
+    "end": 7.957
+   }
+  ]
+ },
+ {
+  "i": 2,
+  "char": "scrub",
+  "text": "Gentle?  Gentle doesn't get results!",
+  "start": 8.564,
+  "end": 11.149,
+  "file": "02_scrub.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Gentle?",
+    "start": 8.564,
+    "end": 8.824
+   },
+   {
+    "w": "Gentle",
+    "start": 9.224,
+    "end": 9.984
+   },
+   {
+    "w": "doesn't",
+    "start": 9.984,
+    "end": 10.384
+   },
+   {
+    "w": "get",
+    "start": 10.384,
+    "end": 10.504
+   },
+   {
+    "w": "results!",
+    "start": 10.504,
+    "end": 10.744
+   }
+  ]
+ },
+ {
+  "i": 3,
+  "char": "barrier",
+  "text": "Ow! My bricks are coming loose!",
+  "start": 11.849,
+  "end": 13.907,
+  "file": "03_barrier.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Ow!",
+    "start": 11.849,
+    "end": 12.129
+   },
+   {
+    "w": "My",
+    "start": 12.489,
+    "end": 12.549
+   },
+   {
+    "w": "bricks",
+    "start": 12.549,
+    "end": 12.809
+   },
+   {
+    "w": "are",
+    "start": 12.809,
+    "end": 13.089
+   },
+   {
+    "w": "coming",
+    "start": 13.089,
+    "end": 13.309
+   },
+   {
+    "w": "loose!",
+    "start": 13.309,
+    "end": 13.609
+   }
+  ]
+ },
+ {
+  "i": 4,
+  "char": "barrier",
+  "text": "Now she's red and tight, and everything stings.",
+  "start": 14.157,
+  "end": 17.481,
+  "file": "04_barrier.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Now",
+    "start": 14.157,
+    "end": 14.457
+   },
+   {
+    "w": "she's",
+    "start": 14.457,
+    "end": 14.837
+   },
+   {
+    "w": "red",
+    "start": 14.837,
+    "end": 15.057
+   },
+   {
+    "w": "and",
+    "start": 15.057,
+    "end": 15.217
+   },
+   {
+    "w": "tight,",
+    "start": 15.217,
+    "end": 15.557
+   },
+   {
+    "w": "and",
+    "start": 15.557,
+    "end": 15.957
+   },
+   {
+    "w": "everything",
+    "start": 15.957,
+    "end": 16.477
+   },
+   {
+    "w": "stings.",
+    "start": 16.477,
+    "end": 17.177
+   }
+  ]
+ },
+ {
+  "i": 5,
+  "char": "scrub",
+  "text": "Tight means clean, baby!",
+  "start": 17.731,
+  "end": 19.124,
+  "file": "05_scrub.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Tight",
+    "start": 17.731,
+    "end": 17.911
+   },
+   {
+    "w": "means",
+    "start": 17.911,
+    "end": 18.111
+   },
+   {
+    "w": "clean,",
+    "start": 18.111,
+    "end": 18.411
+   },
+   {
+    "w": "baby!",
+    "start": 18.631,
+    "end": 18.851
+   }
+  ]
+ },
+ {
+  "i": 6,
+  "char": "cream",
+  "text": "Actually, tight means dry. Step aside, sandpaper.",
+  "start": 19.474,
+  "end": 23.19,
+  "file": "06_cream.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Actually,",
+    "start": 19.474,
+    "end": 19.854
+   },
+   {
+    "w": "tight",
+    "start": 20.194,
+    "end": 20.414
+   },
+   {
+    "w": "means",
+    "start": 20.414,
+    "end": 20.734
+   },
+   {
+    "w": "dry.",
+    "start": 20.734,
+    "end": 21.154
+   },
+   {
+    "w": "Step",
+    "start": 21.674,
+    "end": 21.814
+   },
+   {
+    "w": "aside,",
+    "start": 21.814,
+    "end": 22.134
+   },
+   {
+    "w": "sandpaper.",
+    "start": 22.474,
+    "end": 22.854
+   }
+  ]
+ },
+ {
+  "i": 7,
+  "char": "scrub",
+  "text": "Sandpaper?  I'm exfoliating!",
+  "start": 23.49,
+  "end": 25.958,
+  "file": "07_scrub.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Sandpaper?",
+    "start": 23.49,
+    "end": 24.05
+   },
+   {
+    "w": "I'm",
+    "start": 24.86,
+    "end": 24.96
+   },
+   {
+    "w": "exfoliating!",
+    "start": 24.96,
+    "end": 25.7
+   }
+  ]
+ },
+ {
+  "i": 8,
+  "char": "cream",
+  "text": "You're over exfoliating. Her barrier keeps water in and irritants out.",
+  "start": 26.208,
+  "end": 30.689,
+  "file": "08_cream.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "You're",
+    "start": 26.208,
+    "end": 26.408
+   },
+   {
+    "w": "over",
+    "start": 26.408,
+    "end": 26.748
+   },
+   {
+    "w": "exfoliating.",
+    "start": 26.748,
+    "end": 27.548
+   },
+   {
+    "w": "Her",
+    "start": 28.088,
+    "end": 28.168
+   },
+   {
+    "w": "barrier",
+    "start": 28.168,
+    "end": 28.528
+   },
+   {
+    "w": "keeps",
+    "start": 28.528,
+    "end": 28.828
+   },
+   {
+    "w": "water",
+    "start": 28.828,
+    "end": 29.128
+   },
+   {
+    "w": "in",
+    "start": 29.128,
+    "end": 29.528
+   },
+   {
+    "w": "and",
+    "start": 29.528,
+    "end": 29.748
+   },
+   {
+    "w": "irritants",
+    "start": 29.748,
+    "end": 30.228
+   },
+   {
+    "w": "out.",
+    "start": 30.228,
+    "end": 30.448
+   }
+  ]
+ },
+ {
+  "i": 9,
+  "char": "cream",
+  "text": "So no scrubbing for now. Just a gentle wash and a rich moisturiser.",
+  "start": 30.939,
+  "end": 35.168,
+  "file": "09_cream.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "So",
+    "start": 30.939,
+    "end": 31.139
+   },
+   {
+    "w": "no",
+    "start": 31.139,
+    "end": 31.399
+   },
+   {
+    "w": "scrubbing",
+    "start": 31.399,
+    "end": 31.819
+   },
+   {
+    "w": "for",
+    "start": 31.819,
+    "end": 31.999
+   },
+   {
+    "w": "now.",
+    "start": 31.999,
+    "end": 32.179
+   },
+   {
+    "w": "Just",
+    "start": 32.559,
+    "end": 32.829
+   },
+   {
+    "w": "a",
+    "start": 32.829,
+    "end": 32.969
+   },
+   {
+    "w": "gentle",
+    "start": 32.969,
+    "end": 33.249
+   },
+   {
+    "w": "wash",
+    "start": 33.249,
+    "end": 33.569
+   },
+   {
+    "w": "and",
+    "start": 33.569,
+    "end": 34.009
+   },
+   {
+    "w": "a",
+    "start": 34.009,
+    "end": 34.109
+   },
+   {
+    "w": "rich",
+    "start": 34.109,
+    "end": 34.289
+   },
+   {
+    "w": "moisturiser.",
+    "start": 34.289,
+    "end": 34.949
+   }
+  ]
+ },
+ {
+  "i": 10,
+  "char": "barrier",
+  "text": "Oh.  That's so much better.",
+  "start": 35.968,
+  "end": 38.57,
+  "file": "10_barrier.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Oh.",
+    "start": 35.968,
+    "end": 36.268
+   },
+   {
+    "w": "That's",
+    "start": 36.648,
+    "end": 37.648
+   },
+   {
+    "w": "so",
+    "start": 37.648,
+    "end": 37.828
+   },
+   {
+    "w": "much",
+    "start": 37.828,
+    "end": 37.988
+   },
+   {
+    "w": "better.",
+    "start": 37.988,
+    "end": 38.208
+   }
+  ]
+ },
+ {
+  "i": 11,
+  "char": "scrub",
+  "text": "So I'm fired?",
+  "start": 38.82,
+  "end": 39.896,
+  "file": "11_scrub.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "So",
+    "start": 38.82,
+    "end": 39.02
+   },
+   {
+    "w": "I'm",
+    "start": 39.18,
+    "end": 39.36
+   },
+   {
+    "w": "fired?",
+    "start": 39.36,
+    "end": 39.6
+   }
+  ]
+ },
+ {
+  "i": 12,
+  "char": "cream",
+  "text": "Once or twice a week, max. And gently.",
+  "start": 40.146,
+  "end": 42.933,
+  "file": "12_cream.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Once",
+    "start": 40.146,
+    "end": 40.386
+   },
+   {
+    "w": "or",
+    "start": 40.386,
+    "end": 40.506
+   },
+   {
+    "w": "twice",
+    "start": 40.506,
+    "end": 40.746
+   },
+   {
+    "w": "a",
+    "start": 40.746,
+    "end": 40.886
+   },
+   {
+    "w": "week,",
+    "start": 40.886,
+    "end": 41.086
+   },
+   {
+    "w": "max.",
+    "start": 41.086,
+    "end": 41.606
+   },
+   {
+    "w": "And",
+    "start": 42.106,
+    "end": 42.326
+   },
+   {
+    "w": "gently.",
+    "start": 42.326,
+    "end": 42.546
+   }
+  ]
+ },
+ {
+  "i": 13,
+  "char": "cream",
+  "text": "Barrier rules.",
+  "start": 43.733,
+  "end": 44.663,
+  "file": "13_cream.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Barrier",
+    "start": 43.733,
+    "end": 44.033
+   },
+   {
+    "w": "rules.",
+    "start": 44.033,
+    "end": 44.333
+   }
+  ]
+ },
+ {
+  "i": 14,
+  "char": "cream",
+  "text": "Don't scrub every day.",
+  "start": 44.963,
+  "end": 46.409,
+  "file": "14_cream.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Don't",
+    "start": 44.963,
+    "end": 45.223
+   },
+   {
+    "w": "scrub",
+    "start": 45.223,
+    "end": 45.463
+   },
+   {
+    "w": "every",
+    "start": 45.463,
+    "end": 45.823
+   },
+   {
+    "w": "day.",
+    "start": 45.823,
+    "end": 46.163
+   }
+  ]
+ },
+ {
+  "i": 15,
+  "char": "cream",
+  "text": "Then moisturise straight after.",
+  "start": 46.759,
+  "end": 48.253,
+  "file": "15_cream.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Then",
+    "start": 46.759,
+    "end": 46.899
+   },
+   {
+    "w": "moisturise",
+    "start": 46.899,
+    "end": 47.379
+   },
+   {
+    "w": "straight",
+    "start": 47.379,
+    "end": 47.619
+   },
+   {
+    "w": "after.",
+    "start": 47.619,
+    "end": 48.019
+   }
+  ]
+ },
+ {
+  "i": 16,
+  "char": "cream",
+  "text": "If it stings, stop and let it heal.",
+  "start": 48.603,
+  "end": 51.268,
+  "file": "16_cream.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "If",
+    "start": 48.603,
+    "end": 48.743
+   },
+   {
+    "w": "it",
+    "start": 48.743,
+    "end": 48.843
+   },
+   {
+    "w": "stings,",
+    "start": 48.843,
+    "end": 49.403
+   },
+   {
+    "w": "stop",
+    "start": 49.683,
+    "end": 50.063
+   },
+   {
+    "w": "and",
+    "start": 50.063,
+    "end": 50.483
+   },
+   {
+    "w": "let",
+    "start": 50.483,
+    "end": 50.643
+   },
+   {
+    "w": "it",
+    "start": 50.643,
+    "end": 50.823
+   },
+   {
+    "w": "heal.",
+    "start": 50.823,
+    "end": 51.043
+   }
+  ]
+ },
+ {
+  "i": 17,
+  "char": "cream",
+  "text": "Never exfoliate sunburnt skin.",
+  "start": 51.618,
+  "end": 53.961,
+  "file": "17_cream.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Never",
+    "start": 51.618,
+    "end": 51.918
+   },
+   {
+    "w": "exfoliate",
+    "start": 51.918,
+    "end": 52.758
+   },
+   {
+    "w": "sunburnt",
+    "start": 52.758,
+    "end": 53.478
+   },
+   {
+    "w": "skin.",
+    "start": 53.478,
+    "end": 53.678
+   }
+  ]
+ },
+ {
+  "i": 18,
+  "char": "scrub",
+  "text": "Once a week?  Fine. I'll do leg day.",
+  "start": 54.411,
+  "end": 56.909,
+  "file": "18_scrub.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Once",
+    "start": 54.411,
+    "end": 54.631
+   },
+   {
+    "w": "a",
+    "start": 54.631,
+    "end": 54.771
+   },
+   {
+    "w": "week?",
+    "start": 54.771,
+    "end": 54.971
+   },
+   {
+    "w": "Fine.",
+    "start": 55.271,
+    "end": 55.681
+   },
+   {
+    "w": "I'll",
+    "start": 55.961,
+    "end": 56.121
+   },
+   {
+    "w": "do",
+    "start": 56.121,
+    "end": 56.241
+   },
+   {
+    "w": "leg",
+    "start": 56.241,
+    "end": 56.481
+   },
+   {
+    "w": "day.",
+    "start": 56.481,
+    "end": 56.701
+   }
+  ]
+ }
+]

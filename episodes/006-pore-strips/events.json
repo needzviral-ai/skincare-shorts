@@ -1,0 +1,16 @@
+[
+ {"name": "strip_in",   "sfx": "whoosh",   "line": "rip",       "anchor": "start", "offset": -0.35, "gain": 0.6},
+ {"name": "stick",      "sfx": "splat",    "line": "rip",       "anchor": "end",   "offset": 0.1, "gain": 0.55},
+ {"name": "rip",        "sfx": "crack",    "line": "count",     "anchor": "end",   "offset": 0.35, "gain": 0.6},
+ {"name": "rip_pop",    "sfx": "pop",      "line": "count",     "anchor": "end",   "offset": 0.4, "gain": 0.5},
+ {"name": "back_ding",  "sfx": "pop_low",  "line": "back",      "anchor": "word", "word": "back", "offset": 0.0, "gain": 0.4},
+ {"name": "bha_in",     "sfx": "whoosh",   "line": "bha_in",    "anchor": "start", "offset": -0.4, "gain": 0.55},
+ {"name": "drop",       "sfx": "pop",      "line": "oil",       "anchor": "word", "word": "loosen", "offset": 0.0, "gain": 0.45},
+ {"name": "soothe",     "sfx": "ding",     "line": "oil",       "anchor": "end",   "offset": 0.0, "gain": 0.35},
+ {"name": "clipboard",  "sfx": "whoosh",   "line": "remember",  "anchor": "start", "offset": -0.3, "gain": 0.55},
+ {"name": "rule1",      "sfx": "ding",     "line": "rule1",     "anchor": "start", "offset": 0.1, "gain": 0.4},
+ {"name": "rule2",      "sfx": "buzzer",   "line": "rule2",     "anchor": "start", "offset": 0.1, "gain": 0.3},
+ {"name": "rule3",      "sfx": "ding",     "line": "rule3",     "anchor": "start", "offset": 0.1, "gain": 0.4},
+ {"name": "rule4",      "sfx": "buzzer",   "line": "rule4",     "anchor": "start", "offset": 0.1, "gain": 0.3},
+ {"name": "peek",                          "line": "outro",     "anchor": "start", "offset": 0.0}
+]

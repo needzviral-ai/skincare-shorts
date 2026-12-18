@@ -1,0 +1,106 @@
+{
+ "lines": [
+  {
+   "id": "hey",
+   "char": "filament",
+   "text": "Hey. I'm a sebaceous filament. I live in this pore.",
+   "gap": 0.25
+  },
+  {
+   "id": "rip",
+   "char": "strip",
+   "text": "Not for long! [laugh] Pore strip, ready to rip!",
+   "gap": 0.25
+  },
+  {
+   "id": "dude",
+   "char": "filament",
+   "text": "Dude, I'm not a blackhead. I'm meant to be here.",
+   "gap": 0.25
+  },
+  {
+   "id": "count",
+   "char": "strip",
+   "text": "Three, two, one!",
+   "gap": 1.0
+  },
+  {
+   "id": "gunk",
+   "char": "strip",
+   "text": "Look at all that gunk! Pores cleared forever!",
+   "gap": 0.25
+  },
+  {
+   "id": "back",
+   "char": "filament",
+   "text": "[chuckle] I'll be back in a few weeks.",
+   "gap": 0.25
+  },
+  {
+   "id": "sore",
+   "char": "cells",
+   "text": "And now we're red and sore!",
+   "gap": 0.3
+  },
+  {
+   "id": "bha_in",
+   "char": "bha",
+   "text": "Easy there. Salicylic acid. I work inside the pore.",
+   "gap": 0.3
+  },
+  {
+   "id": "show",
+   "char": "strip",
+   "text": "Inside? Show off.",
+   "gap": 0.25
+  },
+  {
+   "id": "oil",
+   "char": "bha",
+   "text": "I help loosen oil, gently, without ripping her skin.",
+   "gap": 0.25
+  },
+  {
+   "id": "normal",
+   "char": "filament",
+   "text": "And she leaves me alone. I'm normal!",
+   "gap": 1.0
+  },
+  {
+   "id": "remember",
+   "char": "bha",
+   "text": "Pore rules.",
+   "gap": 0.3
+  },
+  {
+   "id": "rule1",
+   "char": "bha",
+   "text": "Filaments are normal.",
+   "gap": 0.35
+  },
+  {
+   "id": "rule2",
+   "char": "bha",
+   "text": "Don't rely on pore strips.",
+   "gap": 0.35
+  },
+  {
+   "id": "rule3",
+   "char": "bha",
+   "text": "Try salicylic acid, slowly.",
+   "gap": 0.35
+  },
+  {
+   "id": "rule4",
+   "char": "bha",
+   "text": "And don't squeeze your pores.",
+   "gap": 0.45
+  },
+  {
+   "id": "outro",
+   "char": "strip",
+   "text": "So I'm just a sticker now.",
+   "gap": 1.2
+  }
+ ]
+}

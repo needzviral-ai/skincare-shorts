@@ -1,0 +1,801 @@
+[
+ {
+  "i": 0,
+  "char": "retinol",
+  "text": "Evening, skin. I'm retinol.  Let's speed things up.",
+  "start": 0.25,
+  "end": 3.487,
+  "file": "00_retinol.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Evening,",
+    "start": 0.25,
+    "end": 0.53
+   },
+   {
+    "w": "skin.",
+    "start": 0.77,
+    "end": 1.05
+   },
+   {
+    "w": "I'm",
+    "start": 1.6,
+    "end": 1.68
+   },
+   {
+    "w": "retinol.",
+    "start": 1.68,
+    "end": 1.96
+   },
+   {
+    "w": "Let's",
+    "start": 2.49,
+    "end": 2.65
+   },
+   {
+    "w": "speed",
+    "start": 2.65,
+    "end": 2.83
+   },
+   {
+    "w": "things",
+    "start": 2.83,
+    "end": 3.07
+   },
+   {
+    "w": "up.",
+    "start": 3.07,
+    "end": 3.29
+   }
+  ]
+ },
+ {
+  "i": 1,
+  "char": "cells",
+  "text": "Speed what up? Whoa! We're moving!",
+  "start": 3.737,
+  "end": 6.305,
+  "file": "01_cells.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Speed",
+    "start": 3.737,
+    "end": 4.157
+   },
+   {
+    "w": "what",
+    "start": 4.157,
+    "end": 4.297
+   },
+   {
+    "w": "up?",
+    "start": 4.297,
+    "end": 4.457
+   },
+   {
+    "w": "Whoa!",
+    "start": 4.737,
+    "end": 5.237
+   },
+   {
+    "w": "We're",
+    "start": 5.237,
+    "end": 5.497
+   },
+   {
+    "w": "moving!",
+    "start": 5.497,
+    "end": 5.917
+   }
+  ]
+ },
+ {
+  "i": 2,
+  "char": "clog",
+  "text": "Hey!  I was hiding down here!",
+  "start": 6.605,
+  "end": 8.566,
+  "file": "02_clog.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Hey!",
+    "start": 6.605,
+    "end": 6.745
+   },
+   {
+    "w": "I",
+    "start": 7.185,
+    "end": 7.455
+   },
+   {
+    "w": "was",
+    "start": 7.455,
+    "end": 7.575
+   },
+   {
+    "w": "hiding",
+    "start": 7.575,
+    "end": 7.795
+   },
+   {
+    "w": "down",
+    "start": 7.795,
+    "end": 8.095
+   },
+   {
+    "w": "here!",
+    "start": 8.095,
+    "end": 8.395
+   }
+  ]
+ },
+ {
+  "i": 3,
+  "char": "clog",
+  "text": "Great. Now I'm a spot. Thanks a lot.",
+  "start": 9.566,
+  "end": 11.874,
+  "file": "03_clog.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Great.",
+    "start": 9.566,
+    "end": 9.766
+   },
+   {
+    "w": "Now",
+    "start": 9.986,
+    "end": 10.206
+   },
+   {
+    "w": "I'm",
+    "start": 10.206,
+    "end": 10.586
+   },
+   {
+    "w": "a",
+    "start": 10.586,
+    "end": 10.646
+   },
+   {
+    "w": "spot.",
+    "start": 10.646,
+    "end": 10.846
+   },
+   {
+    "w": "Thanks",
+    "start": 11.186,
+    "end": 11.346
+   },
+   {
+    "w": "a",
+    "start": 11.346,
+    "end": 11.526
+   },
+   {
+    "w": "lot.",
+    "start": 11.526,
+    "end": 11.686
+   }
+  ]
+ },
+ {
+  "i": 4,
+  "char": "retinol",
+  "text": "Relax. That's a purge. You were coming out anyway.",
+  "start": 12.124,
+  "end": 15.392,
+  "file": "04_retinol.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Relax.",
+    "start": 12.124,
+    "end": 12.384
+   },
+   {
+    "w": "That's",
+    "start": 13.104,
+    "end": 13.244
+   },
+   {
+    "w": "a",
+    "start": 13.244,
+    "end": 13.304
+   },
+   {
+    "w": "purge.",
+    "start": 13.304,
+    "end": 13.564
+   },
+   {
+    "w": "You",
+    "start": 14.244,
+    "end": 14.324
+   },
+   {
+    "w": "were",
+    "start": 14.324,
+    "end": 14.424
+   },
+   {
+    "w": "coming",
+    "start": 14.424,
+    "end": 14.604
+   },
+   {
+    "w": "out",
+    "start": 14.604,
+    "end": 14.824
+   },
+   {
+    "w": "anyway.",
+    "start": 14.824,
+    "end": 15.124
+   }
+  ]
+ },
+ {
+  "i": 5,
+  "char": "clog",
+  "text": "So she just has to wait?",
+  "start": 15.642,
+  "end": 16.797,
+  "file": "05_clog.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "So",
+    "start": 15.642,
+    "end": 15.782
+   },
+   {
+    "w": "she",
+    "start": 15.782,
+    "end": 15.882
+   },
+   {
+    "w": "just",
+    "start": 15.882,
+    "end": 16.062
+   },
+   {
+    "w": "has",
+    "start": 16.062,
+    "end": 16.262
+   },
+   {
+    "w": "to",
+    "start": 16.262,
+    "end": 16.402
+   },
+   {
+    "w": "wait?",
+    "start": 16.402,
+    "end": 16.602
+   }
+  ]
+ },
+ {
+  "i": 6,
+  "char": "retinol",
+  "text": "Usually a few weeks, in the places she normally breaks out.",
+  "start": 17.047,
+  "end": 20.534,
+  "file": "06_retinol.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Usually",
+    "start": 17.047,
+    "end": 17.367
+   },
+   {
+    "w": "a",
+    "start": 17.367,
+    "end": 17.707
+   },
+   {
+    "w": "few",
+    "start": 17.707,
+    "end": 17.887
+   },
+   {
+    "w": "weeks,",
+    "start": 17.887,
+    "end": 18.127
+   },
+   {
+    "w": "in",
+    "start": 18.127,
+    "end": 18.787
+   },
+   {
+    "w": "the",
+    "start": 18.787,
+    "end": 18.887
+   },
+   {
+    "w": "places",
+    "start": 18.887,
+    "end": 19.107
+   },
+   {
+    "w": "she",
+    "start": 19.107,
+    "end": 19.407
+   },
+   {
+    "w": "normally",
+    "start": 19.407,
+    "end": 19.667
+   },
+   {
+    "w": "breaks",
+    "start": 19.667,
+    "end": 19.967
+   },
+   {
+    "w": "out.",
+    "start": 19.967,
+    "end": 20.327
+   }
+  ]
+ },
+ {
+  "i": 7,
+  "char": "newbie",
+  "text": "Hi!  I'm new here.",
+  "start": 21.434,
+  "end": 23.389,
+  "file": "07_newbie.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Hi!",
+    "start": 21.434,
+    "end": 21.694
+   },
+   {
+    "w": "I'm",
+    "start": 22.044,
+    "end": 22.814
+   },
+   {
+    "w": "new",
+    "start": 22.814,
+    "end": 22.934
+   },
+   {
+    "w": "here.",
+    "start": 22.934,
+    "end": 23.214
+   }
+  ]
+ },
+ {
+  "i": 8,
+  "char": "retinol",
+  "text": "Hmm.  New spot, new place? That's not a purge.",
+  "start": 23.639,
+  "end": 27.289,
+  "file": "08_retinol.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Hmm.",
+    "start": 23.639,
+    "end": 23.919
+   },
+   {
+    "w": "New",
+    "start": 24.199,
+    "end": 24.679
+   },
+   {
+    "w": "spot,",
+    "start": 24.679,
+    "end": 24.959
+   },
+   {
+    "w": "new",
+    "start": 25.259,
+    "end": 25.379
+   },
+   {
+    "w": "place?",
+    "start": 25.379,
+    "end": 25.719
+   },
+   {
+    "w": "That's",
+    "start": 26.219,
+    "end": 26.479
+   },
+   {
+    "w": "not",
+    "start": 26.479,
+    "end": 26.579
+   },
+   {
+    "w": "a",
+    "start": 26.579,
+    "end": 26.679
+   },
+   {
+    "w": "purge.",
+    "start": 26.679,
+    "end": 26.919
+   }
+  ]
+ },
+ {
+  "i": 9,
+  "char": "newbie",
+  "text": "Then what am I?",
+  "start": 27.539,
+  "end": 29.197,
+  "file": "09_newbie.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Then",
+    "start": 27.539,
+    "end": 27.839
+   },
+   {
+    "w": "what",
+    "start": 28.119,
+    "end": 28.389
+   },
+   {
+    "w": "am",
+    "start": 28.389,
+    "end": 28.729
+   },
+   {
+    "w": "I?",
+    "start": 28.729,
+    "end": 28.969
+   }
+  ]
+ },
+ {
+  "i": 10,
+  "char": "retinol",
+  "text": "A breakout. Or irritation. Something needs to change.",
+  "start": 29.447,
+  "end": 33.035,
+  "file": "10_retinol.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "A",
+    "start": 29.447,
+    "end": 29.567
+   },
+   {
+    "w": "breakout.",
+    "start": 29.567,
+    "end": 29.887
+   },
+   {
+    "w": "Or",
+    "start": 30.467,
+    "end": 30.647
+   },
+   {
+    "w": "irritation.",
+    "start": 30.647,
+    "end": 30.967
+   },
+   {
+    "w": "Something",
+    "start": 31.667,
+    "end": 32.027
+   },
+   {
+    "w": "needs",
+    "start": 32.027,
+    "end": 32.227
+   },
+   {
+    "w": "to",
+    "start": 32.227,
+    "end": 32.487
+   },
+   {
+    "w": "change.",
+    "start": 32.487,
+    "end": 32.707
+   }
+  ]
+ },
+ {
+  "i": 11,
+  "char": "cells",
+  "text": "And it burns! Is burning normal?",
+  "start": 33.285,
+  "end": 35.399,
+  "file": "11_cells.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "And",
+    "start": 33.285,
+    "end": 33.425
+   },
+   {
+    "w": "it",
+    "start": 33.425,
+    "end": 33.505
+   },
+   {
+    "w": "burns!",
+    "start": 33.505,
+    "end": 33.725
+   },
+   {
+    "w": "Is",
+    "start": 34.445,
+    "end": 34.485
+   },
+   {
+    "w": "burning",
+    "start": 34.485,
+    "end": 34.725
+   },
+   {
+    "w": "normal?",
+    "start": 34.725,
+    "end": 35.105
+   }
+  ]
+ },
+ {
+  "i": 12,
+  "char": "retinol",
+  "text": "No. Burning means slow down.",
+  "start": 35.649,
+  "end": 38.101,
+  "file": "12_retinol.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "No.",
+    "start": 36.109,
+    "end": 36.449
+   },
+   {
+    "w": "Burning",
+    "start": 36.849,
+    "end": 36.969
+   },
+   {
+    "w": "means",
+    "start": 36.969,
+    "end": 37.249
+   },
+   {
+    "w": "slow",
+    "start": 37.249,
+    "end": 37.529
+   },
+   {
+    "w": "down.",
+    "start": 37.529,
+    "end": 37.829
+   }
+  ]
+ },
+ {
+  "i": 13,
+  "char": "retinol",
+  "text": "Retinol rules.",
+  "start": 39.101,
+  "end": 40.134,
+  "file": "13_retinol.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Retinol",
+    "start": 39.101,
+    "end": 39.421
+   },
+   {
+    "w": "rules.",
+    "start": 39.421,
+    "end": 39.721
+   }
+  ]
+ },
+ {
+  "i": 14,
+  "char": "retinol",
+  "text": "Start two or three nights a week.",
+  "start": 40.434,
+  "end": 42.19,
+  "file": "14_retinol.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Start",
+    "start": 40.434,
+    "end": 40.734
+   },
+   {
+    "w": "two",
+    "start": 40.734,
+    "end": 40.994
+   },
+   {
+    "w": "or",
+    "start": 40.994,
+    "end": 41.114
+   },
+   {
+    "w": "three",
+    "start": 41.114,
+    "end": 41.334
+   },
+   {
+    "w": "nights",
+    "start": 41.334,
+    "end": 41.554
+   },
+   {
+    "w": "a",
+    "start": 41.554,
+    "end": 41.794
+   },
+   {
+    "w": "week.",
+    "start": 41.794,
+    "end": 41.954
+   }
+  ]
+ },
+ {
+  "i": 15,
+  "char": "retinol",
+  "text": "Use a pea sized amount.",
+  "start": 42.54,
+  "end": 44.057,
+  "file": "15_retinol.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Use",
+    "start": 42.54,
+    "end": 42.82
+   },
+   {
+    "w": "a",
+    "start": 42.82,
+    "end": 42.92
+   },
+   {
+    "w": "pea",
+    "start": 42.92,
+    "end": 43.16
+   },
+   {
+    "w": "sized",
+    "start": 43.16,
+    "end": 43.5
+   },
+   {
+    "w": "amount.",
+    "start": 43.5,
+    "end": 43.68
+   }
+  ]
+ },
+ {
+  "i": 16,
+  "char": "retinol",
+  "text": "Wear sunscreen every morning.",
+  "start": 44.407,
+  "end": 46.071,
+  "file": "16_retinol.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Wear",
+    "start": 44.407,
+    "end": 44.566
+   },
+   {
+    "w": "sunscreen",
+    "start": 44.566,
+    "end": 44.886
+   },
+   {
+    "w": "every",
+    "start": 44.886,
+    "end": 45.486
+   },
+   {
+    "w": "morning.",
+    "start": 45.486,
+    "end": 45.827
+   }
+  ]
+ },
+ {
+  "i": 17,
+  "char": "retinol",
+  "text": "And don't push through burning.",
+  "start": 46.421,
+  "end": 48.009,
+  "file": "17_retinol.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "And",
+    "start": 46.421,
+    "end": 46.541
+   },
+   {
+    "w": "don't",
+    "start": 46.541,
+    "end": 46.821
+   },
+   {
+    "w": "push",
+    "start": 46.821,
+    "end": 47.021
+   },
+   {
+    "w": "through",
+    "start": 47.021,
+    "end": 47.321
+   },
+   {
+    "w": "burning.",
+    "start": 47.321,
+    "end": 47.701
+   }
+  ]
+ },
+ {
+  "i": 18,
+  "char": "clog",
+  "text": "Fine.  I'll see myself out.",
+  "start": 48.459,
+  "end": 50.703,
+  "file": "18_clog.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Fine.",
+    "start": 48.459,
+    "end": 48.739
+   },
+   {
+    "w": "I'll",
+    "start": 49.159,
+    "end": 49.729
+   },
+   {
+    "w": "see",
+    "start": 49.729,
+    "end": 49.869
+   },
+   {
+    "w": "myself",
+    "start": 49.869,
+    "end": 50.169
+   },
+   {
+    "w": "out.",
+    "start": 50.169,
+    "end": 50.489
+   }
+  ]
+ }
+]

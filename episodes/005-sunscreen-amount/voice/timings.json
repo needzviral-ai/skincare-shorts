@@ -1,0 +1,791 @@
+[
+ {
+  "i": 0,
+  "char": "cloud",
+  "text": "Morning! It's cloudy, so no sunscreen today, right?",
+  "start": 0.25,
+  "end": 3.079,
+  "file": "00_cloud.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Morning!",
+    "start": 0.25,
+    "end": 0.53
+   },
+   {
+    "w": "It's",
+    "start": 1.01,
+    "end": 1.17
+   },
+   {
+    "w": "cloudy,",
+    "start": 1.17,
+    "end": 1.37
+   },
+   {
+    "w": "so",
+    "start": 1.37,
+    "end": 1.79
+   },
+   {
+    "w": "no",
+    "start": 1.79,
+    "end": 1.95
+   },
+   {
+    "w": "sunscreen",
+    "start": 1.95,
+    "end": 2.23
+   },
+   {
+    "w": "today,",
+    "start": 2.23,
+    "end": 2.61
+   },
+   {
+    "w": "right?",
+    "start": 2.77,
+    "end": 2.91
+   }
+  ]
+ },
+ {
+  "i": 1,
+  "char": "spf",
+  "text": "Wrong!  Hi, I'm sunscreen.",
+  "start": 3.329,
+  "end": 5.354,
+  "file": "01_spf.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Wrong!",
+    "start": 3.329,
+    "end": 3.589
+   },
+   {
+    "w": "Hi,",
+    "start": 3.949,
+    "end": 4.309
+   },
+   {
+    "w": "I'm",
+    "start": 4.549,
+    "end": 4.669
+   },
+   {
+    "w": "sunscreen.",
+    "start": 4.669,
+    "end": 4.949
+   }
+  ]
+ },
+ {
+  "i": 2,
+  "char": "ray",
+  "text": "And I'm UVA.  Clouds don't stop me.",
+  "start": 5.604,
+  "end": 8.464,
+  "file": "02_ray.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "And",
+    "start": 5.604,
+    "end": 5.724
+   },
+   {
+    "w": "I'm",
+    "start": 5.724,
+    "end": 5.884
+   },
+   {
+    "w": "UVA.",
+    "start": 5.884,
+    "end": 6.304
+   },
+   {
+    "w": "Clouds",
+    "start": 7.264,
+    "end": 7.324
+   },
+   {
+    "w": "don't",
+    "start": 7.324,
+    "end": 7.784
+   },
+   {
+    "w": "stop",
+    "start": 7.784,
+    "end": 8.064
+   },
+   {
+    "w": "me.",
+    "start": 8.064,
+    "end": 8.304
+   }
+  ]
+ },
+ {
+  "i": 3,
+  "char": "cloud",
+  "text": "Hey! He went straight through me!",
+  "start": 9.464,
+  "end": 11.513,
+  "file": "03_cloud.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Hey!",
+    "start": 9.464,
+    "end": 9.704
+   },
+   {
+    "w": "He",
+    "start": 10.244,
+    "end": 10.384
+   },
+   {
+    "w": "went",
+    "start": 10.384,
+    "end": 10.524
+   },
+   {
+    "w": "straight",
+    "start": 10.524,
+    "end": 10.804
+   },
+   {
+    "w": "through",
+    "start": 10.804,
+    "end": 11.064
+   },
+   {
+    "w": "me!",
+    "start": 11.064,
+    "end": 11.284
+   }
+  ]
+ },
+ {
+  "i": 4,
+  "char": "ray",
+  "text": "Glass too. I'm out here all year round.",
+  "start": 11.763,
+  "end": 14.569,
+  "file": "04_ray.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Glass",
+    "start": 11.763,
+    "end": 12.003
+   },
+   {
+    "w": "too.",
+    "start": 12.003,
+    "end": 12.363
+   },
+   {
+    "w": "I'm",
+    "start": 12.803,
+    "end": 13.033
+   },
+   {
+    "w": "out",
+    "start": 13.033,
+    "end": 13.173
+   },
+   {
+    "w": "here",
+    "start": 13.173,
+    "end": 13.373
+   },
+   {
+    "w": "all",
+    "start": 13.373,
+    "end": 13.633
+   },
+   {
+    "w": "year",
+    "start": 13.633,
+    "end": 13.953
+   },
+   {
+    "w": "round.",
+    "start": 13.953,
+    "end": 14.233
+   }
+  ]
+ },
+ {
+  "i": 5,
+  "char": "cloud",
+  "text": "Don't worry. She put on a tiny dot.",
+  "start": 14.819,
+  "end": 16.981,
+  "file": "05_cloud.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Don't",
+    "start": 14.819,
+    "end": 14.979
+   },
+   {
+    "w": "worry.",
+    "start": 14.979,
+    "end": 15.199
+   },
+   {
+    "w": "She",
+    "start": 15.459,
+    "end": 15.699
+   },
+   {
+    "w": "put",
+    "start": 15.699,
+    "end": 15.819
+   },
+   {
+    "w": "on",
+    "start": 15.819,
+    "end": 16.039
+   },
+   {
+    "w": "a",
+    "start": 16.039,
+    "end": 16.119
+   },
+   {
+    "w": "tiny",
+    "start": 16.119,
+    "end": 16.399
+   },
+   {
+    "w": "dot.",
+    "start": 16.399,
+    "end": 16.719
+   }
+  ]
+ },
+ {
+  "i": 6,
+  "char": "spf",
+  "text": "A dot? That's nowhere near enough.",
+  "start": 17.231,
+  "end": 19.161,
+  "file": "06_spf.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "A",
+    "start": 17.231,
+    "end": 17.351
+   },
+   {
+    "w": "dot?",
+    "start": 17.351,
+    "end": 17.571
+   },
+   {
+    "w": "That's",
+    "start": 17.571,
+    "end": 18.151
+   },
+   {
+    "w": "nowhere",
+    "start": 18.151,
+    "end": 18.371
+   },
+   {
+    "w": "near",
+    "start": 18.371,
+    "end": 18.631
+   },
+   {
+    "w": "enough.",
+    "start": 18.631,
+    "end": 18.911
+   }
+  ]
+ },
+ {
+  "i": 7,
+  "char": "spf",
+  "text": "Two finger lengths for her face and neck.",
+  "start": 19.461,
+  "end": 21.454,
+  "file": "07_spf.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Two",
+    "start": 19.461,
+    "end": 19.601
+   },
+   {
+    "w": "finger",
+    "start": 19.601,
+    "end": 19.881
+   },
+   {
+    "w": "lengths",
+    "start": 19.881,
+    "end": 20.101
+   },
+   {
+    "w": "for",
+    "start": 20.101,
+    "end": 20.381
+   },
+   {
+    "w": "her",
+    "start": 20.381,
+    "end": 20.501
+   },
+   {
+    "w": "face",
+    "start": 20.501,
+    "end": 20.721
+   },
+   {
+    "w": "and",
+    "start": 20.721,
+    "end": 20.981
+   },
+   {
+    "w": "neck.",
+    "start": 20.981,
+    "end": 21.221
+   }
+  ]
+ },
+ {
+  "i": 8,
+  "char": "ray",
+  "text": "Pfft.  It'll wear off by lunch.",
+  "start": 22.454,
+  "end": 24.421,
+  "file": "08_ray.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Pfft.",
+    "start": 22.454,
+    "end": 22.794
+   },
+   {
+    "w": "It'll",
+    "start": 22.994,
+    "end": 23.364
+   },
+   {
+    "w": "wear",
+    "start": 23.364,
+    "end": 23.524
+   },
+   {
+    "w": "off",
+    "start": 23.524,
+    "end": 23.724
+   },
+   {
+    "w": "by",
+    "start": 23.724,
+    "end": 23.904
+   },
+   {
+    "w": "lunch.",
+    "start": 23.904,
+    "end": 24.144
+   }
+  ]
+ },
+ {
+  "i": 9,
+  "char": "spf",
+  "text": "That's why she reapplies every two hours.",
+  "start": 24.671,
+  "end": 26.793,
+  "file": "09_spf.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "That's",
+    "start": 24.671,
+    "end": 24.951
+   },
+   {
+    "w": "why",
+    "start": 24.951,
+    "end": 25.051
+   },
+   {
+    "w": "she",
+    "start": 25.051,
+    "end": 25.251
+   },
+   {
+    "w": "reapplies",
+    "start": 25.251,
+    "end": 25.711
+   },
+   {
+    "w": "every",
+    "start": 25.711,
+    "end": 26.011
+   },
+   {
+    "w": "two",
+    "start": 26.011,
+    "end": 26.271
+   },
+   {
+    "w": "hours.",
+    "start": 26.271,
+    "end": 26.531
+   }
+  ]
+ },
+ {
+  "i": 10,
+  "char": "cloud",
+  "text": "Even after swimming?",
+  "start": 27.043,
+  "end": 28.094,
+  "file": "10_cloud.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Even",
+    "start": 27.043,
+    "end": 27.243
+   },
+   {
+    "w": "after",
+    "start": 27.243,
+    "end": 27.503
+   },
+   {
+    "w": "swimming?",
+    "start": 27.503,
+    "end": 27.843
+   }
+  ]
+ },
+ {
+  "i": 11,
+  "char": "spf",
+  "text": "After swimming, sweating, or towelling off.",
+  "start": 28.344,
+  "end": 30.79,
+  "file": "11_spf.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "After",
+    "start": 28.344,
+    "end": 28.604
+   },
+   {
+    "w": "swimming,",
+    "start": 28.604,
+    "end": 28.864
+   },
+   {
+    "w": "sweating,",
+    "start": 29.224,
+    "end": 29.464
+   },
+   {
+    "w": "or",
+    "start": 29.464,
+    "end": 29.864
+   },
+   {
+    "w": "towelling",
+    "start": 29.864,
+    "end": 30.284
+   },
+   {
+    "w": "off.",
+    "start": 30.284,
+    "end": 30.564
+   }
+  ]
+ },
+ {
+  "i": 12,
+  "char": "ray",
+  "text": "Ugh.  I'll go bother someone else.",
+  "start": 31.09,
+  "end": 33.213,
+  "file": "12_ray.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Ugh.",
+    "start": 31.09,
+    "end": 31.47
+   },
+   {
+    "w": "I'll",
+    "start": 31.88,
+    "end": 32.13
+   },
+   {
+    "w": "go",
+    "start": 32.13,
+    "end": 32.21
+   },
+   {
+    "w": "bother",
+    "start": 32.21,
+    "end": 32.39
+   },
+   {
+    "w": "someone",
+    "start": 32.39,
+    "end": 32.75
+   },
+   {
+    "w": "else.",
+    "start": 32.75,
+    "end": 32.95
+   }
+  ]
+ },
+ {
+  "i": 13,
+  "char": "spf",
+  "text": "Sunscreen rules.",
+  "start": 34.213,
+  "end": 35.307,
+  "file": "13_spf.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Sunscreen",
+    "start": 34.213,
+    "end": 34.713
+   },
+   {
+    "w": "rules.",
+    "start": 34.713,
+    "end": 35.013
+   }
+  ]
+ },
+ {
+  "i": 14,
+  "char": "spf",
+  "text": "Factor thirty or higher, with four star UVA.",
+  "start": 35.607,
+  "end": 38.612,
+  "file": "14_spf.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Factor",
+    "start": 35.607,
+    "end": 35.887
+   },
+   {
+    "w": "thirty",
+    "start": 35.887,
+    "end": 36.267
+   },
+   {
+    "w": "or",
+    "start": 36.267,
+    "end": 36.587
+   },
+   {
+    "w": "higher,",
+    "start": 36.587,
+    "end": 36.907
+   },
+   {
+    "w": "with",
+    "start": 37.247,
+    "end": 37.327
+   },
+   {
+    "w": "four",
+    "start": 37.327,
+    "end": 37.527
+   },
+   {
+    "w": "star",
+    "start": 37.527,
+    "end": 37.807
+   },
+   {
+    "w": "UVA.",
+    "start": 37.807,
+    "end": 38.207
+   }
+  ]
+ },
+ {
+  "i": 15,
+  "char": "spf",
+  "text": "Two finger lengths for face and neck.",
+  "start": 38.962,
+  "end": 40.848,
+  "file": "15_spf.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Two",
+    "start": 38.962,
+    "end": 39.122
+   },
+   {
+    "w": "finger",
+    "start": 39.122,
+    "end": 39.402
+   },
+   {
+    "w": "lengths",
+    "start": 39.402,
+    "end": 39.642
+   },
+   {
+    "w": "for",
+    "start": 39.642,
+    "end": 39.962
+   },
+   {
+    "w": "face",
+    "start": 39.962,
+    "end": 40.162
+   },
+   {
+    "w": "and",
+    "start": 40.162,
+    "end": 40.422
+   },
+   {
+    "w": "neck.",
+    "start": 40.422,
+    "end": 40.622
+   }
+  ]
+ },
+ {
+  "i": 16,
+  "char": "spf",
+  "text": "Reapply every two hours.",
+  "start": 41.198,
+  "end": 43.292,
+  "file": "16_spf.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Reapply",
+    "start": 41.198,
+    "end": 41.678
+   },
+   {
+    "w": "every",
+    "start": 41.678,
+    "end": 42.238
+   },
+   {
+    "w": "two",
+    "start": 42.238,
+    "end": 42.538
+   },
+   {
+    "w": "hours.",
+    "start": 42.538,
+    "end": 42.938
+   }
+  ]
+ },
+ {
+  "i": 17,
+  "char": "spf",
+  "text": "And don't skip it on cloudy days.",
+  "start": 43.642,
+  "end": 45.337,
+  "file": "17_spf.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "And",
+    "start": 43.642,
+    "end": 43.782
+   },
+   {
+    "w": "don't",
+    "start": 43.782,
+    "end": 44.042
+   },
+   {
+    "w": "skip",
+    "start": 44.042,
+    "end": 44.242
+   },
+   {
+    "w": "it",
+    "start": 44.242,
+    "end": 44.402
+   },
+   {
+    "w": "on",
+    "start": 44.402,
+    "end": 44.502
+   },
+   {
+    "w": "cloudy",
+    "start": 44.502,
+    "end": 44.702
+   },
+   {
+    "w": "days.",
+    "start": 44.702,
+    "end": 45.062
+   }
+  ]
+ },
+ {
+  "i": 18,
+  "char": "cloud",
+  "text": "So I'm not sunscreen.  Okay.",
+  "start": 45.787,
+  "end": 47.815,
+  "file": "18_cloud.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "So",
+    "start": 45.787,
+    "end": 45.927
+   },
+   {
+    "w": "I'm",
+    "start": 45.927,
+    "end": 46.247
+   },
+   {
+    "w": "not",
+    "start": 46.247,
+    "end": 46.367
+   },
+   {
+    "w": "sunscreen.",
+    "start": 46.367,
+    "end": 46.727
+   },
+   {
+    "w": "Okay.",
+    "start": 47.397,
+    "end": 47.557
+   }
+  ]
+ }
+]

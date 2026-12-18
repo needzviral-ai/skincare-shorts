@@ -21,15 +21,47 @@
    "topic": "Long hot showers dry out winter skin",
    "posted_for": "2026-12-17T22:47:59+00:00",
    "note": "Posted immediately by mistake; made with the old Kokoro voices, before the quality gate."
+  },
+  {
+   "n": 3,
+   "slug": "003-retinol-purge",
+   "topic": "Retinol purge vs breakout",
+   "posted_for": "2026-12-18T15:30:00+00:00",
+   "note": "Scheduled on Buffer."
+  },
+  {
+   "n": 4,
+   "slug": "004-over-exfoliating",
+   "topic": "Over-exfoliating and a damaged skin barrier",
+   "posted_for": null,
+   "note": "Buffer draft: YouTube allows 1 Buffer post per day; user to upload manually 18 Dec 21:30."
+  },
+  {
+   "n": 5,
+   "slug": "005-sunscreen-amount",
+   "topic": "How much sunscreen, reapplying, cloudy days",
+   "posted_for": null,
+   "note": "Buffer draft (1/day limit); user to upload manually 18 Dec 23:30."
+  },
+  {
+   "n": 6,
+   "slug": "006-pore-strips",
+   "topic": "Pore strips vs sebaceous filaments",
+   "posted_for": null,
+   "note": "Buffer draft (1/day limit); user to upload manually 18 Dec 17:30."
+  },
+  {
+   "n": 7,
+   "slug": "007-oily-moisturiser",
+   "topic": "Oily skin still needs moisturiser",
+   "posted_for": null,
+   "note": "Buffer draft (1/day limit); user to upload manually 18 Dec 19:30."
   }
  ],
  "ideas_not_yet_used": [
-  "Oily skin doesn't need moisturiser",
   "Pores open and close",
-  "No SPF on cloudy days",
   "Scrubbing clears acne",
   "Natural means gentle",
-  "Tight skin means clean",
   "More products means better skin"
  ]
 }

@@ -1,0 +1,771 @@
+[
+ {
+  "i": 0,
+  "char": "oil",
+  "text": "Hey. I'm oil.  She makes a lot of me.",
+  "start": 0.25,
+  "end": 2.975,
+  "file": "00_oil.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Hey.",
+    "start": 0.25,
+    "end": 0.41
+   },
+   {
+    "w": "I'm",
+    "start": 0.73,
+    "end": 0.95
+   },
+   {
+    "w": "oil.",
+    "start": 0.95,
+    "end": 1.15
+   },
+   {
+    "w": "She",
+    "start": 1.73,
+    "end": 1.85
+   },
+   {
+    "w": "makes",
+    "start": 1.85,
+    "end": 2.05
+   },
+   {
+    "w": "a",
+    "start": 2.05,
+    "end": 2.29
+   },
+   {
+    "w": "lot",
+    "start": 2.29,
+    "end": 2.49
+   },
+   {
+    "w": "of",
+    "start": 2.49,
+    "end": 2.63
+   },
+   {
+    "w": "me.",
+    "start": 2.63,
+    "end": 2.81
+   }
+  ]
+ },
+ {
+  "i": 1,
+  "char": "toner",
+  "text": "Not on my watch! Strong toner, coming through! Strip it all!",
+  "start": 3.225,
+  "end": 7.401,
+  "file": "01_toner.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Not",
+    "start": 3.225,
+    "end": 3.405
+   },
+   {
+    "w": "on",
+    "start": 3.405,
+    "end": 3.565
+   },
+   {
+    "w": "my",
+    "start": 3.565,
+    "end": 3.785
+   },
+   {
+    "w": "watch!",
+    "start": 3.785,
+    "end": 4.165
+   },
+   {
+    "w": "Strong",
+    "start": 4.885,
+    "end": 4.885
+   },
+   {
+    "w": "toner,",
+    "start": 4.885,
+    "end": 5.345
+   },
+   {
+    "w": "coming",
+    "start": 5.785,
+    "end": 5.785
+   },
+   {
+    "w": "through!",
+    "start": 5.785,
+    "end": 6.105
+   },
+   {
+    "w": "Strip",
+    "start": 6.625,
+    "end": 6.725
+   },
+   {
+    "w": "it",
+    "start": 6.725,
+    "end": 6.985
+   },
+   {
+    "w": "all!",
+    "start": 6.985,
+    "end": 7.165
+   }
+  ]
+ },
+ {
+  "i": 2,
+  "char": "oil",
+  "text": "Whoa!  Rude.",
+  "start": 8.401,
+  "end": 10.66,
+  "file": "02_oil.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Whoa!",
+    "start": 8.401,
+    "end": 9.021
+   },
+   {
+    "w": "Rude.",
+    "start": 9.721,
+    "end": 10.311
+   }
+  ]
+ },
+ {
+  "i": 3,
+  "char": "cells",
+  "text": "Now we're tight and flaky, and still shiny!",
+  "start": 10.91,
+  "end": 13.23,
+  "file": "03_cells.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Now",
+    "start": 10.91,
+    "end": 11.07
+   },
+   {
+    "w": "we're",
+    "start": 11.07,
+    "end": 11.27
+   },
+   {
+    "w": "tight",
+    "start": 11.27,
+    "end": 11.53
+   },
+   {
+    "w": "and",
+    "start": 11.53,
+    "end": 11.67
+   },
+   {
+    "w": "flaky,",
+    "start": 11.67,
+    "end": 12.01
+   },
+   {
+    "w": "and",
+    "start": 12.01,
+    "end": 12.35
+   },
+   {
+    "w": "still",
+    "start": 12.35,
+    "end": 12.59
+   },
+   {
+    "w": "shiny!",
+    "start": 12.59,
+    "end": 12.95
+   }
+  ]
+ },
+ {
+  "i": 4,
+  "char": "toner",
+  "text": "Shiny? Then skip the moisturiser!",
+  "start": 13.48,
+  "end": 16.024,
+  "file": "04_toner.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Shiny?",
+    "start": 13.48,
+    "end": 13.88
+   },
+   {
+    "w": "Then",
+    "start": 14.42,
+    "end": 14.52
+   },
+   {
+    "w": "skip",
+    "start": 14.52,
+    "end": 14.82
+   },
+   {
+    "w": "the",
+    "start": 14.82,
+    "end": 15.04
+   },
+   {
+    "w": "moisturiser!",
+    "start": 15.04,
+    "end": 15.82
+   }
+  ]
+ },
+ {
+  "i": 5,
+  "char": "gel",
+  "text": "Hold on! Oily skin still needs moisturiser.",
+  "start": 16.374,
+  "end": 19.062,
+  "file": "05_gel.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Hold",
+    "start": 16.374,
+    "end": 16.494
+   },
+   {
+    "w": "on!",
+    "start": 16.494,
+    "end": 16.694
+   },
+   {
+    "w": "Oily",
+    "start": 17.074,
+    "end": 17.254
+   },
+   {
+    "w": "skin",
+    "start": 17.254,
+    "end": 17.674
+   },
+   {
+    "w": "still",
+    "start": 17.674,
+    "end": 18.014
+   },
+   {
+    "w": "needs",
+    "start": 18.014,
+    "end": 18.214
+   },
+   {
+    "w": "moisturiser.",
+    "start": 18.214,
+    "end": 18.874
+   }
+  ]
+ },
+ {
+  "i": 6,
+  "char": "toner",
+  "text": "That's crazy. She's already greasy!",
+  "start": 19.362,
+  "end": 21.241,
+  "file": "06_toner.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "That's",
+    "start": 19.362,
+    "end": 19.502
+   },
+   {
+    "w": "crazy.",
+    "start": 19.502,
+    "end": 19.702
+   },
+   {
+    "w": "She's",
+    "start": 20.162,
+    "end": 20.362
+   },
+   {
+    "w": "already",
+    "start": 20.362,
+    "end": 20.482
+   },
+   {
+    "w": "greasy!",
+    "start": 20.482,
+    "end": 21.022
+   }
+  ]
+ },
+ {
+  "i": 7,
+  "char": "gel",
+  "text": "Oil isn't water.  I'm light, oil free, and I won't clog pores.",
+  "start": 21.491,
+  "end": 25.94,
+  "file": "07_gel.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Oil",
+    "start": 21.491,
+    "end": 21.691
+   },
+   {
+    "w": "isn't",
+    "start": 21.691,
+    "end": 22.131
+   },
+   {
+    "w": "water.",
+    "start": 22.131,
+    "end": 22.431
+   },
+   {
+    "w": "I'm",
+    "start": 22.901,
+    "end": 23.061
+   },
+   {
+    "w": "light,",
+    "start": 23.061,
+    "end": 23.281
+   },
+   {
+    "w": "oil",
+    "start": 23.701,
+    "end": 23.801
+   },
+   {
+    "w": "free,",
+    "start": 23.801,
+    "end": 24.161
+   },
+   {
+    "w": "and",
+    "start": 24.521,
+    "end": 24.581
+   },
+   {
+    "w": "I",
+    "start": 24.581,
+    "end": 24.701
+   },
+   {
+    "w": "won't",
+    "start": 24.701,
+    "end": 25.021
+   },
+   {
+    "w": "clog",
+    "start": 25.021,
+    "end": 25.321
+   },
+   {
+    "w": "pores.",
+    "start": 25.321,
+    "end": 25.521
+   }
+  ]
+ },
+ {
+  "i": 8,
+  "char": "oil",
+  "text": "Oh, she's light. I like her.",
+  "start": 26.94,
+  "end": 28.808,
+  "file": "08_oil.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Oh,",
+    "start": 26.94,
+    "end": 27.12
+   },
+   {
+    "w": "she's",
+    "start": 27.28,
+    "end": 27.52
+   },
+   {
+    "w": "light.",
+    "start": 27.52,
+    "end": 27.72
+   },
+   {
+    "w": "I",
+    "start": 28.12,
+    "end": 28.22
+   },
+   {
+    "w": "like",
+    "start": 28.22,
+    "end": 28.4
+   },
+   {
+    "w": "her.",
+    "start": 28.4,
+    "end": 28.62
+   }
+  ]
+ },
+ {
+  "i": 9,
+  "char": "gel",
+  "text": "Harsh products just leave skin dry and irritated.",
+  "start": 29.058,
+  "end": 31.968,
+  "file": "09_gel.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Harsh",
+    "start": 29.058,
+    "end": 29.258
+   },
+   {
+    "w": "products",
+    "start": 29.258,
+    "end": 29.638
+   },
+   {
+    "w": "just",
+    "start": 29.638,
+    "end": 29.998
+   },
+   {
+    "w": "leave",
+    "start": 29.998,
+    "end": 30.218
+   },
+   {
+    "w": "skin",
+    "start": 30.218,
+    "end": 30.558
+   },
+   {
+    "w": "dry",
+    "start": 30.558,
+    "end": 30.918
+   },
+   {
+    "w": "and",
+    "start": 30.918,
+    "end": 31.198
+   },
+   {
+    "w": "irritated.",
+    "start": 31.198,
+    "end": 31.558
+   }
+  ]
+ },
+ {
+  "i": 10,
+  "char": "cells",
+  "text": "Aah.  So soft.",
+  "start": 32.218,
+  "end": 33.983,
+  "file": "10_cells.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Aah.",
+    "start": 32.218,
+    "end": 32.418
+   },
+   {
+    "w": "So",
+    "start": 32.718,
+    "end": 33.238
+   },
+   {
+    "w": "soft.",
+    "start": 33.238,
+    "end": 33.698
+   }
+  ]
+ },
+ {
+  "i": 11,
+  "char": "toner",
+  "text": "So I'm too harsh?",
+  "start": 34.283,
+  "end": 35.648,
+  "file": "11_toner.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "So",
+    "start": 34.283,
+    "end": 34.463
+   },
+   {
+    "w": "I'm",
+    "start": 34.463,
+    "end": 34.743
+   },
+   {
+    "w": "too",
+    "start": 34.743,
+    "end": 34.963
+   },
+   {
+    "w": "harsh?",
+    "start": 34.963,
+    "end": 35.323
+   }
+  ]
+ },
+ {
+  "i": 12,
+  "char": "gel",
+  "text": "A little.",
+  "start": 35.898,
+  "end": 36.453,
+  "file": "12_gel.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "A",
+    "start": 35.898,
+    "end": 36.018
+   },
+   {
+    "w": "little.",
+    "start": 36.018,
+    "end": 36.178
+   }
+  ]
+ },
+ {
+  "i": 13,
+  "char": "gel",
+  "text": "Oily skin rules.",
+  "start": 37.453,
+  "end": 38.824,
+  "file": "13_gel.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Oily",
+    "start": 37.453,
+    "end": 37.653
+   },
+   {
+    "w": "skin",
+    "start": 37.653,
+    "end": 38.093
+   },
+   {
+    "w": "rules.",
+    "start": 38.093,
+    "end": 38.453
+   }
+  ]
+ },
+ {
+  "i": 14,
+  "char": "gel",
+  "text": "Wash gently, twice a day.",
+  "start": 39.124,
+  "end": 40.937,
+  "file": "14_gel.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Wash",
+    "start": 39.124,
+    "end": 39.324
+   },
+   {
+    "w": "gently,",
+    "start": 39.324,
+    "end": 39.684
+   },
+   {
+    "w": "twice",
+    "start": 39.684,
+    "end": 40.244
+   },
+   {
+    "w": "a",
+    "start": 40.244,
+    "end": 40.524
+   },
+   {
+    "w": "day.",
+    "start": 40.524,
+    "end": 40.684
+   }
+  ]
+ },
+ {
+  "i": 15,
+  "char": "gel",
+  "text": "Use a light, oil free moisturiser.",
+  "start": 41.287,
+  "end": 43.483,
+  "file": "15_gel.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Use",
+    "start": 41.287,
+    "end": 41.467
+   },
+   {
+    "w": "a",
+    "start": 41.467,
+    "end": 41.567
+   },
+   {
+    "w": "light,",
+    "start": 41.567,
+    "end": 41.787
+   },
+   {
+    "w": "oil",
+    "start": 42.047,
+    "end": 42.227
+   },
+   {
+    "w": "free",
+    "start": 42.227,
+    "end": 42.567
+   },
+   {
+    "w": "moisturiser.",
+    "start": 42.567,
+    "end": 43.247
+   }
+  ]
+ },
+ {
+  "i": 16,
+  "char": "gel",
+  "text": "Pick products that won't clog pores.",
+  "start": 43.833,
+  "end": 45.886,
+  "file": "16_gel.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Pick",
+    "start": 43.833,
+    "end": 43.973
+   },
+   {
+    "w": "products",
+    "start": 43.973,
+    "end": 44.293
+   },
+   {
+    "w": "that",
+    "start": 44.293,
+    "end": 44.633
+   },
+   {
+    "w": "won't",
+    "start": 44.633,
+    "end": 44.973
+   },
+   {
+    "w": "clog",
+    "start": 44.973,
+    "end": 45.233
+   },
+   {
+    "w": "pores.",
+    "start": 45.233,
+    "end": 45.453
+   }
+  ]
+ },
+ {
+  "i": 17,
+  "char": "gel",
+  "text": "And don't strip your skin.",
+  "start": 46.236,
+  "end": 47.671,
+  "file": "17_gel.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "And",
+    "start": 46.236,
+    "end": 46.396
+   },
+   {
+    "w": "don't",
+    "start": 46.396,
+    "end": 46.776
+   },
+   {
+    "w": "strip",
+    "start": 46.776,
+    "end": 46.976
+   },
+   {
+    "w": "your",
+    "start": 46.976,
+    "end": 47.156
+   },
+   {
+    "w": "skin.",
+    "start": 47.156,
+    "end": 47.416
+   }
+  ]
+ },
+ {
+  "i": 18,
+  "char": "toner",
+  "text": "Guess I'll go clean windows.",
+  "start": 48.121,
+  "end": 49.372,
+  "file": "18_toner.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Guess",
+    "start": 48.121,
+    "end": 48.261
+   },
+   {
+    "w": "I'll",
+    "start": 48.261,
+    "end": 48.441
+   },
+   {
+    "w": "go",
+    "start": 48.441,
+    "end": 48.561
+   },
+   {
+    "w": "clean",
+    "start": 48.561,
+    "end": 48.801
+   },
+   {
+    "w": "windows.",
+    "start": 48.801,
+    "end": 49.121
+   }
+  ]
+ }
+]

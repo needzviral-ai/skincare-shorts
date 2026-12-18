@@ -35,6 +35,11 @@ in `voice/refs/<char>.wav`; Chatterbox does the acting. Per-character emotion/pa
 - Every line must reach 100 % word match (printed per line); fix the wording or re-render if not.
 
 ## 4. Build
+- MEMORY: Chatterbox uses ~8 GB. Never render or run a second Chatterbox/whisper process while voicing is running
+  (the container gets killed). Voice everything first, then render one episode at a time.
+- Episodes 003+ use the shared engine `video/src/kit/Stage.tsx` (camera push-in, eye-lines, blinks, lip sync,
+  end clipboard) and characters in `src/characters/cast2.tsx`; copy one of Ep003–Ep007 as the template.
+- New voice refs: `python3 voice/make_ref.py <char> <kokoro_voice> [speed]`.
 ```
 ./setup.sh                                   # first time in a fresh container
 voice/.cb-venv/bin/python voice/cb_tts.py episodes/NNN-slug/script.json episodes/NNN-slug/voice
@@ -61,6 +66,8 @@ python3 pipeline/build_audio.py episodes/NNN-slug video/public   # mix.wav (-14 
 - If it still fails, do NOT schedule: save the post as a Buffer draft and explain in your final message.
 
 ## 6. Schedule on Buffer (YouTube Shorts only)
+- LIMIT: Buffer's YouTube connection accepts only ONE scheduled post per calendar day. Check list_posts for
+  tomorrow first; if that day is already taken, use the next free day instead of failing.
 - Buffer: `get_account` -> organization "My organization"; `list_channels` -> the YouTube channel "fayzed.".
 - Upload: `upload_asset` with `file` {name, size}, then `curl --fail-with-body -X PUT --data-binary @file <url>`.
 - `create_post`: schedulingType automatic, mode customScheduled. dueAt = TOMORROW (the UK date after the run)

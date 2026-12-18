@@ -1,0 +1,118 @@
+{
+ "lines": [
+  {
+   "id": "cloudy",
+   "char": "cloud",
+   "text": "Morning! It's cloudy, so no sunscreen today, right?",
+   "gap": 0.25
+  },
+  {
+   "id": "wrong",
+   "char": "spf",
+   "text": "Wrong! [pause 0.3] Hi, I'm sunscreen.",
+   "gap": 0.25
+  },
+  {
+   "id": "uva",
+   "char": "ray",
+   "text": "And I'm UVA. [chuckle] Clouds don't stop me.",
+   "gap": 1.0
+  },
+  {
+   "id": "through",
+   "char": "cloud",
+   "text": "Hey! He went straight through me!",
+   "gap": 0.25
+  },
+  {
+   "id": "glass",
+   "char": "ray",
+   "text": "Glass too. I'm out here all year round.",
+   "gap": 0.25
+  },
+  {
+   "id": "dot",
+   "char": "cloud",
+   "text": "Don't worry. She put on a tiny dot.",
+   "gap": 0.25
+  },
+  {
+   "id": "tiny",
+   "char": "spf",
+   "text": "A dot? That's nowhere near enough.",
+   "gap": 0.3
+  },
+  {
+   "id": "fingers",
+   "char": "spf",
+   "text": "Two finger lengths for her face and neck.",
+   "gap": 1.0
+  },
+  {
+   "id": "lunch",
+   "char": "ray",
+   "text": "Pfft. [pause 0.3] It'll wear off by lunch.",
+   "gap": 0.25
+  },
+  {
+   "id": "reapply",
+   "char": "spf",
+   "text": "That's why she reapplies every two hours.",
+   "gap": 0.25
+  },
+  {
+   "id": "swim",
+   "char": "cloud",
+   "text": "Even after swimming?",
+   "gap": 0.25
+  },
+  {
+   "id": "towel",
+   "char": "spf",
+   "text": "After swimming, sweating, or towelling off.",
+   "gap": 0.3
+  },
+  {
+   "id": "bother",
+   "char": "ray",
+   "text": "Ugh. [sigh] I'll go bother someone else.",
+   "gap": 1.0
+  },
+  {
+   "id": "remember",
+   "char": "spf",
+   "text": "Sunscreen rules.",
+   "gap": 0.3
+  },
+  {
+   "id": "rule1",
+   "char": "spf",
+   "text": "Factor thirty or higher, with four star UVA.",
+   "gap": 0.35
+  },
+  {
+   "id": "rule2",
+   "char": "spf",
+   "text": "Two finger lengths for face and neck.",
+   "gap": 0.35
+  },
+  {
+   "id": "rule3",
+   "char": "spf",
+   "text": "Reapply every two hours.",
+   "gap": 0.35
+  },
+  {
+   "id": "rule4",
+   "char": "spf",
+   "text": "And don't skip it on cloudy days.",
+   "gap": 0.45
+  },
+  {
+   "id": "outro",
+   "char": "cloud",
+   "text": "So I'm not sunscreen. [pause 0.3] Okay.",
+   "gap": 1.2
+  }
+ ]
+}

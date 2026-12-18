@@ -1,0 +1,118 @@
+{
+ "lines": [
+  {
+   "id": "grind",
+   "char": "scrub",
+   "text": "Rise and grind! I'm scrub, and today we scrub. [pause 0.3] Hard!",
+   "gap": 0.25
+  },
+  {
+   "id": "gentle",
+   "char": "barrier",
+   "text": "Hi. I'm her skin barrier. Please be gentle.",
+   "gap": 0.25
+  },
+  {
+   "id": "results",
+   "char": "scrub",
+   "text": "Gentle? [laugh] Gentle doesn't get results!",
+   "gap": 0.7
+  },
+  {
+   "id": "loose",
+   "char": "barrier",
+   "text": "Ow! My bricks are coming loose!",
+   "gap": 0.25
+  },
+  {
+   "id": "stings",
+   "char": "barrier",
+   "text": "Now she's red and tight, and everything stings.",
+   "gap": 0.25
+  },
+  {
+   "id": "clean",
+   "char": "scrub",
+   "text": "Tight means clean, baby!",
+   "gap": 0.35
+  },
+  {
+   "id": "cream_in",
+   "char": "cream",
+   "text": "Actually, tight means dry. Step aside, sandpaper.",
+   "gap": 0.3
+  },
+  {
+   "id": "sandpaper",
+   "char": "scrub",
+   "text": "Sandpaper? [gasp] I'm exfoliating!",
+   "gap": 0.25
+  },
+  {
+   "id": "over",
+   "char": "cream",
+   "text": "You're over exfoliating. Her barrier keeps water in and irritants out.",
+   "gap": 0.25
+  },
+  {
+   "id": "fix",
+   "char": "cream",
+   "text": "So no scrubbing for now. Just a gentle wash and a rich moisturiser.",
+   "gap": 0.8
+  },
+  {
+   "id": "better",
+   "char": "barrier",
+   "text": "Oh. [sigh] That's so much better.",
+   "gap": 0.25
+  },
+  {
+   "id": "fired",
+   "char": "scrub",
+   "text": "So I'm fired?",
+   "gap": 0.25
+  },
+  {
+   "id": "weekly",
+   "char": "cream",
+   "text": "Once or twice a week, max. And gently.",
+   "gap": 0.8
+  },
+  {
+   "id": "remember",
+   "char": "cream",
+   "text": "Barrier rules.",
+   "gap": 0.3
+  },
+  {
+   "id": "rule1",
+   "char": "cream",
+   "text": "Don't scrub every day.",
+   "gap": 0.35
+  },
+  {
+   "id": "rule2",
+   "char": "cream",
+   "text": "Then moisturise straight after.",
+   "gap": 0.35
+  },
+  {
+   "id": "rule3",
+   "char": "cream",
+   "text": "If it stings, stop and let it heal.",
+   "gap": 0.35
+  },
+  {
+   "id": "rule4",
+   "char": "cream",
+   "text": "Never exfoliate sunburnt skin.",
+   "gap": 0.45
+  },
+  {
+   "id": "outro",
+   "char": "scrub",
+   "text": "Once a week? [pause 0.3] Fine. I'll do leg day.",
+   "gap": 1.2
+  }
+ ]
+}

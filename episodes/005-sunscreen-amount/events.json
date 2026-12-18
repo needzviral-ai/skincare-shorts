@@ -1,0 +1,17 @@
+[
+ {"name": "spf_in",     "sfx": "whoosh",   "line": "wrong",     "anchor": "start", "offset": -0.4, "gain": 0.6},
+ {"name": "ray_out",    "sfx": "whoosh_down", "line": "uva",    "anchor": "start", "offset": -0.25, "gain": 0.55},
+ {"name": "dot",        "sfx": "pop",      "line": "dot",       "anchor": "word", "word": "dot", "offset": 0.0, "gain": 0.45},
+ {"name": "nope",       "sfx": "buzzer",   "line": "tiny",      "anchor": "start", "offset": 0.0, "gain": 0.25},
+ {"name": "apply",      "sfx": "squirt",   "line": "fingers",   "anchor": "end",   "offset": 0.05, "gain": 0.55},
+ {"name": "dive",       "sfx": "whoosh_down", "line": "fingers", "anchor": "end",  "offset": 0.45, "gain": 0.45},
+ {"name": "bounce",     "sfx": "ding",     "line": "fingers",   "anchor": "end",   "offset": 0.8, "gain": 0.45},
+ {"name": "reapply_sq", "sfx": "squirt",   "line": "reapply",   "anchor": "word", "word": "reapplies", "offset": 0.0, "gain": 0.5},
+ {"name": "ray_leave",  "sfx": "whoosh",   "line": "bother",    "anchor": "end",   "offset": 0.05, "gain": 0.55},
+ {"name": "clipboard",  "sfx": "whoosh",   "line": "remember",  "anchor": "start", "offset": -0.3, "gain": 0.55},
+ {"name": "rule1",      "sfx": "ding",     "line": "rule1",     "anchor": "start", "offset": 0.1, "gain": 0.4},
+ {"name": "rule2",      "sfx": "ding",     "line": "rule2",     "anchor": "start", "offset": 0.1, "gain": 0.4},
+ {"name": "rule3",      "sfx": "ding",     "line": "rule3",     "anchor": "start", "offset": 0.1, "gain": 0.4},
+ {"name": "rule4",      "sfx": "buzzer",   "line": "rule4",     "anchor": "start", "offset": 0.1, "gain": 0.3},
+ {"name": "peek",                          "line": "outro",     "anchor": "start", "offset": 0.0}
+]

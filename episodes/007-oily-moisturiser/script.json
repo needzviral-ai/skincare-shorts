@@ -1,0 +1,118 @@
+{
+ "lines": [
+  {
+   "id": "hey",
+   "char": "oil",
+   "text": "Hey. I'm oil. [pause 0.3] She makes a lot of me.",
+   "gap": 0.25
+  },
+  {
+   "id": "toner_in",
+   "char": "toner",
+   "text": "Not on my watch! Strong toner, coming through! Strip it all!",
+   "gap": 1.0
+  },
+  {
+   "id": "whoa",
+   "char": "oil",
+   "text": "Whoa! [gasp] Rude.",
+   "gap": 0.25
+  },
+  {
+   "id": "flaky",
+   "char": "cells",
+   "text": "Now we're tight and flaky, and still shiny!",
+   "gap": 0.25
+  },
+  {
+   "id": "skip",
+   "char": "toner",
+   "text": "Shiny? Then skip the moisturiser!",
+   "gap": 0.35
+  },
+  {
+   "id": "hold",
+   "char": "gel",
+   "text": "Hold on! Oily skin still needs moisturiser.",
+   "gap": 0.3
+  },
+  {
+   "id": "greasy",
+   "char": "toner",
+   "text": "That's crazy. She's already greasy!",
+   "gap": 0.25
+  },
+  {
+   "id": "water",
+   "char": "gel",
+   "text": "Oil isn't water. [pause 0.3] I'm light, oil free, and I won't clog pores.",
+   "gap": 1.0
+  },
+  {
+   "id": "like",
+   "char": "oil",
+   "text": "Oh, she's light. I like her.",
+   "gap": 0.25
+  },
+  {
+   "id": "harsh",
+   "char": "gel",
+   "text": "Harsh products just leave skin dry and irritated.",
+   "gap": 0.25
+  },
+  {
+   "id": "soft",
+   "char": "cells",
+   "text": "Aah. [sigh] So soft.",
+   "gap": 0.3
+  },
+  {
+   "id": "tooharsh",
+   "char": "toner",
+   "text": "So I'm too harsh?",
+   "gap": 0.25
+  },
+  {
+   "id": "little",
+   "char": "gel",
+   "text": "A little.",
+   "gap": 1.0
+  },
+  {
+   "id": "remember",
+   "char": "gel",
+   "text": "Oily skin rules.",
+   "gap": 0.3
+  },
+  {
+   "id": "rule1",
+   "char": "gel",
+   "text": "Wash gently, twice a day.",
+   "gap": 0.35
+  },
+  {
+   "id": "rule2",
+   "char": "gel",
+   "text": "Use a light, oil free moisturiser.",
+   "gap": 0.35
+  },
+  {
+   "id": "rule3",
+   "char": "gel",
+   "text": "Pick products that won't clog pores.",
+   "gap": 0.35
+  },
+  {
+   "id": "rule4",
+   "char": "gel",
+   "text": "And don't strip your skin.",
+   "gap": 0.45
+  },
+  {
+   "id": "outro",
+   "char": "toner",
+   "text": "Guess I'll go clean windows.",
+   "gap": 1.2
+  }
+ ]
+}

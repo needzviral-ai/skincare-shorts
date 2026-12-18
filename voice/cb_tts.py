@@ -31,6 +31,22 @@ CAST = {
     "toothpaste": {"exaggeration": 0.95, "cfg": 0.30, "temperature": 0.85, "pitch": 0.0, "gain": 1.5},
     "cells":      {"exaggeration": 0.85, "cfg": 0.35, "temperature": 0.85, "pitch": 1.0, "gain": 0.0},
     "patch":      {"exaggeration": 0.40, "cfg": 0.50, "temperature": 0.75, "pitch": 0.0, "gain": 0.0},
+    # 003-007
+    "retinol":    {"exaggeration": 0.50, "cfg": 0.45, "temperature": 0.8, "pitch": 0.0, "gain": 0.0},
+    "clog":       {"exaggeration": 0.75, "cfg": 0.35, "temperature": 0.85, "pitch": 0.0, "gain": 0.0},
+    "newbie":     {"exaggeration": 0.80, "cfg": 0.35, "temperature": 0.85, "pitch": 0.0, "gain": 0.0},
+    "scrub":      {"exaggeration": 0.95, "cfg": 0.30, "temperature": 0.85, "pitch": 0.0, "gain": 1.5},
+    "barrier":    {"exaggeration": 0.65, "cfg": 0.40, "temperature": 0.8, "pitch": 0.0, "gain": 0.0},
+    "cream":      {"exaggeration": 0.40, "cfg": 0.50, "temperature": 0.75, "pitch": 0.0, "gain": 0.0},
+    "spf":        {"exaggeration": 0.60, "cfg": 0.40, "temperature": 0.8, "pitch": 0.0, "gain": 0.0},
+    "ray":        {"exaggeration": 0.80, "cfg": 0.35, "temperature": 0.85, "pitch": 0.0, "gain": 0.0},
+    "cloud":      {"exaggeration": 0.70, "cfg": 0.40, "temperature": 0.85, "pitch": 0.0, "gain": 0.0},
+    "strip":      {"exaggeration": 0.95, "cfg": 0.30, "temperature": 0.85, "pitch": 0.0, "gain": 1.5},
+    "filament":   {"exaggeration": 0.45, "cfg": 0.45, "temperature": 0.8, "pitch": 0.0, "gain": 0.0},
+    "bha":        {"exaggeration": 0.45, "cfg": 0.50, "temperature": 0.75, "pitch": 0.0, "gain": 0.0},
+    "oil":        {"exaggeration": 0.55, "cfg": 0.45, "temperature": 0.8, "pitch": 0.0, "gain": 0.0},
+    "toner":      {"exaggeration": 0.90, "cfg": 0.30, "temperature": 0.85, "pitch": 0.0, "gain": 1.5},
+    "gel":        {"exaggeration": 0.60, "cfg": 0.40, "temperature": 0.8, "pitch": 0.0, "gain": 0.0},
 }
 DEFAULT = {"exaggeration": 0.6, "cfg": 0.4, "temperature": 0.8, "pitch": 0.0, "gain": 0.0}
 GAP_MAX = {"none": 0.06, "comma": 0.18, "stop": 0.32}
@@ -58,8 +74,12 @@ def whisper():
         _models["asr"] = WhisperModel("base.en", compute_type="int8")
     return _models["asr"]
 
+NUMS = {"1": "one", "2": "two", "3": "three", "4": "four", "5": "five", "6": "six", "7": "seven", "8": "eight",
+        "9": "nine", "10": "ten", "12": "twelve", "15": "fifteen", "20": "twenty", "30": "thirty", "50": "fifty"}
+
 def norm(w):
-    return re.sub(r"[^a-z0-9']", "", w.lower().replace("’", "'"))
+    w = re.sub(r"[^a-z0-9']", "", w.lower().replace("’", "'"))
+    return NUMS.get(w, w)   # whisper writes "30" for "thirty"
 
 # ------------------------------------------------------------------ markup
 def parse(text):
@@ -93,7 +113,10 @@ def align(a):
     out = []
     for s in segs:
         for w in s.words or []:
-            if norm(w.word): out.append({"w": w.word.strip(), "start": w.start, "end": w.end})
+            if not norm(w.word): continue
+            if w.word.strip().startswith("-") and out:  # "Re" "-apply" -> "Re-apply"
+                out[-1]["w"] += w.word.strip(); out[-1]["end"] = w.end; continue
+            out.append({"w": w.word.strip(), "start": w.start, "end": w.end})
     return out
 
 def lev(a, b):
@@ -108,6 +131,8 @@ def lev(a, b):
 def same(a, b):
     """Equal words, allowing British/American spelling and tiny ASR slips (cosy/cozy, colour/color)."""
     if a == b: return True
+    if any({a, b} <= h for h in ({"two", "too", "to"}, {"four", "for"}, {"pore", "poor", "pour", "paw"})): return True  # homophones
+    if min(len(a), len(b)) >= 8 and lev(a, b) <= 2: return True  # long words: sebaceous / sebacious
     sq = lambda x: re.sub(r"(.)\1+", r"\1", x)  # aah == ah, sooo == so
     if sq(a) == sq(b): return True
     if a.replace("z", "s") == b.replace("z", "s"): return True
@@ -250,7 +275,7 @@ def main(script_path, out_dir, only=None):
     pieces, timings, t = [np.zeros(int(0.25 * SR))], [], 0.25
     for i, line in enumerate(lines):
         wav = os.path.join(out_dir, f"{i:02d}_{line['char']}.wav")
-        if only is None or i in only or not os.path.exists(wav + ".json"):
+        if (only is None and not os.environ.get("RESUME")) or (only is not None and i in only) or not os.path.exists(wav + ".json"):
             wav, wt, score = render_line(line, out_dir, i)
         else:
             meta = json.load(open(wav + ".json")); wt, score = meta["words"], meta["score"]
