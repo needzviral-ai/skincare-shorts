@@ -182,8 +182,11 @@ def main(ep_dir, public_dir):
 
     lines = []
     for t, s in zip(timings, script):
-        a, sr = sf.read(os.path.join(ep_dir, "voice", t["file"]))
-        lines.append({**t, "id": s["id"], "words": word_times(a, sr, t["text"], t["start"])})
+        if t.get("words"):  # exact word timings from cb_tts alignment
+            lines.append({**t, "id": s["id"]})
+        else:
+            a, sr = sf.read(os.path.join(ep_dir, "voice", t["file"]))
+            lines.append({**t, "id": s["id"], "words": word_times(a, sr, t["text"], t["start"])})
     by_id = {l["id"]: l for l in lines}
 
     ev_out = {}

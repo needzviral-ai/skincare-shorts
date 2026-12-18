@@ -4,143 +4,722 @@
   "char": "spot",
   "text": "Hi. I'm a brand new spot.",
   "start": 0.25,
-  "end": 2.081,
-  "file": "00_spot.wav"
+  "end": 2.303,
+  "file": "00_spot.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Hi.",
+    "start": 0.25,
+    "end": 0.57
+   },
+   {
+    "w": "I'm",
+    "start": 1.01,
+    "end": 1.13
+   },
+   {
+    "w": "a",
+    "start": 1.13,
+    "end": 1.17
+   },
+   {
+    "w": "brand",
+    "start": 1.17,
+    "end": 1.41
+   },
+   {
+    "w": "new",
+    "start": 1.41,
+    "end": 1.67
+   },
+   {
+    "w": "spot.",
+    "start": 1.67,
+    "end": 1.99
+   }
+  ]
  },
  {
   "i": 1,
   "char": "toothpaste",
   "text": "Stand back! I am toothpaste. I dry out spots overnight!",
-  "start": 2.331,
-  "end": 5.139,
-  "file": "01_toothpaste.wav"
+  "start": 2.553,
+  "end": 6.959,
+  "file": "01_toothpaste.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Stand",
+    "start": 2.553,
+    "end": 2.753
+   },
+   {
+    "w": "back!",
+    "start": 2.753,
+    "end": 3.053
+   },
+   {
+    "w": "I",
+    "start": 3.523,
+    "end": 3.643
+   },
+   {
+    "w": "am",
+    "start": 3.643,
+    "end": 3.923
+   },
+   {
+    "w": "toothpaste.",
+    "start": 3.923,
+    "end": 4.603
+   },
+   {
+    "w": "I",
+    "start": 5.063,
+    "end": 5.123
+   },
+   {
+    "w": "dry",
+    "start": 5.123,
+    "end": 5.363
+   },
+   {
+    "w": "out",
+    "start": 5.363,
+    "end": 5.643
+   },
+   {
+    "w": "spots",
+    "start": 5.643,
+    "end": 5.883
+   },
+   {
+    "w": "overnight!",
+    "start": 5.883,
+    "end": 6.483
+   }
+  ]
  },
  {
   "i": 2,
   "char": "spot",
   "text": "You're for teeth.",
-  "start": 5.439,
-  "end": 6.498,
-  "file": "02_spot.wav"
+  "start": 7.259,
+  "end": 8.361,
+  "file": "02_spot.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "You're",
+    "start": 7.259,
+    "end": 7.639
+   },
+   {
+    "w": "for",
+    "start": 7.639,
+    "end": 7.859
+   },
+   {
+    "w": "teeth.",
+    "start": 7.859,
+    "end": 8.119
+   }
+  ]
  },
  {
   "i": 3,
   "char": "toothpaste",
   "text": "I'm minty. It's basically medicine!",
-  "start": 6.748,
-  "end": 8.287,
-  "file": "03_toothpaste.wav"
+  "start": 8.611,
+  "end": 10.936,
+  "file": "03_toothpaste.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "I'm",
+    "start": 8.611,
+    "end": 8.851
+   },
+   {
+    "w": "minty.",
+    "start": 8.851,
+    "end": 9.291
+   },
+   {
+    "w": "It's",
+    "start": 9.491,
+    "end": 9.611
+   },
+   {
+    "w": "basically",
+    "start": 9.611,
+    "end": 9.951
+   },
+   {
+    "w": "medicine!",
+    "start": 9.951,
+    "end": 10.431
+   }
+  ]
  },
  {
   "i": 4,
   "char": "cells",
   "text": "Ow! It stings! We're drying out down here!",
-  "start": 9.787,
-  "end": 11.741,
-  "file": "04_cells.wav"
+  "start": 12.436,
+  "end": 15.063,
+  "file": "04_cells.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Ow!",
+    "start": 12.436,
+    "end": 12.656
+   },
+   {
+    "w": "It",
+    "start": 13.096,
+    "end": 13.116
+   },
+   {
+    "w": "stings!",
+    "start": 13.116,
+    "end": 13.596
+   },
+   {
+    "w": "We're",
+    "start": 14.036,
+    "end": 14.076
+   },
+   {
+    "w": "drying",
+    "start": 14.076,
+    "end": 14.276
+   },
+   {
+    "w": "out",
+    "start": 14.276,
+    "end": 14.476
+   },
+   {
+    "w": "down",
+    "start": 14.476,
+    "end": 14.656
+   },
+   {
+    "w": "here!",
+    "start": 14.656,
+    "end": 14.896
+   }
+  ]
  },
  {
   "i": 5,
   "char": "toothpaste",
   "text": "That means it's working!",
-  "start": 11.991,
-  "end": 12.871,
-  "file": "05_toothpaste.wav"
+  "start": 15.313,
+  "end": 16.875,
+  "file": "05_toothpaste.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "That",
+    "start": 15.313,
+    "end": 15.413
+   },
+   {
+    "w": "means",
+    "start": 15.413,
+    "end": 15.573
+   },
+   {
+    "w": "it's",
+    "start": 15.573,
+    "end": 15.793
+   },
+   {
+    "w": "working!",
+    "start": 15.793,
+    "end": 16.073
+   }
+  ]
  },
  {
   "i": 6,
   "char": "spot",
-  "text": "No. It means her skin is irritated. And look. I got bigger!",
-  "start": 13.121,
-  "end": 17.279,
-  "file": "06_spot.wav"
+  "text": "No.  It means her skin is irritated. And look.  I got bigger!",
+  "start": 17.125,
+  "end": 21.489,
+  "file": "06_spot.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "No.",
+    "start": 17.125,
+    "end": 17.385
+   },
+   {
+    "w": "It",
+    "start": 17.865,
+    "end": 18.035
+   },
+   {
+    "w": "means",
+    "start": 18.035,
+    "end": 18.215
+   },
+   {
+    "w": "her",
+    "start": 18.215,
+    "end": 18.435
+   },
+   {
+    "w": "skin",
+    "start": 18.435,
+    "end": 18.755
+   },
+   {
+    "w": "is",
+    "start": 18.755,
+    "end": 18.915
+   },
+   {
+    "w": "irritated.",
+    "start": 18.915,
+    "end": 19.295
+   },
+   {
+    "w": "And",
+    "start": 20.005,
+    "end": 20.025
+   },
+   {
+    "w": "look.",
+    "start": 20.025,
+    "end": 20.205
+   },
+   {
+    "w": "I",
+    "start": 20.645,
+    "end": 20.815
+   },
+   {
+    "w": "got",
+    "start": 20.815,
+    "end": 20.975
+   },
+   {
+    "w": "bigger!",
+    "start": 20.975,
+    "end": 21.195
+   }
+  ]
  },
  {
   "i": 7,
   "char": "patch",
   "text": "Excuse me. Spot patch, coming through.",
-  "start": 17.629,
-  "end": 19.753,
-  "file": "07_patch.wav"
+  "start": 21.839,
+  "end": 24.503,
+  "file": "07_patch.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Excuse",
+    "start": 21.839,
+    "end": 22.299
+   },
+   {
+    "w": "me.",
+    "start": 22.299,
+    "end": 22.539
+   },
+   {
+    "w": "Spot",
+    "start": 22.539,
+    "end": 23.139
+   },
+   {
+    "w": "patch,",
+    "start": 23.139,
+    "end": 23.359
+   },
+   {
+    "w": "coming",
+    "start": 23.359,
+    "end": 23.959
+   },
+   {
+    "w": "through.",
+    "start": 23.959,
+    "end": 24.219
+   }
+  ]
  },
  {
   "i": 8,
   "char": "spot",
-  "text": "Oh. That's actually quite cosy.",
-  "start": 21.053,
-  "end": 23.124,
-  "file": "08_spot.wav"
+  "text": "Oh.  That's actually quite cosy.",
+  "start": 25.803,
+  "end": 28.827,
+  "file": "08_spot.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Oh.",
+    "start": 25.803,
+    "end": 26.003
+   },
+   {
+    "w": "That's",
+    "start": 26.423,
+    "end": 27.653
+   },
+   {
+    "w": "actually",
+    "start": 27.653,
+    "end": 27.973
+   },
+   {
+    "w": "quite",
+    "start": 27.973,
+    "end": 28.273
+   },
+   {
+    "w": "cosy.",
+    "start": 28.273,
+    "end": 28.493
+   }
+  ]
  },
  {
   "i": 9,
   "char": "patch",
   "text": "I cover the spot, soak up fluid, and stop her picking it.",
-  "start": 23.374,
-  "end": 26.281,
-  "file": "09_patch.wav"
+  "start": 29.077,
+  "end": 32.281,
+  "file": "09_patch.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "I",
+    "start": 29.077,
+    "end": 29.177
+   },
+   {
+    "w": "cover",
+    "start": 29.177,
+    "end": 29.337
+   },
+   {
+    "w": "the",
+    "start": 29.337,
+    "end": 29.517
+   },
+   {
+    "w": "spot,",
+    "start": 29.517,
+    "end": 29.797
+   },
+   {
+    "w": "soak",
+    "start": 30.067,
+    "end": 30.277
+   },
+   {
+    "w": "up",
+    "start": 30.277,
+    "end": 30.497
+   },
+   {
+    "w": "fluid,",
+    "start": 30.497,
+    "end": 30.737
+   },
+   {
+    "w": "and",
+    "start": 30.737,
+    "end": 31.317
+   },
+   {
+    "w": "stop",
+    "start": 31.317,
+    "end": 31.557
+   },
+   {
+    "w": "her",
+    "start": 31.557,
+    "end": 31.717
+   },
+   {
+    "w": "picking",
+    "start": 31.717,
+    "end": 31.997
+   },
+   {
+    "w": "it.",
+    "start": 31.997,
+    "end": 32.197
+   }
+  ]
  },
  {
   "i": 10,
   "char": "cells",
-  "text": "Aah. Much better!",
-  "start": 26.531,
-  "end": 27.538,
-  "file": "10_cells.wav"
+  "text": "Aah.  Much better!",
+  "start": 32.531,
+  "end": 33.939,
+  "file": "10_cells.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Aah.",
+    "start": 32.531,
+    "end": 32.751
+   },
+   {
+    "w": "Much",
+    "start": 33.191,
+    "end": 33.421
+   },
+   {
+    "w": "better!",
+    "start": 33.421,
+    "end": 33.701
+   }
+  ]
  },
  {
   "i": 11,
   "char": "spot",
   "text": "Fine. I was leaving anyway.",
-  "start": 27.788,
-  "end": 29.72,
-  "file": "11_spot.wav"
+  "start": 34.189,
+  "end": 36.274,
+  "file": "11_spot.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Fine.",
+    "start": 34.189,
+    "end": 34.589
+   },
+   {
+    "w": "I",
+    "start": 35.019,
+    "end": 35.099
+   },
+   {
+    "w": "was",
+    "start": 35.099,
+    "end": 35.259
+   },
+   {
+    "w": "leaving",
+    "start": 35.259,
+    "end": 35.479
+   },
+   {
+    "w": "anyway.",
+    "start": 35.479,
+    "end": 35.979
+   }
+  ]
  },
  {
   "i": 12,
   "char": "patch",
   "text": "So remember.",
-  "start": 30.87,
-  "end": 31.904,
-  "file": "12_patch.wav"
+  "start": 37.424,
+  "end": 38.627,
+  "file": "12_patch.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "So",
+    "start": 37.424,
+    "end": 37.684
+   },
+   {
+    "w": "remember.",
+    "start": 37.964,
+    "end": 38.104
+   }
+  ]
  },
  {
   "i": 13,
   "char": "patch",
   "text": "Toothpaste can irritate your skin.",
-  "start": 32.204,
-  "end": 34.165,
-  "file": "13_patch.wav"
+  "start": 38.927,
+  "end": 40.807,
+  "file": "13_patch.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Toothpaste",
+    "start": 38.927,
+    "end": 39.367
+   },
+   {
+    "w": "can",
+    "start": 39.367,
+    "end": 39.667
+   },
+   {
+    "w": "irritate",
+    "start": 39.667,
+    "end": 40.127
+   },
+   {
+    "w": "your",
+    "start": 40.127,
+    "end": 40.287
+   },
+   {
+    "w": "skin.",
+    "start": 40.287,
+    "end": 40.547
+   }
+  ]
  },
  {
   "i": 14,
   "char": "patch",
   "text": "Wash gently, twice a day.",
-  "start": 34.515,
-  "end": 36.182,
-  "file": "14_patch.wav"
+  "start": 41.157,
+  "end": 42.726,
+  "file": "14_patch.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Wash",
+    "start": 41.157,
+    "end": 41.337
+   },
+   {
+    "w": "gently,",
+    "start": 41.337,
+    "end": 41.657
+   },
+   {
+    "w": "twice",
+    "start": 41.657,
+    "end": 42.157
+   },
+   {
+    "w": "a",
+    "start": 42.157,
+    "end": 42.417
+   },
+   {
+    "w": "day.",
+    "start": 42.417,
+    "end": 42.557
+   }
+  ]
  },
  {
   "i": 15,
   "char": "patch",
   "text": "Use a spot patch.",
-  "start": 36.532,
-  "end": 37.834,
-  "file": "15_patch.wav"
+  "start": 43.076,
+  "end": 44.145,
+  "file": "15_patch.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Use",
+    "start": 43.076,
+    "end": 43.256
+   },
+   {
+    "w": "a",
+    "start": 43.256,
+    "end": 43.356
+   },
+   {
+    "w": "spot",
+    "start": 43.356,
+    "end": 43.556
+   },
+   {
+    "w": "patch.",
+    "start": 43.556,
+    "end": 43.796
+   }
+  ]
  },
  {
   "i": 16,
   "char": "patch",
   "text": "And don't pop it!",
-  "start": 38.184,
-  "end": 39.339,
-  "file": "16_patch.wav"
+  "start": 44.495,
+  "end": 45.406,
+  "file": "16_patch.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "And",
+    "start": 44.495,
+    "end": 44.615
+   },
+   {
+    "w": "don't",
+    "start": 44.615,
+    "end": 44.935
+   },
+   {
+    "w": "pop",
+    "start": 44.935,
+    "end": 45.055
+   },
+   {
+    "w": "it!",
+    "start": 45.055,
+    "end": 45.295
+   }
+  ]
  },
  {
   "i": 17,
   "char": "toothpaste",
   "text": "Guess I'll just do teeth, then.",
-  "start": 39.789,
-  "end": 41.048,
-  "file": "17_toothpaste.wav"
+  "start": 45.856,
+  "end": 47.104,
+  "file": "17_toothpaste.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Guess",
+    "start": 45.856,
+    "end": 45.956
+   },
+   {
+    "w": "I'll",
+    "start": 45.956,
+    "end": 46.136
+   },
+   {
+    "w": "just",
+    "start": 46.136,
+    "end": 46.236
+   },
+   {
+    "w": "do",
+    "start": 46.236,
+    "end": 46.396
+   },
+   {
+    "w": "teeth,",
+    "start": 46.396,
+    "end": 46.636
+   },
+   {
+    "w": "then.",
+    "start": 46.636,
+    "end": 46.896
+   }
+  ]
  }
 ]

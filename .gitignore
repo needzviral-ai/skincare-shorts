@@ -5,3 +5,4 @@ video/out/
 *.pyc
 __pycache__/
 video/public/*/premaster.wav
+voice/.cb-venv/

@@ -17,20 +17,26 @@ reference: match its look, voices, pacing, captions and sound (`video/src/episod
 - `episodes/NNN-slug/script.json` (lines: id, char, text, gap) and `events.json` (sfx + visual cues;
   sfx: whoosh, whoosh_down, pop, pop_low, squirt, splat, ding, buzzer, crack, shrink).
 
-## 3. Voices (Kokoro-82M, user-approved – do NOT use flite/espeak/system TTS)
-Cast lives in `voice/tts.py` CAST. Approved voices and their roles:
-- Deep-ish dry sarcastic male: am_michael speed 0.90 pitch -2.5 (formant shifted)
-- Loud overconfident male: am_puck speed 1.14 pitch +0.5 gain +2
-- High, panicky, cute: af_nova speed 1.20 pitch +2 (formant preserved, no chorus)
-- Warm calm friendly female: bf_emma (en-gb) speed 0.97
-The user disliked: very deep / scary voices, squeaky chorus effects, af_heart, af_sky+chorus.
-New characters: add a CAST entry reusing these settings (or close variants). Keep voices distinct.
+## 3. Voices (Chatterbox – user-approved; never flite/espeak/system TTS, never plain Kokoro output)
+`voice/cb_tts.py` (run with `voice/.cb-venv/bin/python`). Each character's timbre comes from a reference clip
+in `voice/refs/<char>.wav`; Chatterbox does the acting. Per-character emotion/pace live in CAST
+(`exaggeration` higher = more dramatic, `cfg` lower = faster/looser).
+- Existing refs: spot (dry sarcastic male), toothpaste (loud overconfident male), cells (high panicky cute),
+  patch (warm calm friendly British female). For a NEW character: make a ~8 s reference with Kokoro
+  (`python3 voice/tts.py`, voices am_michael / am_puck / af_nova / bf_emma or close variants – the user
+  disliked very deep/scary voices, squeaky chorus effects, af_heart and af_sky) and save it as refs/<char>.wav.
+- NATURAL FLOW: write lines as whole phrases. cb_tts aligns every word and squeezes pauses that the model
+  adds inside a phrase (max 0.06 s mid-phrase, 0.18 s after a comma, 0.32 s after a full stop). Never split
+  one sentence across lines.
+- Comic timing on purpose: `[pause]` / `[pause 0.6]` for a beat; `[laugh]` `[chuckle]` `[sigh]` `[gasp]`
+  for real sounds (rendered with Chatterbox Turbo). Use them where a person naturally would – a few per episode.
+- Every line must reach 100 % word match (printed per line); fix the wording or re-render if not.
 
 ## 4. Build
 ```
 ./setup.sh                                   # first time in a fresh container
-cd voice && python3 tts.py ../episodes/NNN-slug/script.json ../episodes/NNN-slug/voice
-cd .. && python3 pipeline/build_audio.py episodes/NNN-slug video/public   # mix.wav (-14 LUFS) + timeline.json
+voice/.cb-venv/bin/python voice/cb_tts.py episodes/NNN-slug/script.json episodes/NNN-slug/voice
+python3 pipeline/build_audio.py episodes/NNN-slug video/public   # mix.wav (-14 LUFS) + timeline.json
 ```
 - Write `video/src/episodes/EpNNNSlug.tsx` using the kit (`src/kit`: Background, Face, Captions, Clipboard,
   util) plus new characters in `src/characters`. Register it in `src/Root.tsx`.
@@ -50,6 +56,8 @@ cd .. && python3 pipeline/build_audio.py episodes/NNN-slug video/public   # mix.
 - metadata.youtube: type short, title (short, punchy), categoryId "26", madeForKids false, privacy public.
 - text: 1–2 sentence description, blank line, exactly 5 relevant hashtags written in full, no spaces.
   Check the returned annotations list all 5 as hashtags.
+- NEVER use mode shareNow or shareNext and never publish immediately. Only customScheduled with a future dueAt.
+  After create_post, confirm status is "scheduled" and dueAt is the intended slot; if not, move it to draft.
 
 ## 6. Record
 Append the episode to `topics.json` (n, slug, topic, posted_for), remove the idea if used,
