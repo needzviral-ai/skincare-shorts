@@ -1,0 +1,18 @@
+[
+ {"name": "pore_pop",    "sfx": "pop",         "line": "hi",       "anchor": "start", "offset": -0.3, "gain": 0.55},
+ {"name": "steam_in",    "sfx": "whoosh",      "line": "steam_in", "anchor": "start", "offset": -0.4, "gain": 0.6},
+ {"name": "blast",       "sfx": "whoosh_down", "line": "steam_in", "anchor": "word", "word": "blast", "offset": -0.05, "gain": 0.4},
+ {"name": "scrub",       "sfx": "pop_low",     "line": "scrub",    "anchor": "word", "word": "scrub", "offset": 0.0, "gain": 0.45},
+ {"name": "ice_in",      "sfx": "whoosh",      "line": "ice_in",   "anchor": "start", "offset": -0.4, "gain": 0.55},
+ {"name": "slam",        "sfx": "crack",       "line": "ice_in",   "anchor": "word", "word": "shut", "offset": -0.05, "gain": 0.5},
+ {"name": "cleanser_in", "sfx": "whoosh",      "line": "neither",  "anchor": "start", "offset": -0.4, "gain": 0.55},
+ {"name": "doors",       "sfx": "buzzer",      "line": "neither",  "anchor": "end",   "offset": 0.0, "gain": 0.25},
+ {"name": "melt",        "sfx": "shrink",      "line": "drink",    "anchor": "start", "offset": -0.1, "gain": 0.4},
+ {"name": "sparkle",     "sfx": "ding",        "line": "take",     "anchor": "start", "offset": 0.0, "gain": 0.4},
+ {"name": "clipboard",   "sfx": "whoosh",      "line": "remember", "anchor": "start", "offset": -0.3, "gain": 0.55},
+ {"name": "rule1",       "sfx": "ding",        "line": "rule1",    "anchor": "start", "offset": 0.1, "gain": 0.4},
+ {"name": "rule2",       "sfx": "buzzer",      "line": "rule2",    "anchor": "start", "offset": 0.1, "gain": 0.3},
+ {"name": "rule3",       "sfx": "ding",        "line": "rule3",    "anchor": "start", "offset": 0.1, "gain": 0.4},
+ {"name": "rule4",       "sfx": "ding",        "line": "rule4",    "anchor": "start", "offset": 0.1, "gain": 0.4},
+ {"name": "peek",                              "line": "outro",    "anchor": "start", "offset": 0.0}
+]

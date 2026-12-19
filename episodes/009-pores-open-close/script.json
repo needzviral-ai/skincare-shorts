@@ -1,0 +1,124 @@
+{
+ "lines": [
+  {
+   "id": "hi",
+   "char": "pore",
+   "text": "Hi, I'm a pore! [pause 0.3] And everybody wants me open.",
+   "gap": 0.3
+  },
+  {
+   "id": "steam_in",
+   "char": "steam",
+   "text": "Hot steam coming through! I'll blast those pores open!",
+   "gap": 0.5
+  },
+  {
+   "id": "sauna",
+   "char": "pore",
+   "text": "Ooh, it's like a sauna in here. [pause 0.3] Am I open yet?",
+   "gap": 0.25
+  },
+  {
+   "id": "scrub",
+   "char": "steam",
+   "text": "Totally! Now scrub the gunk out!",
+   "gap": 0.4
+  },
+  {
+   "id": "ice_in",
+   "char": "ice",
+   "text": "Hold up. [chuckle] Now I'll freeze them shut!",
+   "gap": 0.5
+  },
+  {
+   "id": "brr",
+   "char": "pore",
+   "text": "Brr! Am I closed now?",
+   "gap": 0.3
+  },
+  {
+   "id": "neither",
+   "char": "cleanser",
+   "text": "Neither, sweetie. You don't have doors.",
+   "gap": 0.3
+  },
+  {
+   "id": "minutes",
+   "char": "cleanser",
+   "text": "Hot or cold only changes how you look, for a few minutes.",
+   "gap": 0.3
+  },
+  {
+   "id": "hot",
+   "char": "cleanser",
+   "text": "And very hot water can irritate skin, so you look bigger.",
+   "gap": 0.3
+  },
+  {
+   "id": "drink",
+   "char": "ice",
+   "text": "So I'm basically a fancy drink?",
+   "gap": 0.25
+  },
+  {
+   "id": "genes",
+   "char": "cleanser",
+   "text": "A very cool one. [pause 0.3] Your size is mostly genetic.",
+   "gap": 0.3
+  },
+  {
+   "id": "shrink",
+   "char": "pore",
+   "text": "So I can't shrink forever?",
+   "gap": 0.25
+  },
+  {
+   "id": "clear",
+   "char": "cleanser",
+   "text": "No, but keeping you clear helps you look smaller.",
+   "gap": 0.3
+  },
+  {
+   "id": "take",
+   "char": "pore",
+   "text": "[gasp] I'll take it!",
+   "gap": 0.7
+  },
+  {
+   "id": "remember",
+   "char": "cleanser",
+   "text": "Pore rules.",
+   "gap": 0.3
+  },
+  {
+   "id": "rule1",
+   "char": "cleanser",
+   "text": "Wash with lukewarm water and a gentle cleanser.",
+   "gap": 0.35
+  },
+  {
+   "id": "rule2",
+   "char": "cleanser",
+   "text": "Don't squeeze, pick or scrub.",
+   "gap": 0.35
+  },
+  {
+   "id": "rule3",
+   "char": "cleanser",
+   "text": "Wear sunscreen every day.",
+   "gap": 0.35
+  },
+  {
+   "id": "rule4",
+   "char": "cleanser",
+   "text": "And choose products that won't clog your skin.",
+   "gap": 0.45
+  },
+  {
+   "id": "outro",
+   "char": "steam",
+   "text": "Fine. I'll go back to being a kettle.",
+   "gap": 1.2
+  }
+ ]
+}
