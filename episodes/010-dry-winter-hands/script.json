@@ -1,0 +1,124 @@
+{
+ "lines": [
+  {
+   "id": "hi",
+   "char": "hand",
+   "text": "Hi, I'm a hand. [sigh] And winter is wrecking me.",
+   "gap": 0.3
+  },
+  {
+   "id": "cracks",
+   "char": "hand",
+   "text": "Look at these cracks! [pause 0.2] Ouch.",
+   "gap": 0.45
+  },
+  {
+   "id": "tap_in",
+   "char": "tap",
+   "text": "Easy fix! Crank me up to scalding hot!",
+   "gap": 0.35
+  },
+  {
+   "id": "cosy",
+   "char": "hand",
+   "text": "Ooh, cosy. [pause 0.3] Wait, why do I feel even tighter?",
+   "gap": 0.45
+  },
+  {
+   "id": "sani_in",
+   "char": "sani",
+   "text": "Make way! Alcohol gel, twenty times a day!",
+   "gap": 0.3
+  },
+  {
+   "id": "sting",
+   "char": "hand",
+   "text": "[gasp] Now I'm stinging!",
+   "gap": 0.5
+  },
+  {
+   "id": "oils",
+   "char": "tube",
+   "text": "Hold on! Very hot water strips the oils that keep skin soft.",
+   "gap": 0.3
+  },
+  {
+   "id": "sani_dry",
+   "char": "tube",
+   "text": "And alcohol gel can dry hands out too.",
+   "gap": 0.3
+  },
+  {
+   "id": "villain",
+   "char": "tap",
+   "text": "So we're the villains now?",
+   "gap": 0.3
+  },
+  {
+   "id": "heat",
+   "char": "tube",
+   "text": "Just turn down the heat. [pause 0.3] Lukewarm is lovely.",
+   "gap": 0.35
+  },
+  {
+   "id": "stop",
+   "char": "hand",
+   "text": "So should I stop washing?",
+   "gap": 0.3
+  },
+  {
+   "id": "keep",
+   "char": "tube",
+   "text": "No way! Keep washing, then use me straight after.",
+   "gap": 0.35
+  },
+  {
+   "id": "softer",
+   "char": "hand",
+   "text": "[laugh] I'm feeling softer already!",
+   "gap": 0.7
+  },
+  {
+   "id": "remember",
+   "char": "tube",
+   "text": "Hand care rules.",
+   "gap": 0.3
+  },
+  {
+   "id": "rule1",
+   "char": "tube",
+   "text": "No scalding hot water.",
+   "gap": 0.35
+  },
+  {
+   "id": "rule2",
+   "char": "tube",
+   "text": "Pat dry, then moisturise straight away.",
+   "gap": 0.35
+  },
+  {
+   "id": "rule3",
+   "char": "tube",
+   "text": "Pick a thick, fragrance-free cream.",
+   "gap": 0.35
+  },
+  {
+   "id": "rule4",
+   "char": "tube",
+   "text": "And wear gloves in the cold and for washing up.",
+   "gap": 0.35
+  },
+  {
+   "id": "gp",
+   "char": "tube",
+   "text": "Still sore? Ask a pharmacist or GP.",
+   "gap": 0.45
+  },
+  {
+   "id": "outro",
+   "char": "tap",
+   "text": "Fine. I'll be lukewarm. [sigh] So boring.",
+   "gap": 1.2
+  }
+ ]
+}

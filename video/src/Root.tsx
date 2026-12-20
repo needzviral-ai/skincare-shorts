@@ -8,6 +8,7 @@ import { Ep006PoreStrips, tl as tl006 } from "./episodes/Ep006PoreStrips";
 import { Ep007OilySkin, tl as tl007 } from "./episodes/Ep007OilySkin";
 import { Ep008LickingLips, tl as tl008 } from "./episodes/Ep008LickingLips";
 import { Ep009PoresOpenClose, tl as tl009 } from "./episodes/Ep009PoresOpenClose";
+import { Ep010DryHands, tl as tl010 } from "./episodes/Ep010DryHands";
 
 export const RemotionRoot: React.FC = () => (
   <>
@@ -28,6 +29,8 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="Ep008-LickingLips" component={Ep008LickingLips} durationInFrames={tl008.durationInFrames}
       fps={30} width={1080} height={1920} />
     <Composition id="Ep009-PoresOpenClose" component={Ep009PoresOpenClose} durationInFrames={tl009.durationInFrames}
+      fps={30} width={1080} height={1920} />
+    <Composition id="Ep010-DryHands" component={Ep010DryHands} durationInFrames={tl010.durationInFrames}
       fps={30} width={1080} height={1920} />
   </>
 );

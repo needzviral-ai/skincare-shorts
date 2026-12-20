@@ -1,0 +1,892 @@
+[
+ {
+  "i": 0,
+  "char": "hand",
+  "text": "Hi, I'm a hand.  And winter is wrecking me.",
+  "start": 0.25,
+  "end": 3.998,
+  "file": "00_hand.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Hi,",
+    "start": 0.25,
+    "end": 0.49
+   },
+   {
+    "w": "I'm",
+    "start": 0.83,
+    "end": 1.02
+   },
+   {
+    "w": "a",
+    "start": 1.02,
+    "end": 1.06
+   },
+   {
+    "w": "hand.",
+    "start": 1.06,
+    "end": 1.32
+   },
+   {
+    "w": "And",
+    "start": 1.82,
+    "end": 2.94
+   },
+   {
+    "w": "winter",
+    "start": 2.94,
+    "end": 3.1
+   },
+   {
+    "w": "is",
+    "start": 3.1,
+    "end": 3.36
+   },
+   {
+    "w": "wrecking",
+    "start": 3.36,
+    "end": 3.74
+   },
+   {
+    "w": "me.",
+    "start": 3.74,
+    "end": 3.86
+   }
+  ]
+ },
+ {
+  "i": 1,
+  "char": "hand",
+  "text": "Look at these cracks!  Ouch.",
+  "start": 4.298,
+  "end": 6.063,
+  "file": "01_hand.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Look",
+    "start": 4.298,
+    "end": 4.398
+   },
+   {
+    "w": "at",
+    "start": 4.398,
+    "end": 4.478
+   },
+   {
+    "w": "these",
+    "start": 4.478,
+    "end": 4.598
+   },
+   {
+    "w": "cracks!",
+    "start": 4.598,
+    "end": 4.958
+   },
+   {
+    "w": "Ouch.",
+    "start": 5.588,
+    "end": 5.888
+   }
+  ]
+ },
+ {
+  "i": 2,
+  "char": "tap",
+  "text": "Easy fix! Crank me up to scalding hot!",
+  "start": 6.513,
+  "end": 9.057,
+  "file": "02_tap.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Easy",
+    "start": 6.513,
+    "end": 6.733
+   },
+   {
+    "w": "fix!",
+    "start": 6.733,
+    "end": 7.053
+   },
+   {
+    "w": "Crank",
+    "start": 7.753,
+    "end": 7.773
+   },
+   {
+    "w": "me",
+    "start": 7.773,
+    "end": 8.013
+   },
+   {
+    "w": "up",
+    "start": 8.013,
+    "end": 8.113
+   },
+   {
+    "w": "to",
+    "start": 8.113,
+    "end": 8.233
+   },
+   {
+    "w": "scalding",
+    "start": 8.233,
+    "end": 8.653
+   },
+   {
+    "w": "hot!",
+    "start": 8.653,
+    "end": 8.893
+   }
+  ]
+ },
+ {
+  "i": 3,
+  "char": "hand",
+  "text": "Ooh, cosy.  Wait, why do I feel even tighter?",
+  "start": 9.407,
+  "end": 12.891,
+  "file": "03_hand.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Ooh,",
+    "start": 9.407,
+    "end": 9.727
+   },
+   {
+    "w": "cosy.",
+    "start": 9.907,
+    "end": 10.367
+   },
+   {
+    "w": "Wait,",
+    "start": 10.977,
+    "end": 11.077
+   },
+   {
+    "w": "why",
+    "start": 11.317,
+    "end": 11.697
+   },
+   {
+    "w": "do",
+    "start": 11.697,
+    "end": 11.817
+   },
+   {
+    "w": "I",
+    "start": 11.817,
+    "end": 11.917
+   },
+   {
+    "w": "feel",
+    "start": 11.917,
+    "end": 12.117
+   },
+   {
+    "w": "even",
+    "start": 12.117,
+    "end": 12.257
+   },
+   {
+    "w": "tighter?",
+    "start": 12.257,
+    "end": 12.577
+   }
+  ]
+ },
+ {
+  "i": 4,
+  "char": "sani",
+  "text": "Make way! Alcohol gel, twenty times a day!",
+  "start": 13.341,
+  "end": 17.107,
+  "file": "04_sani.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Make",
+    "start": 13.341,
+    "end": 13.721
+   },
+   {
+    "w": "way!",
+    "start": 13.721,
+    "end": 14.001
+   },
+   {
+    "w": "Alcohol",
+    "start": 14.561,
+    "end": 14.841
+   },
+   {
+    "w": "gel,",
+    "start": 14.841,
+    "end": 15.281
+   },
+   {
+    "w": "twenty",
+    "start": 15.641,
+    "end": 15.901
+   },
+   {
+    "w": "times",
+    "start": 15.901,
+    "end": 16.361
+   },
+   {
+    "w": "a",
+    "start": 16.361,
+    "end": 16.661
+   },
+   {
+    "w": "day!",
+    "start": 16.661,
+    "end": 16.881
+   }
+  ]
+ },
+ {
+  "i": 5,
+  "char": "hand",
+  "text": "Now I'm stinging!",
+  "start": 17.407,
+  "end": 18.509,
+  "file": "05_hand.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Now",
+    "start": 17.407,
+    "end": 17.607
+   },
+   {
+    "w": "I'm",
+    "start": 17.607,
+    "end": 17.787
+   },
+   {
+    "w": "stinging!",
+    "start": 17.787,
+    "end": 18.167
+   }
+  ]
+ },
+ {
+  "i": 6,
+  "char": "tube",
+  "text": "Hold on! Very hot water strips the oils that keep skin soft.",
+  "start": 19.009,
+  "end": 22.984,
+  "file": "06_tube.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Hold",
+    "start": 19.009,
+    "end": 19.189
+   },
+   {
+    "w": "on!",
+    "start": 19.189,
+    "end": 19.349
+   },
+   {
+    "w": "Very",
+    "start": 19.799,
+    "end": 20.149
+   },
+   {
+    "w": "hot",
+    "start": 20.149,
+    "end": 20.369
+   },
+   {
+    "w": "water",
+    "start": 20.369,
+    "end": 20.589
+   },
+   {
+    "w": "strips",
+    "start": 20.589,
+    "end": 20.989
+   },
+   {
+    "w": "the",
+    "start": 20.989,
+    "end": 21.289
+   },
+   {
+    "w": "oils",
+    "start": 21.289,
+    "end": 21.469
+   },
+   {
+    "w": "that",
+    "start": 21.469,
+    "end": 21.809
+   },
+   {
+    "w": "keep",
+    "start": 21.809,
+    "end": 21.989
+   },
+   {
+    "w": "skin",
+    "start": 21.989,
+    "end": 22.289
+   },
+   {
+    "w": "soft.",
+    "start": 22.289,
+    "end": 22.769
+   }
+  ]
+ },
+ {
+  "i": 7,
+  "char": "tube",
+  "text": "And alcohol gel can dry hands out too.",
+  "start": 23.284,
+  "end": 25.984,
+  "file": "07_tube.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "And",
+    "start": 23.284,
+    "end": 23.564
+   },
+   {
+    "w": "alcohol",
+    "start": 23.564,
+    "end": 23.944
+   },
+   {
+    "w": "gel",
+    "start": 23.944,
+    "end": 24.404
+   },
+   {
+    "w": "can",
+    "start": 24.404,
+    "end": 24.704
+   },
+   {
+    "w": "dry",
+    "start": 24.704,
+    "end": 24.924
+   },
+   {
+    "w": "hands",
+    "start": 24.924,
+    "end": 25.264
+   },
+   {
+    "w": "out",
+    "start": 25.264,
+    "end": 25.464
+   },
+   {
+    "w": "too.",
+    "start": 25.464,
+    "end": 25.744
+   }
+  ]
+ },
+ {
+  "i": 8,
+  "char": "tap",
+  "text": "So we're the villains now?",
+  "start": 26.284,
+  "end": 27.694,
+  "file": "08_tap.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "So",
+    "start": 26.284,
+    "end": 26.464
+   },
+   {
+    "w": "we're",
+    "start": 26.464,
+    "end": 26.704
+   },
+   {
+    "w": "the",
+    "start": 26.704,
+    "end": 26.824
+   },
+   {
+    "w": "villains",
+    "start": 26.824,
+    "end": 27.204
+   },
+   {
+    "w": "now?",
+    "start": 27.204,
+    "end": 27.424
+   }
+  ]
+ },
+ {
+  "i": 9,
+  "char": "tube",
+  "text": "Just turn down the heat.  Lukewarm is lovely.",
+  "start": 27.994,
+  "end": 31.183,
+  "file": "09_tube.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Just",
+    "start": 27.994,
+    "end": 28.174
+   },
+   {
+    "w": "turn",
+    "start": 28.174,
+    "end": 28.414
+   },
+   {
+    "w": "down",
+    "start": 28.414,
+    "end": 28.674
+   },
+   {
+    "w": "the",
+    "start": 28.674,
+    "end": 28.794
+   },
+   {
+    "w": "heat.",
+    "start": 28.794,
+    "end": 29.034
+   },
+   {
+    "w": "Lukewarm",
+    "start": 29.514,
+    "end": 30.314
+   },
+   {
+    "w": "is",
+    "start": 30.314,
+    "end": 30.554
+   },
+   {
+    "w": "lovely.",
+    "start": 30.554,
+    "end": 30.854
+   }
+  ]
+ },
+ {
+  "i": 10,
+  "char": "hand",
+  "text": "So should I stop washing?",
+  "start": 31.533,
+  "end": 33.133,
+  "file": "10_hand.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "So",
+    "start": 31.533,
+    "end": 31.673
+   },
+   {
+    "w": "should",
+    "start": 31.673,
+    "end": 31.813
+   },
+   {
+    "w": "I",
+    "start": 31.813,
+    "end": 31.933
+   },
+   {
+    "w": "stop",
+    "start": 31.933,
+    "end": 32.293
+   },
+   {
+    "w": "washing?",
+    "start": 32.293,
+    "end": 32.773
+   }
+  ]
+ },
+ {
+  "i": 11,
+  "char": "tube",
+  "text": "No way! Keep washing, then use me straight after.",
+  "start": 33.433,
+  "end": 36.83,
+  "file": "11_tube.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "No",
+    "start": 33.433,
+    "end": 33.633
+   },
+   {
+    "w": "way!",
+    "start": 33.633,
+    "end": 33.913
+   },
+   {
+    "w": "Keep",
+    "start": 34.563,
+    "end": 34.583
+   },
+   {
+    "w": "washing,",
+    "start": 34.583,
+    "end": 34.923
+   },
+   {
+    "w": "then",
+    "start": 35.393,
+    "end": 35.513
+   },
+   {
+    "w": "use",
+    "start": 35.513,
+    "end": 35.753
+   },
+   {
+    "w": "me",
+    "start": 35.753,
+    "end": 35.933
+   },
+   {
+    "w": "straight",
+    "start": 35.933,
+    "end": 36.193
+   },
+   {
+    "w": "after.",
+    "start": 36.193,
+    "end": 36.533
+   }
+  ]
+ },
+ {
+  "i": 12,
+  "char": "hand",
+  "text": "I'm feeling softer already!",
+  "start": 37.18,
+  "end": 39.353,
+  "file": "12_hand.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "I'm",
+    "start": 37.18,
+    "end": 37.96
+   },
+   {
+    "w": "feeling",
+    "start": 37.96,
+    "end": 38.16
+   },
+   {
+    "w": "softer",
+    "start": 38.16,
+    "end": 38.5
+   },
+   {
+    "w": "already!",
+    "start": 38.5,
+    "end": 39.14
+   }
+  ]
+ },
+ {
+  "i": 13,
+  "char": "tube",
+  "text": "Hand care rules.",
+  "start": 40.053,
+  "end": 41.134,
+  "file": "13_tube.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Hand",
+    "start": 40.053,
+    "end": 40.253
+   },
+   {
+    "w": "care",
+    "start": 40.253,
+    "end": 40.493
+   },
+   {
+    "w": "rules.",
+    "start": 40.493,
+    "end": 40.793
+   }
+  ]
+ },
+ {
+  "i": 14,
+  "char": "tube",
+  "text": "No scalding hot water.",
+  "start": 41.434,
+  "end": 42.744,
+  "file": "14_tube.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "No",
+    "start": 41.434,
+    "end": 41.634
+   },
+   {
+    "w": "scalding",
+    "start": 41.634,
+    "end": 42.094
+   },
+   {
+    "w": "hot",
+    "start": 42.094,
+    "end": 42.214
+   },
+   {
+    "w": "water.",
+    "start": 42.214,
+    "end": 42.474
+   }
+  ]
+ },
+ {
+  "i": 15,
+  "char": "tube",
+  "text": "Pat dry, then moisturise straight away.",
+  "start": 43.094,
+  "end": 45.451,
+  "file": "15_tube.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Pat",
+    "start": 43.094,
+    "end": 43.274
+   },
+   {
+    "w": "dry,",
+    "start": 43.274,
+    "end": 43.594
+   },
+   {
+    "w": "then",
+    "start": 43.984,
+    "end": 44.134
+   },
+   {
+    "w": "moisturise",
+    "start": 44.134,
+    "end": 44.674
+   },
+   {
+    "w": "straight",
+    "start": 44.674,
+    "end": 44.914
+   },
+   {
+    "w": "away.",
+    "start": 44.914,
+    "end": 45.214
+   }
+  ]
+ },
+ {
+  "i": 16,
+  "char": "tube",
+  "text": "Pick a thick, fragrance-free cream.",
+  "start": 45.801,
+  "end": 48.483,
+  "file": "16_tube.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Pick",
+    "start": 45.801,
+    "end": 46.061
+   },
+   {
+    "w": "a",
+    "start": 46.061,
+    "end": 46.201
+   },
+   {
+    "w": "thick,",
+    "start": 46.201,
+    "end": 46.541
+   },
+   {
+    "w": "fragrance-free",
+    "start": 46.861,
+    "end": 47.741
+   },
+   {
+    "w": "cream.",
+    "start": 47.741,
+    "end": 48.141
+   }
+  ]
+ },
+ {
+  "i": 17,
+  "char": "tube",
+  "text": "And wear gloves in the cold and for washing up.",
+  "start": 48.833,
+  "end": 50.986,
+  "file": "17_tube.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "And",
+    "start": 48.833,
+    "end": 48.933
+   },
+   {
+    "w": "wear",
+    "start": 48.933,
+    "end": 49.093
+   },
+   {
+    "w": "gloves",
+    "start": 49.093,
+    "end": 49.313
+   },
+   {
+    "w": "in",
+    "start": 49.313,
+    "end": 49.693
+   },
+   {
+    "w": "the",
+    "start": 49.693,
+    "end": 49.793
+   },
+   {
+    "w": "cold",
+    "start": 49.793,
+    "end": 50.053
+   },
+   {
+    "w": "and",
+    "start": 50.053,
+    "end": 50.313
+   },
+   {
+    "w": "for",
+    "start": 50.313,
+    "end": 50.453
+   },
+   {
+    "w": "washing",
+    "start": 50.453,
+    "end": 50.713
+   },
+   {
+    "w": "up.",
+    "start": 50.713,
+    "end": 50.953
+   }
+  ]
+ },
+ {
+  "i": 18,
+  "char": "tube",
+  "text": "Still sore? Ask a pharmacist or GP.",
+  "start": 51.336,
+  "end": 53.997,
+  "file": "18_tube.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Still",
+    "start": 51.336,
+    "end": 51.556
+   },
+   {
+    "w": "sore?",
+    "start": 51.556,
+    "end": 51.876
+   },
+   {
+    "w": "Ask",
+    "start": 52.426,
+    "end": 52.566
+   },
+   {
+    "w": "a",
+    "start": 52.566,
+    "end": 52.706
+   },
+   {
+    "w": "pharmacist",
+    "start": 52.706,
+    "end": 53.166
+   },
+   {
+    "w": "or",
+    "start": 53.166,
+    "end": 53.366
+   },
+   {
+    "w": "GP.",
+    "start": 53.366,
+    "end": 53.566
+   }
+  ]
+ },
+ {
+  "i": 19,
+  "char": "tap",
+  "text": "Fine. I'll be lukewarm.  So boring.",
+  "start": 54.447,
+  "end": 57.319,
+  "file": "19_tap.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Fine.",
+    "start": 54.447,
+    "end": 54.727
+   },
+   {
+    "w": "I'll",
+    "start": 55.067,
+    "end": 55.187
+   },
+   {
+    "w": "be",
+    "start": 55.187,
+    "end": 55.267
+   },
+   {
+    "w": "lukewarm.",
+    "start": 55.267,
+    "end": 55.767
+   },
+   {
+    "w": "So",
+    "start": 56.247,
+    "end": 56.757
+   },
+   {
+    "w": "boring.",
+    "start": 56.757,
+    "end": 57.037
+   }
+  ]
+ }
+]

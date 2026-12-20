@@ -1,0 +1,20 @@
+[
+ {"name": "hand_pop",   "sfx": "pop",         "line": "hi",       "anchor": "start", "offset": -0.3, "gain": 0.55},
+ {"name": "crack",      "sfx": "crack",       "line": "cracks",   "anchor": "word", "word": "cracks", "offset": -0.05, "gain": 0.4},
+ {"name": "tap_in",     "sfx": "whoosh",      "line": "tap_in",   "anchor": "start", "offset": -0.4, "gain": 0.6},
+ {"name": "gush",       "sfx": "whoosh_down", "line": "tap_in",   "anchor": "word", "word": "scalding", "offset": -0.05, "gain": 0.4},
+ {"name": "tight",      "sfx": "shrink",      "line": "cosy",     "anchor": "word", "word": "tighter", "offset": -0.1, "gain": 0.4},
+ {"name": "sani_in",    "sfx": "whoosh",      "line": "sani_in",  "anchor": "start", "offset": -0.4, "gain": 0.55},
+ {"name": "squirt",     "sfx": "squirt",      "line": "sani_in",  "anchor": "word", "word": "gel", "offset": -0.05, "gain": 0.45},
+ {"name": "sting",      "sfx": "buzzer",      "line": "sting",    "anchor": "start", "offset": 0.0, "gain": 0.25},
+ {"name": "tube_in",    "sfx": "whoosh",      "line": "oils",     "anchor": "start", "offset": -0.4, "gain": 0.55},
+ {"name": "cool",       "sfx": "pop_low",     "line": "heat",     "anchor": "word", "word": "Lukewarm", "offset": -0.05, "gain": 0.4},
+ {"name": "blob",       "sfx": "splat",       "line": "keep",     "anchor": "word", "word": "me", "offset": 0.0, "gain": 0.45},
+ {"name": "sparkle",    "sfx": "ding",        "line": "softer",   "anchor": "start", "offset": 0.0, "gain": 0.4},
+ {"name": "clipboard",  "sfx": "whoosh",      "line": "remember", "anchor": "start", "offset": -0.3, "gain": 0.55},
+ {"name": "rule1",      "sfx": "buzzer",      "line": "rule1",    "anchor": "start", "offset": 0.1, "gain": 0.3},
+ {"name": "rule2",      "sfx": "ding",        "line": "rule2",    "anchor": "start", "offset": 0.1, "gain": 0.4},
+ {"name": "rule3",      "sfx": "ding",        "line": "rule3",    "anchor": "start", "offset": 0.1, "gain": 0.4},
+ {"name": "rule4",      "sfx": "ding",        "line": "rule4",    "anchor": "start", "offset": 0.1, "gain": 0.4},
+ {"name": "peek",                             "line": "outro",    "anchor": "start", "offset": 0.0}
+]
