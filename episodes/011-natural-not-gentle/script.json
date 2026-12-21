@@ -1,0 +1,136 @@
+{
+ "lines": [
+  {
+   "id": "hi",
+   "char": "cheek",
+   "text": "Hi, I'm a cheek. [pause 0.25] And I'm going all natural!",
+   "gap": 0.35
+  },
+  {
+   "id": "lemon_in",
+   "char": "lemon",
+   "text": "Did somebody say natural? Fresh lemon, straight on your face!",
+   "gap": 0.3
+  },
+  {
+   "id": "sting",
+   "char": "cheek",
+   "text": "[gasp] Ow! That really stings!",
+   "gap": 0.4
+  },
+  {
+   "id": "oil_in",
+   "char": "lavender",
+   "text": "Breathe, darling. [pause 0.3] Have some pure lavender oil.",
+   "gap": 0.35
+  },
+  {
+   "id": "itch",
+   "char": "cheek",
+   "text": "Ooh, lovely. [pause 0.3] Wait, now I'm itchy!",
+   "gap": 0.4
+  },
+  {
+   "id": "harsh",
+   "char": "lemon",
+   "text": "But we're natural! We can't be harsh!",
+   "gap": 0.45
+  },
+  {
+   "id": "ivy_in",
+   "char": "ivy",
+   "text": "[chuckle] Hi guys. I'm natural too!",
+   "gap": 0.3
+  },
+  {
+   "id": "who",
+   "char": "cheek",
+   "text": "And who are you?",
+   "gap": 0.4
+  },
+  {
+   "id": "poison",
+   "char": "ivy",
+   "text": "Poison ivy.",
+   "gap": 0.75
+  },
+  {
+   "id": "point",
+   "char": "jar",
+   "text": "And that's the point. Natural doesn't mean gentle.",
+   "gap": 0.3
+  },
+  {
+   "id": "juice",
+   "char": "jar",
+   "text": "Lemon juice can irritate and burn your skin.",
+   "gap": 0.3
+  },
+  {
+   "id": "neat",
+   "char": "jar",
+   "text": "And neat essential oils can trigger an allergy.",
+   "gap": 0.3
+  },
+  {
+   "id": "dare",
+   "char": "lavender",
+   "text": "How dare you! [sigh] It's true.",
+   "gap": 0.4
+  },
+  {
+   "id": "bad",
+   "char": "cheek",
+   "text": "So is natural always bad?",
+   "gap": 0.3
+  },
+  {
+   "id": "judge",
+   "char": "jar",
+   "text": "Not at all! Just check the ingredients, not the buzzword.",
+   "gap": 0.6
+  },
+  {
+   "id": "remember",
+   "char": "jar",
+   "text": "Natural skincare rules.",
+   "gap": 0.3
+  },
+  {
+   "id": "rule1",
+   "char": "jar",
+   "text": "No lemon juice on your face.",
+   "gap": 0.35
+  },
+  {
+   "id": "rule2",
+   "char": "jar",
+   "text": "No neat essential oils.",
+   "gap": 0.35
+  },
+  {
+   "id": "rule3",
+   "char": "jar",
+   "text": "Test new products on your inner arm for a week.",
+   "gap": 0.35
+  },
+  {
+   "id": "rule4",
+   "char": "jar",
+   "text": "Sensitive skin? Go fragrance-free.",
+   "gap": 0.35
+  },
+  {
+   "id": "gp",
+   "char": "jar",
+   "text": "Rash not clearing up? Ask a pharmacist or GP.",
+   "gap": 0.45
+  },
+  {
+   "id": "outro",
+   "char": "ivy",
+   "text": "So, [pause 0.3] group hug?",
+   "gap": 1.3
+  }
+ ]
+}

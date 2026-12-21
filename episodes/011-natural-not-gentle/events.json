@@ -1,0 +1,19 @@
+[
+ {"name": "cheek_pop",  "sfx": "pop",         "line": "hi",       "anchor": "start", "offset": -0.3, "gain": 0.55},
+ {"name": "lemon_in",   "sfx": "whoosh",      "line": "lemon_in", "anchor": "start", "offset": -0.4, "gain": 0.6},
+ {"name": "juice",      "sfx": "squirt",      "line": "lemon_in", "anchor": "word", "word": "straight", "offset": 0.0, "gain": 0.45},
+ {"name": "sting",      "sfx": "buzzer",      "line": "sting",    "anchor": "start", "offset": 0.0, "gain": 0.25},
+ {"name": "oil_in",     "sfx": "whoosh",      "line": "oil_in",   "anchor": "start", "offset": -0.4, "gain": 0.5},
+ {"name": "drip",       "sfx": "pop_low",     "line": "oil_in",   "anchor": "word", "word": "oil", "offset": 0.0, "gain": 0.45},
+ {"name": "itch",       "sfx": "crack",       "line": "itch",     "anchor": "word", "word": "Wait", "offset": -0.05, "gain": 0.35},
+ {"name": "ivy_in",     "sfx": "whoosh_down", "line": "ivy_in",   "anchor": "start", "offset": -0.45, "gain": 0.5},
+ {"name": "reveal",     "sfx": "shrink",      "line": "poison",   "anchor": "end", "offset": 0.05, "gain": 0.45},
+ {"name": "jar_in",     "sfx": "whoosh",      "line": "point",    "anchor": "start", "offset": -0.4, "gain": 0.55},
+ {"name": "soothe",     "sfx": "ding",        "line": "judge",    "anchor": "start", "offset": 0.1, "gain": 0.35},
+ {"name": "clipboard",  "sfx": "whoosh",      "line": "remember", "anchor": "start", "offset": -0.3, "gain": 0.55},
+ {"name": "rule1",      "sfx": "buzzer",      "line": "rule1",    "anchor": "start", "offset": 0.1, "gain": 0.3},
+ {"name": "rule2",      "sfx": "buzzer",      "line": "rule2",    "anchor": "start", "offset": 0.1, "gain": 0.3},
+ {"name": "rule3",      "sfx": "ding",        "line": "rule3",    "anchor": "start", "offset": 0.1, "gain": 0.4},
+ {"name": "rule4",      "sfx": "ding",        "line": "rule4",    "anchor": "start", "offset": 0.1, "gain": 0.4},
+ {"name": "peek",       "sfx": "pop",         "line": "outro",    "anchor": "start", "offset": 0.0, "gain": 0.3}
+]
