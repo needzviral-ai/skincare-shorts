@@ -52,7 +52,7 @@
    "id": "poison",
    "char": "ivy",
    "text": "Poison ivy.",
-   "gap": 0.75
+   "gap": 0.65
   },
   {
    "id": "point",
@@ -88,7 +88,7 @@
    "id": "judge",
    "char": "jar",
    "text": "Not at all! Just check the ingredients, not the buzzword.",
-   "gap": 0.6
+   "gap": 0.45
   },
   {
    "id": "remember",
@@ -100,37 +100,37 @@
    "id": "rule1",
    "char": "jar",
    "text": "No lemon juice on your face.",
-   "gap": 0.35
+   "gap": 0.25
   },
   {
    "id": "rule2",
    "char": "jar",
    "text": "No neat essential oils.",
-   "gap": 0.35
+   "gap": 0.25
   },
   {
    "id": "rule3",
    "char": "jar",
    "text": "Test new products on your inner arm for a week.",
-   "gap": 0.35
+   "gap": 0.25
   },
   {
    "id": "rule4",
    "char": "jar",
    "text": "Sensitive skin? Go fragrance-free.",
-   "gap": 0.35
+   "gap": 0.25
   },
   {
    "id": "gp",
    "char": "jar",
    "text": "Rash not clearing up? Ask a pharmacist or GP.",
-   "gap": 0.45
+   "gap": 0.35
   },
   {
    "id": "outro",
    "char": "ivy",
    "text": "So, [pause 0.3] group hug?",
-   "gap": 1.3
+   "gap": 1.0
   }
  ]
 }

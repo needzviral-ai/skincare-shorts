@@ -20,14 +20,14 @@ const cheekPose = (t: number) => {
   const p = popIn(t, E.cheek_pop, 0.45);
   const shiver = window_(t, L.sting.start, L.sting.end, 0.2) * 5 * Math.sin(t * 40);
   const s = lerp(CS, 0.7, shuffle(t));
-  const x = lerp(520, 620, shuffle(t)) + shiver, y = SURFACE_Y + 6;
+  const x = lerp(520, 630, shuffle(t)) + shiver, y = SURFACE_Y + 6;
   return { x, y, fx: x, fy: y - 178 * s, s: s * p, rot: Math.sin(t * 1.6) * 2, show: p > 0.02 };
 };
 
 const lemonPose = (t: number) => {
   const enter = easeOutBack(clamp((t - E.lemon_in) / 0.6));
   const s = lerp(0.68, 0.56, shuffle(t));
-  const x = lerp(1350, 840, enter) + lerp(0, 42, shuffle(t)) + Math.sin(t * 2.2) * 3;
+  const x = lerp(1350, 840, enter) + lerp(0, 20, shuffle(t)) + Math.sin(t * 2.2) * 3;
   const y = SURFACE_Y + 6 + Math.abs(Math.sin(t * 4)) * -6;
   return { x, y, fx: x, fy: y - 224 * s, s, rot: lerp(40, 0, enter) + 2 * Math.sin(t * 2), show: t > E.lemon_in - 0.1 };
 };
@@ -37,21 +37,21 @@ const oilPose = (t: number) => {
   const e = 1 - Math.pow(1 - enter, 3); // glides in, no bounce: very serene
   const sh = shuffle(t);
   const s = lerp(0.66, 0.52, sh);
-  const x = lerp(-260, 205, e) + lerp(0, -80, sh), y = SURFACE_Y + 6 + Math.sin(t * 2) * 4;
+  const x = lerp(-260, 205, e) + lerp(0, -50, sh), y = SURFACE_Y + 6 + Math.sin(t * 2) * 4;
   const tip = window_(t, E.drip - 0.35, E.drip + 0.4, 0.3);
   return { x, y, fx: x, fy: y - 232 * s, s, rot: 2.5 * Math.sin(t * 1.3) + 14 * tip, show: t > E.oil_in - 0.1 };
 };
 
 const ivyPose = (t: number) => {
   const enter = easeOutBack(clamp((t - E.ivy_in) / 0.7));
-  const x = lerp(520, 700, shuffle(t)) + Math.sin(t * 1.7) * 8, y = lerp(-300, 285, enter) - 10 * shuffle(t);
+  const x = lerp(520, 700, shuffle(t)) + Math.sin(t * 1.7) * 8, y = lerp(-300, 285, enter) - 10 * shuffle(t) - 700 * ramp(t, E.clipboard - 0.15, 0.5);
   return { x, y, fx: x, fy: y, s: lerp(0.8, 0.7, shuffle(t)), rot: 4 * Math.sin(t * 1.7), show: t > E.ivy_in - 0.1 };
 };
 
 const JS = 0.58;
 const jarPose = (t: number) => {
   const k = clamp((t - E.jar_in) / 0.5);
-  const x = 340, y = lerp(-200, SURFACE_Y + 6, k * k) + Math.sin(t * 3.4) * 3 * k;
+  const x = 352, y = lerp(-200, SURFACE_Y + 6, k * k) + Math.sin(t * 3.4) * 3 * k;
   return { x, y, fx: x, fy: y - 222 * JS, s: JS, rot: lerp(-15, 0, k), show: t > E.jar_in - 0.1 };
 };
 
@@ -162,7 +162,7 @@ export const Ep011NaturalNotGentle: React.FC = () => {
         );
       }}
       clip={{
-        at: E.clipboard, title: "NATURAL RULES", titleSize: 80, footer: "Rash not clearing up? Ask a pharmacist or GP.",
+        at: E.clipboard, title: "NATURAL RULES", titleSize: 80, footer: "Rash won't clear? Ask a pharmacist or GP.",
         rules: [
           { good: false, text: "LEMON JUICE ON FACE", at: E.rule1 },
           { good: false, text: "NEAT ESSENTIAL OILS", at: E.rule2 },
@@ -175,7 +175,7 @@ export const Ep011NaturalNotGentle: React.FC = () => {
         ),
         peek: {
           at: E.peek, draw: (t, frame, x) => (
-            <PoisonIvy x={x - 100} y={1240} s={0.62} rot={-6 + 3 * Math.sin(t * 3)} t={t} vine={60} hug={1} squash={1 + 0.06 * mouthAt(tl, frame, "ivy")}
+            <PoisonIvy x={935 + (x - 985) * 1.7} y={1190} s={0.46} rot={-6 + 3 * Math.sin(t * 3)} t={t} vine={60} hug={1} squash={1 + 0.06 * mouthAt(tl, frame, "ivy")}
               face={{ lid: 0.3, brow: -0.4, browLift: 8, smile: 1.1, pupil: 1.05, blink: blinkAt(frame, "ivy"), mouth: mouthAt(tl, frame, "ivy"), lookX: -0.5, lookY: 0.1 }} />
           ),
         },

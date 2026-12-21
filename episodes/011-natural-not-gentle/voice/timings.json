@@ -1,0 +1,929 @@
+[
+ {
+  "i": 0,
+  "char": "cheek",
+  "text": "Hi, I'm a cheek.  And I'm going all natural!",
+  "start": 0.25,
+  "end": 3.506,
+  "file": "00_cheek.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Hi,",
+    "start": 0.25,
+    "end": 0.55
+   },
+   {
+    "w": "I'm",
+    "start": 0.79,
+    "end": 0.91
+   },
+   {
+    "w": "a",
+    "start": 0.91,
+    "end": 0.97
+   },
+   {
+    "w": "cheek.",
+    "start": 0.97,
+    "end": 1.23
+   },
+   {
+    "w": "And",
+    "start": 1.67,
+    "end": 1.75
+   },
+   {
+    "w": "I'm",
+    "start": 1.75,
+    "end": 1.91
+   },
+   {
+    "w": "going",
+    "start": 1.91,
+    "end": 2.09
+   },
+   {
+    "w": "all",
+    "start": 2.09,
+    "end": 2.41
+   },
+   {
+    "w": "natural!",
+    "start": 2.41,
+    "end": 2.91
+   }
+  ]
+ },
+ {
+  "i": 1,
+  "char": "lemon",
+  "text": "Did somebody say natural? Fresh lemon, straight on your face!",
+  "start": 3.856,
+  "end": 6.845,
+  "file": "01_lemon.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Did",
+    "start": 3.856,
+    "end": 3.956
+   },
+   {
+    "w": "somebody",
+    "start": 3.956,
+    "end": 4.116
+   },
+   {
+    "w": "say",
+    "start": 4.116,
+    "end": 4.336
+   },
+   {
+    "w": "natural?",
+    "start": 4.336,
+    "end": 4.696
+   },
+   {
+    "w": "Fresh",
+    "start": 5.136,
+    "end": 5.296
+   },
+   {
+    "w": "lemon,",
+    "start": 5.296,
+    "end": 5.636
+   },
+   {
+    "w": "straight",
+    "start": 5.636,
+    "end": 5.976
+   },
+   {
+    "w": "on",
+    "start": 5.976,
+    "end": 6.196
+   },
+   {
+    "w": "your",
+    "start": 6.196,
+    "end": 6.316
+   },
+   {
+    "w": "face!",
+    "start": 6.316,
+    "end": 6.536
+   }
+  ]
+ },
+ {
+  "i": 2,
+  "char": "cheek",
+  "text": "Ow! That really stings!",
+  "start": 7.145,
+  "end": 9.228,
+  "file": "02_cheek.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Ow!",
+    "start": 7.565,
+    "end": 7.785
+   },
+   {
+    "w": "That",
+    "start": 8.005,
+    "end": 8.065
+   },
+   {
+    "w": "really",
+    "start": 8.065,
+    "end": 8.245
+   },
+   {
+    "w": "stings!",
+    "start": 8.245,
+    "end": 8.805
+   }
+  ]
+ },
+ {
+  "i": 3,
+  "char": "lavender",
+  "text": "Breathe, darling.  Have some pure lavender oil.",
+  "start": 9.628,
+  "end": 12.231,
+  "file": "03_lavender.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Breathe,",
+    "start": 9.628,
+    "end": 9.988
+   },
+   {
+    "w": "darling.",
+    "start": 9.988,
+    "end": 10.228
+   },
+   {
+    "w": "Have",
+    "start": 10.788,
+    "end": 10.868
+   },
+   {
+    "w": "some",
+    "start": 10.868,
+    "end": 11.028
+   },
+   {
+    "w": "pure",
+    "start": 11.028,
+    "end": 11.308
+   },
+   {
+    "w": "lavender",
+    "start": 11.308,
+    "end": 11.748
+   },
+   {
+    "w": "oil.",
+    "start": 11.748,
+    "end": 12.028
+   }
+  ]
+ },
+ {
+  "i": 4,
+  "char": "cheek",
+  "text": "Ooh, lovely.  Wait, now I'm itchy!",
+  "start": 12.581,
+  "end": 15.102,
+  "file": "04_cheek.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Ooh,",
+    "start": 12.581,
+    "end": 12.701
+   },
+   {
+    "w": "lovely.",
+    "start": 12.701,
+    "end": 13.041
+   },
+   {
+    "w": "Wait,",
+    "start": 13.721,
+    "end": 13.801
+   },
+   {
+    "w": "now",
+    "start": 14.021,
+    "end": 14.141
+   },
+   {
+    "w": "I'm",
+    "start": 14.141,
+    "end": 14.481
+   },
+   {
+    "w": "itchy!",
+    "start": 14.481,
+    "end": 14.881
+   }
+  ]
+ },
+ {
+  "i": 5,
+  "char": "lemon",
+  "text": "But we're natural! We can't be harsh!",
+  "start": 15.502,
+  "end": 18.198,
+  "file": "05_lemon.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "But",
+    "start": 15.502,
+    "end": 15.642
+   },
+   {
+    "w": "we're",
+    "start": 15.642,
+    "end": 15.862
+   },
+   {
+    "w": "natural!",
+    "start": 15.862,
+    "end": 16.362
+   },
+   {
+    "w": "We",
+    "start": 16.882,
+    "end": 17.002
+   },
+   {
+    "w": "can't",
+    "start": 17.002,
+    "end": 17.342
+   },
+   {
+    "w": "be",
+    "start": 17.342,
+    "end": 17.462
+   },
+   {
+    "w": "harsh!",
+    "start": 17.462,
+    "end": 17.762
+   }
+  ]
+ },
+ {
+  "i": 6,
+  "char": "ivy",
+  "text": "Hi guys. I'm natural too!",
+  "start": 18.648,
+  "end": 21.363,
+  "file": "06_ivy.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Hi",
+    "start": 18.648,
+    "end": 19.648
+   },
+   {
+    "w": "guys.",
+    "start": 19.648,
+    "end": 19.828
+   },
+   {
+    "w": "I'm",
+    "start": 20.248,
+    "end": 20.548
+   },
+   {
+    "w": "natural",
+    "start": 20.548,
+    "end": 20.748
+   },
+   {
+    "w": "too!",
+    "start": 20.748,
+    "end": 21.108
+   }
+  ]
+ },
+ {
+  "i": 7,
+  "char": "cheek",
+  "text": "And who are you?",
+  "start": 21.663,
+  "end": 23.008,
+  "file": "07_cheek.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "And",
+    "start": 21.663,
+    "end": 21.783
+   },
+   {
+    "w": "who",
+    "start": 21.783,
+    "end": 22.023
+   },
+   {
+    "w": "are",
+    "start": 22.023,
+    "end": 22.483
+   },
+   {
+    "w": "you?",
+    "start": 22.483,
+    "end": 22.783
+   }
+  ]
+ },
+ {
+  "i": 8,
+  "char": "ivy",
+  "text": "Poison ivy.",
+  "start": 23.408,
+  "end": 24.257,
+  "file": "08_ivy.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Poison",
+    "start": 23.408,
+    "end": 23.728
+   },
+   {
+    "w": "ivy.",
+    "start": 23.728,
+    "end": 23.988
+   }
+  ]
+ },
+ {
+  "i": 9,
+  "char": "jar",
+  "text": "And that's the point. Natural doesn't mean gentle.",
+  "start": 24.907,
+  "end": 27.63,
+  "file": "09_jar.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "And",
+    "start": 24.907,
+    "end": 25.007
+   },
+   {
+    "w": "that's",
+    "start": 25.007,
+    "end": 25.207
+   },
+   {
+    "w": "the",
+    "start": 25.207,
+    "end": 25.307
+   },
+   {
+    "w": "point.",
+    "start": 25.307,
+    "end": 25.547
+   },
+   {
+    "w": "Natural",
+    "start": 26.087,
+    "end": 26.387
+   },
+   {
+    "w": "doesn't",
+    "start": 26.387,
+    "end": 26.847
+   },
+   {
+    "w": "mean",
+    "start": 26.847,
+    "end": 26.987
+   },
+   {
+    "w": "gentle.",
+    "start": 26.987,
+    "end": 27.347
+   }
+  ]
+ },
+ {
+  "i": 10,
+  "char": "jar",
+  "text": "Lemon juice can irritate and burn your skin.",
+  "start": 27.93,
+  "end": 30.094,
+  "file": "10_jar.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Lemon",
+    "start": 27.93,
+    "end": 28.13
+   },
+   {
+    "w": "juice",
+    "start": 28.13,
+    "end": 28.33
+   },
+   {
+    "w": "can",
+    "start": 28.33,
+    "end": 28.57
+   },
+   {
+    "w": "irritate",
+    "start": 28.57,
+    "end": 29.05
+   },
+   {
+    "w": "and",
+    "start": 29.05,
+    "end": 29.17
+   },
+   {
+    "w": "burn",
+    "start": 29.17,
+    "end": 29.37
+   },
+   {
+    "w": "your",
+    "start": 29.37,
+    "end": 29.59
+   },
+   {
+    "w": "skin.",
+    "start": 29.59,
+    "end": 29.83
+   }
+  ]
+ },
+ {
+  "i": 11,
+  "char": "jar",
+  "text": "And neat essential oils can trigger an allergy.",
+  "start": 30.394,
+  "end": 32.83,
+  "file": "11_jar.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "And",
+    "start": 30.394,
+    "end": 30.514
+   },
+   {
+    "w": "neat",
+    "start": 30.514,
+    "end": 30.714
+   },
+   {
+    "w": "essential",
+    "start": 30.714,
+    "end": 31.154
+   },
+   {
+    "w": "oils",
+    "start": 31.154,
+    "end": 31.534
+   },
+   {
+    "w": "can",
+    "start": 31.534,
+    "end": 31.854
+   },
+   {
+    "w": "trigger",
+    "start": 31.854,
+    "end": 32.054
+   },
+   {
+    "w": "an",
+    "start": 32.054,
+    "end": 32.234
+   },
+   {
+    "w": "allergy.",
+    "start": 32.234,
+    "end": 32.434
+   }
+  ]
+ },
+ {
+  "i": 12,
+  "char": "lavender",
+  "text": "How dare you!  It's true.",
+  "start": 33.13,
+  "end": 34.945,
+  "file": "12_lavender.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "How",
+    "start": 33.13,
+    "end": 33.27
+   },
+   {
+    "w": "dare",
+    "start": 33.27,
+    "end": 33.51
+   },
+   {
+    "w": "you!",
+    "start": 33.51,
+    "end": 33.85
+   },
+   {
+    "w": "It's",
+    "start": 34.28,
+    "end": 34.44
+   },
+   {
+    "w": "true.",
+    "start": 34.44,
+    "end": 34.66
+   }
+  ]
+ },
+ {
+  "i": 13,
+  "char": "cheek",
+  "text": "So is natural always bad?",
+  "start": 35.345,
+  "end": 37.469,
+  "file": "13_cheek.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "So",
+    "start": 35.345,
+    "end": 35.645
+   },
+   {
+    "w": "is",
+    "start": 35.865,
+    "end": 35.965
+   },
+   {
+    "w": "natural",
+    "start": 35.965,
+    "end": 36.305
+   },
+   {
+    "w": "always",
+    "start": 36.305,
+    "end": 36.885
+   },
+   {
+    "w": "bad?",
+    "start": 36.885,
+    "end": 37.245
+   }
+  ]
+ },
+ {
+  "i": 14,
+  "char": "jar",
+  "text": "Not at all! Just check the ingredients, not the buzzword.",
+  "start": 37.769,
+  "end": 41.661,
+  "file": "14_jar.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Not",
+    "start": 37.769,
+    "end": 38.109
+   },
+   {
+    "w": "at",
+    "start": 38.109,
+    "end": 38.309
+   },
+   {
+    "w": "all!",
+    "start": 38.309,
+    "end": 38.569
+   },
+   {
+    "w": "Just",
+    "start": 39.059,
+    "end": 39.239
+   },
+   {
+    "w": "check",
+    "start": 39.239,
+    "end": 39.499
+   },
+   {
+    "w": "the",
+    "start": 39.499,
+    "end": 39.719
+   },
+   {
+    "w": "ingredients,",
+    "start": 39.719,
+    "end": 40.139
+   },
+   {
+    "w": "not",
+    "start": 40.719,
+    "end": 40.879
+   },
+   {
+    "w": "the",
+    "start": 40.879,
+    "end": 41.059
+   },
+   {
+    "w": "buzzword.",
+    "start": 41.059,
+    "end": 41.499
+   }
+  ]
+ },
+ {
+  "i": 15,
+  "char": "jar",
+  "text": "Natural skincare rules.",
+  "start": 42.111,
+  "end": 43.525,
+  "file": "15_jar.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Natural",
+    "start": 42.111,
+    "end": 42.451
+   },
+   {
+    "w": "skincare",
+    "start": 42.451,
+    "end": 42.971
+   },
+   {
+    "w": "rules.",
+    "start": 42.971,
+    "end": 43.231
+   }
+  ]
+ },
+ {
+  "i": 16,
+  "char": "jar",
+  "text": "No lemon juice on your face.",
+  "start": 43.825,
+  "end": 45.406,
+  "file": "16_jar.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "No",
+    "start": 43.825,
+    "end": 44.005
+   },
+   {
+    "w": "lemon",
+    "start": 44.005,
+    "end": 44.185
+   },
+   {
+    "w": "juice",
+    "start": 44.185,
+    "end": 44.425
+   },
+   {
+    "w": "on",
+    "start": 44.425,
+    "end": 44.685
+   },
+   {
+    "w": "your",
+    "start": 44.685,
+    "end": 44.825
+   },
+   {
+    "w": "face.",
+    "start": 44.825,
+    "end": 45.065
+   }
+  ]
+ },
+ {
+  "i": 17,
+  "char": "jar",
+  "text": "No neat essential oils.",
+  "start": 45.656,
+  "end": 47.417,
+  "file": "17_jar.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "No",
+    "start": 45.656,
+    "end": 45.856
+   },
+   {
+    "w": "neat",
+    "start": 45.856,
+    "end": 46.136
+   },
+   {
+    "w": "essential",
+    "start": 46.136,
+    "end": 46.636
+   },
+   {
+    "w": "oils.",
+    "start": 46.636,
+    "end": 47.056
+   }
+  ]
+ },
+ {
+  "i": 18,
+  "char": "jar",
+  "text": "Test new products on your inner arm for a week.",
+  "start": 47.667,
+  "end": 50.014,
+  "file": "18_jar.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Test",
+    "start": 47.667,
+    "end": 47.847
+   },
+   {
+    "w": "new",
+    "start": 47.847,
+    "end": 48.047
+   },
+   {
+    "w": "products",
+    "start": 48.047,
+    "end": 48.347
+   },
+   {
+    "w": "on",
+    "start": 48.347,
+    "end": 48.647
+   },
+   {
+    "w": "your",
+    "start": 48.647,
+    "end": 48.747
+   },
+   {
+    "w": "inner",
+    "start": 48.747,
+    "end": 48.927
+   },
+   {
+    "w": "arm",
+    "start": 48.927,
+    "end": 49.247
+   },
+   {
+    "w": "for",
+    "start": 49.247,
+    "end": 49.467
+   },
+   {
+    "w": "a",
+    "start": 49.467,
+    "end": 49.587
+   },
+   {
+    "w": "week.",
+    "start": 49.587,
+    "end": 49.747
+   }
+  ]
+ },
+ {
+  "i": 19,
+  "char": "jar",
+  "text": "Sensitive skin? Go fragrance-free.",
+  "start": 50.264,
+  "end": 52.821,
+  "file": "19_jar.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Sensitive",
+    "start": 50.264,
+    "end": 50.744
+   },
+   {
+    "w": "skin?",
+    "start": 50.744,
+    "end": 51.024
+   },
+   {
+    "w": "Go",
+    "start": 51.544,
+    "end": 51.674
+   },
+   {
+    "w": "fragrance-free.",
+    "start": 51.674,
+    "end": 52.574
+   }
+  ]
+ },
+ {
+  "i": 20,
+  "char": "jar",
+  "text": "Rash not clearing up? Ask a pharmacist or GP.",
+  "start": 53.071,
+  "end": 56.372,
+  "file": "20_jar.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Rash",
+    "start": 53.071,
+    "end": 53.251
+   },
+   {
+    "w": "not",
+    "start": 53.251,
+    "end": 53.471
+   },
+   {
+    "w": "clearing",
+    "start": 53.471,
+    "end": 53.771
+   },
+   {
+    "w": "up?",
+    "start": 53.771,
+    "end": 54.151
+   },
+   {
+    "w": "Ask",
+    "start": 54.581,
+    "end": 54.761
+   },
+   {
+    "w": "a",
+    "start": 54.761,
+    "end": 54.921
+   },
+   {
+    "w": "pharmacist",
+    "start": 54.921,
+    "end": 55.421
+   },
+   {
+    "w": "or",
+    "start": 55.421,
+    "end": 55.701
+   },
+   {
+    "w": "GP.",
+    "start": 55.701,
+    "end": 55.921
+   }
+  ]
+ },
+ {
+  "i": 21,
+  "char": "ivy",
+  "text": "So,  group hug?",
+  "start": 56.722,
+  "end": 58.097,
+  "file": "21_ivy.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "So,",
+    "start": 56.722,
+    "end": 56.982
+   },
+   {
+    "w": "group",
+    "start": 57.402,
+    "end": 57.602
+   },
+   {
+    "w": "hug?",
+    "start": 57.602,
+    "end": 57.902
+   }
+  ]
+ }
+]
