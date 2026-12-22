@@ -1,0 +1,136 @@
+{
+ "lines": [
+  {
+   "id": "hi",
+   "char": "nose",
+   "text": "Hi, I'm a nose. [pause 0.3] And Christmas brought me skincare!",
+   "gap": 0.35
+  },
+  {
+   "id": "gift_in",
+   "char": "gift",
+   "text": "Surprise! Ten new products! Use us all tonight!",
+   "gap": 0.35
+  },
+  {
+   "id": "all",
+   "char": "nose",
+   "text": "All ten? [pause 0.3] Ooh, fancy!",
+   "gap": 0.35
+  },
+  {
+   "id": "serum_in",
+   "char": "serum",
+   "text": "Me first. I'm the very expensive serum.",
+   "gap": 0.3
+  },
+  {
+   "id": "pile",
+   "char": "gift",
+   "text": "And the toner! And the peel! And the other serum!",
+   "gap": 0.4
+  },
+  {
+   "id": "burn",
+   "char": "nose",
+   "text": "[gasp] Ow! Why am I burning?",
+   "gap": 0.35
+  },
+  {
+   "id": "tingle",
+   "char": "serum",
+   "text": "That tingle means it's working.",
+   "gap": 0.45
+  },
+  {
+   "id": "nope",
+   "char": "towel",
+   "text": "No, love. Stinging means irritation. So stop.",
+   "gap": 0.3
+  },
+  {
+   "id": "many",
+   "char": "towel",
+   "text": "Using too many products at once can irritate your skin.",
+   "gap": 0.3
+  },
+  {
+   "id": "which",
+   "char": "towel",
+   "text": "And you won't know which one did it.",
+   "gap": 0.35
+  },
+  {
+   "id": "him",
+   "char": "serum",
+   "text": "It was him.",
+   "gap": 0.3
+  },
+  {
+   "id": "box",
+   "char": "gift",
+   "text": "[gasp] I'm just a box!",
+   "gap": 0.45
+  },
+  {
+   "id": "need",
+   "char": "nose",
+   "text": "So what do I actually need?",
+   "gap": 0.3
+  },
+  {
+   "id": "basics",
+   "char": "towel",
+   "text": "A gentle cleanser, a moisturiser and sunscreen. That's plenty.",
+   "gap": 0.35
+  },
+  {
+   "id": "relief",
+   "char": "nose",
+   "text": "[sigh] Oh, that's so much better.",
+   "gap": 0.6
+  },
+  {
+   "id": "remember",
+   "char": "towel",
+   "text": "New skincare rules.",
+   "gap": 0.3
+  },
+  {
+   "id": "rule1",
+   "char": "towel",
+   "text": "Don't use everything at once.",
+   "gap": 0.3
+  },
+  {
+   "id": "rule2",
+   "char": "towel",
+   "text": "Add one new product at a time.",
+   "gap": 0.3
+  },
+  {
+   "id": "rule3",
+   "char": "towel",
+   "text": "Stop if it stings or burns.",
+   "gap": 0.3
+  },
+  {
+   "id": "rule4",
+   "char": "towel",
+   "text": "Give it at least six weeks to work.",
+   "gap": 0.3
+  },
+  {
+   "id": "gp",
+   "char": "towel",
+   "text": "Still sore? Ask a pharmacist or GP.",
+   "gap": 0.4
+  },
+  {
+   "id": "outro",
+   "char": "gift",
+   "text": "So, [pause 0.3] did you keep the receipt?",
+   "gap": 1.0
+  }
+ ]
+}

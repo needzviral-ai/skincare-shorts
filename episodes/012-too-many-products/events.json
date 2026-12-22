@@ -1,0 +1,22 @@
+[
+ {"name": "nose_pop",  "sfx": "pop",         "line": "hi",       "anchor": "start", "offset": -0.3, "gain": 0.55},
+ {"name": "gift_in",   "sfx": "whoosh",      "line": "gift_in",  "anchor": "start", "offset": -0.4, "gain": 0.6},
+ {"name": "open",      "sfx": "pop_low",     "line": "gift_in",  "anchor": "word", "word": "Ten", "offset": 0.0, "gain": 0.5},
+ {"name": "serum_in",  "sfx": "whoosh",      "line": "serum_in", "anchor": "start", "offset": -0.4, "gain": 0.5},
+ {"name": "p1",        "sfx": "pop",         "line": "pile",     "anchor": "word", "word": "toner", "offset": 0.0, "gain": 0.4},
+ {"name": "p2",        "sfx": "pop",         "line": "pile",     "anchor": "word", "word": "peel", "offset": 0.0, "gain": 0.4},
+ {"name": "p3",        "sfx": "splat",       "line": "pile",     "anchor": "word", "word": "other", "offset": 0.0, "gain": 0.4},
+ {"name": "burn",      "sfx": "buzzer",      "line": "burn",     "anchor": "start", "offset": 0.0, "gain": 0.25},
+ {"name": "towel_in",  "sfx": "whoosh_down", "line": "nope",     "anchor": "start", "offset": -0.5, "gain": 0.55},
+ {"name": "blame",     "sfx": "crack",       "line": "him",      "anchor": "start", "offset": 0.0, "gain": 0.3},
+ {"name": "b1",        "sfx": "pop",         "line": "basics",   "anchor": "word", "word": "cleanser", "offset": 0.0, "gain": 0.4},
+ {"name": "b2",        "sfx": "pop",         "line": "basics",   "anchor": "word", "word": "moisturiser", "offset": 0.0, "gain": 0.4},
+ {"name": "b3",        "sfx": "pop",         "line": "basics",   "anchor": "word", "word": "sunscreen", "offset": 0.0, "gain": 0.4},
+ {"name": "soothe",    "sfx": "ding",        "line": "relief",   "anchor": "start", "offset": 0.0, "gain": 0.35},
+ {"name": "clipboard", "sfx": "whoosh",      "line": "remember", "anchor": "start", "offset": -0.3, "gain": 0.55},
+ {"name": "rule1",     "sfx": "buzzer",      "line": "rule1",    "anchor": "start", "offset": 0.1, "gain": 0.3},
+ {"name": "rule2",     "sfx": "ding",        "line": "rule2",    "anchor": "start", "offset": 0.1, "gain": 0.4},
+ {"name": "rule3",     "sfx": "ding",        "line": "rule3",    "anchor": "start", "offset": 0.1, "gain": 0.4},
+ {"name": "rule4",     "sfx": "ding",        "line": "rule4",    "anchor": "start", "offset": 0.1, "gain": 0.4},
+ {"name": "peek",      "sfx": "pop",         "line": "outro",    "anchor": "start", "offset": 0.0, "gain": 0.3}
+]
