@@ -36,7 +36,8 @@ const fingerPose = (t: number) => {
 const germPose = (t: number) => {
   const f = fingerPose(t), a = (f.rot * Math.PI) / 180;
   const p = popIn(t, E.germ_in, 0.4, E.soothe + 0.3, 0.6);
-  const nx = f.x + Math.sin(a) * 480 * FS, ny = f.y - Math.cos(a) * 480 * FS;
+  const up = lerp(530, 400, press(t)) * FS, side = 165 * press(t) * FS;
+  const nx = f.x + Math.sin(a) * up + Math.cos(a) * side, ny = f.y - Math.cos(a) * up + Math.sin(a) * side;
   const k = clamp((t - E.germ_jump) / Math.max(0.3, E.germ_land - E.germ_jump));
   const x = lerp(nx, 540 + 10 * Math.sin(t * 2.2), k), y = lerp(ny, 985 + 5 * Math.sin(t * 3), k * k) - 90 * Math.sin(k * Math.PI);
   return { x, y, fx: x, fy: y, s: lerp(0.62, 0.74, k) * p, rot: k * (1 - k) * 700 + 4 * Math.sin(t * 3), show: p > 0.02 };
@@ -44,7 +45,7 @@ const germPose = (t: number) => {
 const MS = 0.8;
 const mirrorPose = (t: number) => {
   const enter = easeOutBack(clamp((t - E.mirror_in) / 0.65));
-  const x = lerp(-260, 205, enter), y = GROUND;
+  const x = lerp(-260, 218, enter), y = GROUND;
   return { x, y, fx: x, fy: y - 320 * MS, s: MS, rot: lerp(-22, 0, enter) + 1.5 * Math.sin(t * 1.6), show: t > E.mirror_in - 0.1 };
 };
 
@@ -146,7 +147,7 @@ export const Ep013PoppingSpots: React.FC = () => {
         ),
         peek: {
           at: E.peek, draw: (t, frame, x) => (
-            <Finger x={930 + (x - 985) * 1.7} y={1335} s={0.58} rot={-7 + 3 * Math.sin(t * 3)} squash={1 + 0.06 * mouthAt(tl, frame, "finger")}
+            <Finger x={950 + (x - 985) * 1.7} y={1340} s={0.5} rot={-7 + 3 * Math.sin(t * 3)} squash={1 + 0.06 * mouthAt(tl, frame, "finger")}
               face={{ lid: 0.1, brow: -0.7, browLift: 6, smile: 0.9, pupil: 1.1, blink: blinkAt(frame, "finger"), mouth: mouthAt(tl, frame, "finger"), lookX: -0.5, lookY: 0.1 }} />
           ),
         },

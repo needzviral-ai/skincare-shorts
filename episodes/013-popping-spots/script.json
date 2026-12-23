@@ -1,6 +1,6 @@
 {
  "lines": [
-  {"id": "hi", "char": "pip", "text": "Surprise! I'm a whitehead. [pause 0.3] Right before the party!", "gap": 0.35},
+  {"id": "hi", "char": "pip", "text": "Surprise! I'm a whitehead. [pause 0.3] Just in time for the party!", "gap": 0.35},
   {"id": "finger_in", "char": "finger", "text": "Not for long! One quick squeeze and you're gone!", "gap": 0.35},
   {"id": "germ_hi", "char": "germ", "text": "Ooh, can I come? [chuckle] I live under his nail.", "gap": 0.35},
   {"id": "what", "char": "pip", "text": "Wait, who lives where?", "gap": 0.3},
@@ -9,11 +9,11 @@
   {"id": "roomy", "char": "germ", "text": "Wow, it's lovely in here!", "gap": 0.4},
   {"id": "bigger", "char": "finger", "text": "Hang on. Why is it bigger?", "gap": 0.35},
   {"id": "because", "char": "mirror", "text": "Because you squeezed it, love.", "gap": 0.3},
-  {"id": "deeper", "char": "mirror", "text": "Squeezing can push everything deeper, so it swells up even more.", "gap": 0.3},
+  {"id": "deeper", "char": "mirror", "text": "Squeezing can push everything deeper, and that makes it swell.", "gap": 0.3},
   {"id": "scar", "char": "mirror", "text": "It can also let germs in and leave a scar.", "gap": 0.35},
   {"id": "tonight", "char": "finger", "text": "A scar? [pause 0.3] But the party's tonight!", "gap": 0.3},
   {"id": "handsoff", "char": "mirror", "text": "Then dab on a spot treatment, and hands off.", "gap": 0.35},
-  {"id": "iam", "char": "finger", "text": "Hands off? [pause 0.4] I'm a finger!", "gap": 0.4},
+  {"id": "iam", "char": "finger", "text": "Hands off? [pause 0.4] But I'm a finger!", "gap": 0.4},
   {"id": "relief", "char": "pip", "text": "[sigh] Oh, that's so much better.", "gap": 0.6},
   {"id": "remember", "char": "mirror", "text": "Hands off rules.", "gap": 0.3},
   {"id": "rule1", "char": "mirror", "text": "Don't squeeze or pick your spots.", "gap": 0.3},
