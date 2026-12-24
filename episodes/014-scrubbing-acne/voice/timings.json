@@ -1,0 +1,985 @@
+[
+ {
+  "i": 0,
+  "char": "dot",
+  "text": "Hi, I'm a blackhead.  And no, I'm not dirt.",
+  "start": 0.25,
+  "end": 3.009,
+  "file": "00_dot.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Hi,",
+    "start": 0.25,
+    "end": 0.49
+   },
+   {
+    "w": "I'm",
+    "start": 0.77,
+    "end": 0.87
+   },
+   {
+    "w": "a",
+    "start": 0.87,
+    "end": 0.95
+   },
+   {
+    "w": "blackhead.",
+    "start": 0.95,
+    "end": 1.37
+   },
+   {
+    "w": "And",
+    "start": 1.88,
+    "end": 1.92
+   },
+   {
+    "w": "no,",
+    "start": 1.92,
+    "end": 2.14
+   },
+   {
+    "w": "I'm",
+    "start": 2.42,
+    "end": 2.48
+   },
+   {
+    "w": "not",
+    "start": 2.48,
+    "end": 2.66
+   },
+   {
+    "w": "dirt.",
+    "start": 2.66,
+    "end": 2.84
+   }
+  ]
+ },
+ {
+  "i": 1,
+  "char": "brush",
+  "text": "You look like dirt to me! Time for a good hard scrub!",
+  "start": 3.359,
+  "end": 6.688,
+  "file": "01_brush.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "You",
+    "start": 3.359,
+    "end": 3.499
+   },
+   {
+    "w": "look",
+    "start": 3.499,
+    "end": 3.639
+   },
+   {
+    "w": "like",
+    "start": 3.639,
+    "end": 3.839
+   },
+   {
+    "w": "dirt",
+    "start": 3.839,
+    "end": 4.059
+   },
+   {
+    "w": "to",
+    "start": 4.059,
+    "end": 4.319
+   },
+   {
+    "w": "me!",
+    "start": 4.319,
+    "end": 4.499
+   },
+   {
+    "w": "Time",
+    "start": 4.919,
+    "end": 5.059
+   },
+   {
+    "w": "for",
+    "start": 5.059,
+    "end": 5.319
+   },
+   {
+    "w": "a",
+    "start": 5.319,
+    "end": 5.439
+   },
+   {
+    "w": "good",
+    "start": 5.439,
+    "end": 5.679
+   },
+   {
+    "w": "hard",
+    "start": 5.679,
+    "end": 5.939
+   },
+   {
+    "w": "scrub!",
+    "start": 5.939,
+    "end": 6.459
+   }
+  ]
+ },
+ {
+  "i": 2,
+  "char": "flannel",
+  "text": "Ooh, can I help? I'm extra scratchy!",
+  "start": 7.038,
+  "end": 9.453,
+  "file": "02_flannel.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Ooh,",
+    "start": 7.038,
+    "end": 7.358
+   },
+   {
+    "w": "can",
+    "start": 7.558,
+    "end": 7.658
+   },
+   {
+    "w": "I",
+    "start": 7.658,
+    "end": 7.758
+   },
+   {
+    "w": "help?",
+    "start": 7.758,
+    "end": 7.978
+   },
+   {
+    "w": "I'm",
+    "start": 8.258,
+    "end": 8.338
+   },
+   {
+    "w": "extra",
+    "start": 8.338,
+    "end": 8.538
+   },
+   {
+    "w": "scratchy!",
+    "start": 8.538,
+    "end": 9.358
+   }
+  ]
+ },
+ {
+  "i": 3,
+  "char": "dot",
+  "text": "Please don't.",
+  "start": 9.753,
+  "end": 10.341,
+  "file": "03_dot.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Please",
+    "start": 9.753,
+    "end": 9.953
+   },
+   {
+    "w": "don't.",
+    "start": 9.953,
+    "end": 10.253
+   }
+  ]
+ },
+ {
+  "i": 4,
+  "char": "brush",
+  "text": "Scrub, scrub, scrub!",
+  "start": 10.641,
+  "end": 12.527,
+  "file": "04_brush.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Scrub,",
+    "start": 10.641,
+    "end": 11.061
+   },
+   {
+    "w": "scrub,",
+    "start": 11.321,
+    "end": 11.501
+   },
+   {
+    "w": "scrub!",
+    "start": 12.351,
+    "end": 12.351
+   }
+  ]
+ },
+ {
+  "i": 5,
+  "char": "dot",
+  "text": "Ow! Now everything's red and sore!",
+  "start": 12.827,
+  "end": 15.449,
+  "file": "05_dot.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Ow!",
+    "start": 12.827,
+    "end": 13.547
+   },
+   {
+    "w": "Now",
+    "start": 13.927,
+    "end": 14.027
+   },
+   {
+    "w": "everything's",
+    "start": 14.027,
+    "end": 14.547
+   },
+   {
+    "w": "red",
+    "start": 14.547,
+    "end": 14.707
+   },
+   {
+    "w": "and",
+    "start": 14.707,
+    "end": 14.867
+   },
+   {
+    "w": "sore!",
+    "start": 14.867,
+    "end": 15.187
+   }
+  ]
+ },
+ {
+  "i": 6,
+  "char": "flannel",
+  "text": "Red means clean, right?",
+  "start": 15.799,
+  "end": 16.949,
+  "file": "06_flannel.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Red",
+    "start": 15.799,
+    "end": 15.999
+   },
+   {
+    "w": "means",
+    "start": 15.999,
+    "end": 16.199
+   },
+   {
+    "w": "clean,",
+    "start": 16.199,
+    "end": 16.499
+   },
+   {
+    "w": "right?",
+    "start": 16.699,
+    "end": 16.799
+   }
+  ]
+ },
+ {
+  "i": 7,
+  "char": "duck",
+  "text": "No, petal. Red means irritated.",
+  "start": 17.299,
+  "end": 19.998,
+  "file": "07_duck.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "No,",
+    "start": 17.299,
+    "end": 17.539
+   },
+   {
+    "w": "petal.",
+    "start": 17.819,
+    "end": 18.179
+   },
+   {
+    "w": "Red",
+    "start": 18.619,
+    "end": 18.739
+   },
+   {
+    "w": "means",
+    "start": 18.739,
+    "end": 19.019
+   },
+   {
+    "w": "irritated.",
+    "start": 19.019,
+    "end": 19.519
+   }
+  ]
+ },
+ {
+  "i": 8,
+  "char": "duck",
+  "text": "Scrubbing irritates your skin, and that can make acne worse.",
+  "start": 20.298,
+  "end": 23.831,
+  "file": "08_duck.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Scrubbing",
+    "start": 20.298,
+    "end": 20.798
+   },
+   {
+    "w": "irritates",
+    "start": 20.798,
+    "end": 21.418
+   },
+   {
+    "w": "your",
+    "start": 21.418,
+    "end": 21.518
+   },
+   {
+    "w": "skin,",
+    "start": 21.518,
+    "end": 21.818
+   },
+   {
+    "w": "and",
+    "start": 21.818,
+    "end": 22.378
+   },
+   {
+    "w": "that",
+    "start": 22.378,
+    "end": 22.538
+   },
+   {
+    "w": "can",
+    "start": 22.538,
+    "end": 22.698
+   },
+   {
+    "w": "make",
+    "start": 22.698,
+    "end": 22.898
+   },
+   {
+    "w": "acne",
+    "start": 22.898,
+    "end": 23.038
+   },
+   {
+    "w": "worse.",
+    "start": 23.038,
+    "end": 23.518
+   }
+  ]
+ },
+ {
+  "i": 9,
+  "char": "brush",
+  "text": "But spots come from dirt!",
+  "start": 24.181,
+  "end": 25.856,
+  "file": "09_brush.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "But",
+    "start": 24.181,
+    "end": 24.441
+   },
+   {
+    "w": "spots",
+    "start": 24.441,
+    "end": 24.701
+   },
+   {
+    "w": "come",
+    "start": 24.701,
+    "end": 25.081
+   },
+   {
+    "w": "from",
+    "start": 25.081,
+    "end": 25.321
+   },
+   {
+    "w": "dirt!",
+    "start": 25.321,
+    "end": 25.601
+   }
+  ]
+ },
+ {
+  "i": 10,
+  "char": "duck",
+  "text": "They don't. Spots start under the skin, where you can't scrub.",
+  "start": 26.156,
+  "end": 29.628,
+  "file": "10_duck.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "They",
+    "start": 26.156,
+    "end": 26.256
+   },
+   {
+    "w": "don't.",
+    "start": 26.256,
+    "end": 26.696
+   },
+   {
+    "w": "Spots",
+    "start": 27.066,
+    "end": 27.416
+   },
+   {
+    "w": "start",
+    "start": 27.416,
+    "end": 27.696
+   },
+   {
+    "w": "under",
+    "start": 27.696,
+    "end": 27.956
+   },
+   {
+    "w": "the",
+    "start": 27.956,
+    "end": 28.116
+   },
+   {
+    "w": "skin,",
+    "start": 28.116,
+    "end": 28.356
+   },
+   {
+    "w": "where",
+    "start": 28.356,
+    "end": 28.776
+   },
+   {
+    "w": "you",
+    "start": 28.776,
+    "end": 28.876
+   },
+   {
+    "w": "can't",
+    "start": 28.876,
+    "end": 29.176
+   },
+   {
+    "w": "scrub.",
+    "start": 29.176,
+    "end": 29.396
+   }
+  ]
+ },
+ {
+  "i": 11,
+  "char": "dot",
+  "text": "So why am I black?",
+  "start": 29.978,
+  "end": 31.514,
+  "file": "11_dot.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "So",
+    "start": 29.978,
+    "end": 30.238
+   },
+   {
+    "w": "why",
+    "start": 30.238,
+    "end": 30.678
+   },
+   {
+    "w": "am",
+    "start": 30.678,
+    "end": 30.878
+   },
+   {
+    "w": "I",
+    "start": 30.878,
+    "end": 30.958
+   },
+   {
+    "w": "black?",
+    "start": 30.958,
+    "end": 31.138
+   }
+  ]
+ },
+ {
+  "i": 12,
+  "char": "duck",
+  "text": "That's pigment, not dirt.",
+  "start": 31.814,
+  "end": 33.115,
+  "file": "12_duck.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "That's",
+    "start": 31.814,
+    "end": 32.014
+   },
+   {
+    "w": "pigment,",
+    "start": 32.014,
+    "end": 32.234
+   },
+   {
+    "w": "not",
+    "start": 32.634,
+    "end": 32.714
+   },
+   {
+    "w": "dirt.",
+    "start": 32.714,
+    "end": 32.894
+   }
+  ]
+ },
+ {
+  "i": 13,
+  "char": "dot",
+  "text": "I told you so!",
+  "start": 33.415,
+  "end": 34.929,
+  "file": "13_dot.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "I",
+    "start": 33.835,
+    "end": 34.015
+   },
+   {
+    "w": "told",
+    "start": 34.015,
+    "end": 34.255
+   },
+   {
+    "w": "you",
+    "start": 34.255,
+    "end": 34.415
+   },
+   {
+    "w": "so!",
+    "start": 34.415,
+    "end": 34.655
+   }
+  ]
+ },
+ {
+  "i": 14,
+  "char": "duck",
+  "text": "Just use your fingertips, with a gentle cleanser and lukewarm water.",
+  "start": 35.279,
+  "end": 38.803,
+  "file": "14_duck.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Just",
+    "start": 35.279,
+    "end": 35.459
+   },
+   {
+    "w": "use",
+    "start": 35.459,
+    "end": 35.579
+   },
+   {
+    "w": "your",
+    "start": 35.579,
+    "end": 35.719
+   },
+   {
+    "w": "fingertips,",
+    "start": 35.719,
+    "end": 36.119
+   },
+   {
+    "w": "with",
+    "start": 36.119,
+    "end": 36.659
+   },
+   {
+    "w": "a",
+    "start": 36.659,
+    "end": 36.739
+   },
+   {
+    "w": "gentle",
+    "start": 36.739,
+    "end": 36.979
+   },
+   {
+    "w": "cleanser",
+    "start": 36.979,
+    "end": 37.639
+   },
+   {
+    "w": "and",
+    "start": 37.639,
+    "end": 37.779
+   },
+   {
+    "w": "lukewarm",
+    "start": 37.779,
+    "end": 38.239
+   },
+   {
+    "w": "water.",
+    "start": 38.239,
+    "end": 38.519
+   }
+  ]
+ },
+ {
+  "i": 15,
+  "char": "dot",
+  "text": "Now that's a proper wash.",
+  "start": 39.153,
+  "end": 41.451,
+  "file": "15_dot.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Now",
+    "start": 39.153,
+    "end": 39.753
+   },
+   {
+    "w": "that's",
+    "start": 39.753,
+    "end": 40.313
+   },
+   {
+    "w": "a",
+    "start": 40.313,
+    "end": 40.393
+   },
+   {
+    "w": "proper",
+    "start": 40.393,
+    "end": 40.633
+   },
+   {
+    "w": "wash.",
+    "start": 40.633,
+    "end": 41.033
+   }
+  ]
+ },
+ {
+  "i": 16,
+  "char": "duck",
+  "text": "Face washing rules.",
+  "start": 42.051,
+  "end": 43.181,
+  "file": "16_duck.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Face",
+    "start": 42.051,
+    "end": 42.191
+   },
+   {
+    "w": "washing",
+    "start": 42.191,
+    "end": 42.471
+   },
+   {
+    "w": "rules.",
+    "start": 42.471,
+    "end": 42.831
+   }
+  ]
+ },
+ {
+  "i": 17,
+  "char": "duck",
+  "text": "Don't scrub your face.",
+  "start": 43.481,
+  "end": 44.713,
+  "file": "17_duck.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Don't",
+    "start": 43.481,
+    "end": 43.721
+   },
+   {
+    "w": "scrub",
+    "start": 43.721,
+    "end": 43.861
+   },
+   {
+    "w": "your",
+    "start": 43.861,
+    "end": 44.081
+   },
+   {
+    "w": "face.",
+    "start": 44.081,
+    "end": 44.341
+   }
+  ]
+ },
+ {
+  "i": 18,
+  "char": "duck",
+  "text": "Use a gentle cleanser and your fingertips.",
+  "start": 45.013,
+  "end": 47.271,
+  "file": "18_duck.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Use",
+    "start": 45.013,
+    "end": 45.173
+   },
+   {
+    "w": "a",
+    "start": 45.173,
+    "end": 45.273
+   },
+   {
+    "w": "gentle",
+    "start": 45.273,
+    "end": 45.533
+   },
+   {
+    "w": "cleanser",
+    "start": 45.533,
+    "end": 46.153
+   },
+   {
+    "w": "and",
+    "start": 46.153,
+    "end": 46.313
+   },
+   {
+    "w": "your",
+    "start": 46.313,
+    "end": 46.413
+   },
+   {
+    "w": "fingertips.",
+    "start": 46.413,
+    "end": 46.833
+   }
+  ]
+ },
+ {
+  "i": 19,
+  "char": "duck",
+  "text": "Wash no more than twice a day.",
+  "start": 47.571,
+  "end": 49.107,
+  "file": "19_duck.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Wash",
+    "start": 47.571,
+    "end": 47.731
+   },
+   {
+    "w": "no",
+    "start": 47.731,
+    "end": 47.951
+   },
+   {
+    "w": "more",
+    "start": 47.951,
+    "end": 48.171
+   },
+   {
+    "w": "than",
+    "start": 48.171,
+    "end": 48.311
+   },
+   {
+    "w": "twice",
+    "start": 48.311,
+    "end": 48.491
+   },
+   {
+    "w": "a",
+    "start": 48.491,
+    "end": 48.751
+   },
+   {
+    "w": "day.",
+    "start": 48.751,
+    "end": 48.891
+   }
+  ]
+ },
+ {
+  "i": 20,
+  "char": "duck",
+  "text": "And pat your skin dry.",
+  "start": 49.407,
+  "end": 50.774,
+  "file": "20_duck.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "And",
+    "start": 49.407,
+    "end": 49.487
+   },
+   {
+    "w": "pat",
+    "start": 49.487,
+    "end": 49.667
+   },
+   {
+    "w": "your",
+    "start": 49.667,
+    "end": 49.867
+   },
+   {
+    "w": "skin",
+    "start": 49.867,
+    "end": 50.127
+   },
+   {
+    "w": "dry.",
+    "start": 50.127,
+    "end": 50.527
+   }
+  ]
+ },
+ {
+  "i": 21,
+  "char": "duck",
+  "text": "Spots not clearing up? Ask a pharmacist or GP.",
+  "start": 51.074,
+  "end": 54.362,
+  "file": "21_duck.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Spots",
+    "start": 51.074,
+    "end": 51.414
+   },
+   {
+    "w": "not",
+    "start": 51.414,
+    "end": 51.574
+   },
+   {
+    "w": "clearing",
+    "start": 51.574,
+    "end": 51.854
+   },
+   {
+    "w": "up?",
+    "start": 51.854,
+    "end": 52.214
+   },
+   {
+    "w": "Ask",
+    "start": 52.644,
+    "end": 52.824
+   },
+   {
+    "w": "a",
+    "start": 52.824,
+    "end": 52.964
+   },
+   {
+    "w": "pharmacist",
+    "start": 52.964,
+    "end": 53.444
+   },
+   {
+    "w": "or",
+    "start": 53.444,
+    "end": 53.724
+   },
+   {
+    "w": "GP.",
+    "start": 53.724,
+    "end": 53.944
+   }
+  ]
+ },
+ {
+  "i": 22,
+  "char": "brush",
+  "text": "Fine.  I'll go back to cleaning the toilet.",
+  "start": 54.762,
+  "end": 57.138,
+  "file": "22_brush.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Fine.",
+    "start": 54.762,
+    "end": 55.182
+   },
+   {
+    "w": "I'll",
+    "start": 55.742,
+    "end": 55.892
+   },
+   {
+    "w": "go",
+    "start": 55.892,
+    "end": 55.992
+   },
+   {
+    "w": "back",
+    "start": 55.992,
+    "end": 56.172
+   },
+   {
+    "w": "to",
+    "start": 56.172,
+    "end": 56.292
+   },
+   {
+    "w": "cleaning",
+    "start": 56.292,
+    "end": 56.472
+   },
+   {
+    "w": "the",
+    "start": 56.472,
+    "end": 56.672
+   },
+   {
+    "w": "toilet.",
+    "start": 56.672,
+    "end": 56.872
+   }
+  ]
+ }
+]

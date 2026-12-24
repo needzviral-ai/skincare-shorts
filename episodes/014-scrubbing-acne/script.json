@@ -1,7 +1,7 @@
 {
  "lines": [
   {"id": "hi", "char": "dot", "text": "Hi, I'm a blackhead. [pause 0.3] And no, I'm not dirt.", "gap": 0.35},
-  {"id": "brush_in", "char": "brush", "text": "You look like dirt to me! Time for a good hard scrub!", "gap": 0.35},
+  {"id": "brush_in", "char": "brush", "text": "That top bit looks like dirt! Time for a good hard scrub!", "gap": 0.35},
   {"id": "flannel_in", "char": "flannel", "text": "Ooh, can I help? I'm extra scratchy!", "gap": 0.3},
   {"id": "please", "char": "dot", "text": "Please don't.", "gap": 0.3},
   {"id": "scrub", "char": "brush", "text": "Scrub, scrub, scrub!", "gap": 0.3},
@@ -11,7 +11,7 @@
   {"id": "worse", "char": "duck", "text": "Scrubbing irritates your skin, and that can make acne worse.", "gap": 0.35},
   {"id": "but", "char": "brush", "text": "But spots come from dirt!", "gap": 0.3},
   {"id": "under", "char": "duck", "text": "They don't. Spots start under the skin, where you can't scrub.", "gap": 0.35},
-  {"id": "black", "char": "dot", "text": "So why am I black?", "gap": 0.3},
+  {"id": "black", "char": "dot", "text": "So what's this dark bit on top?", "gap": 0.3},
   {"id": "pigment", "char": "duck", "text": "That's pigment, not dirt.", "gap": 0.3},
   {"id": "told", "char": "dot", "text": "[laugh] I told you so!", "gap": 0.35},
   {"id": "instead", "char": "duck", "text": "Just use your fingertips, with a gentle cleanser and lukewarm water.", "gap": 0.35},

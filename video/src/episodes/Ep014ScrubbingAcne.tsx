@@ -26,7 +26,7 @@ const dotPose = (t: number) => {
 const BS = 0.84;
 const brushPose = (t: number) => {
   const enter = easeOutBack(clamp((t - E.brush_in) / 0.65)), k = lean(t);
-  const x = lerp(lerp(1330, 868, enter), 935, k) + 42 * rub(t) * Math.sin(t * 24), y = GROUND;
+  const x = lerp(lerp(1330, 850, enter), 935, k) + 42 * rub(t) * Math.sin(t * 24), y = GROUND;
   const rot = lerp(3 * Math.sin(t * 2.1), -44, k), a = (rot * Math.PI) / 180;
   return { x, y, fx: x + Math.sin(a) * 390 * BS, fy: y - Math.cos(a) * 390 * BS, s: BS, rot, show: t > E.brush_in - 0.1 };
 };
@@ -35,10 +35,10 @@ const flannelPose = (t: number) => {
   const x = lerp(232, 318, k) + 30 * rub(t) * Math.sin(t * 24 + 2), y = lerp(lerp(-330, 176, enter), 440, k);
   return { x, y, fx: x, fy: y + 104 * 0.84, s: 0.84, rot: lerp(4 * Math.sin(t * 1.9), -14 + 8 * Math.sin(t * 24), k), show: t > E.flannel_in - 0.1 };
 };
-const DS = 0.82;
+const DS = 0.78;
 const duckPose = (t: number) => {
   const enter = easeOutBack(clamp((t - E.duck_in) / 0.65));
-  const x = lerp(-260, 205, enter), y = GROUND;
+  const x = lerp(-260, 216, enter), y = GROUND;
   return { x, y, fx: x, fy: y - 246 * DS, s: DS, rot: lerp(-20, 0, enter) + 2 * Math.sin(t * 1.8), show: t > E.duck_in - 0.1 };
 };
 
@@ -106,14 +106,18 @@ export const Ep014ScrubbingAcne: React.FC = () => {
 
   return (
     <Stage tl={tl} audio="014-scrubbing-acne/mix.wav" actors={actors}
-      captionColors={{ dot: "#E3CBFF", brush: "#8FC8FF", flannel: "#FFB57E", duck: "#FFE04A" }}
+      captionColors={{ dot: "#FFC9B0", brush: "#8FC8FF", flannel: "#FFB57E", duck: "#FFE04A" }}
       restFocus={{ x: 540, y: 720, s: 1.04 }}
       background={(t) => <Background redness={0.95 * sore(t)} spotX={540} />}
       under={(t) => {
-        const k = popIn(t, E.under_hit, 0.45, L.pigment.end, 0.4);
-        return k > 0.02 && (
+        const k = popIn(t, E.under_hit, 0.45, L.pigment.end, 0.4), r = rub(t);
+        return (
           <g>
-            {[[250, 985], [830, 985]].map(([x, y], i) => (
+            {r > 0.02 && Array.from({ length: 8 }).map((_, i) => {
+              const u = (t * 2.6 + i / 8) % 1, a = -Math.PI * (0.08 + 0.84 * (i / 7));
+              return <circle key={"b" + i} cx={540 + Math.cos(a) * (150 + 190 * u)} cy={680 + Math.sin(a) * (110 + 150 * u)} r={(18 - 9 * u) * r} fill="#fff" stroke={OUTLINE} strokeWidth={5} opacity={1 - u * u} />;
+            })}
+            {k > 0.02 && [[250, 985], [830, 985]].map(([x, y], i) => (
               <g key={i} transform={`translate(${x} ${y + 5 * Math.sin(t * 5 + i)}) scale(${k})`}>
                 <circle r={46} fill="#F2766F" stroke={OUTLINE} strokeWidth={9} />
                 <circle cy={-14} r={18} fill="#FFF8E4" stroke={OUTLINE} strokeWidth={6} />
@@ -123,13 +127,9 @@ export const Ep014ScrubbingAcne: React.FC = () => {
         );
       }}
       over={(t) => {
-        const r = rub(t), w = washing(t);
+        const w = washing(t);
         return (
           <g>
-            {r > 0.02 && Array.from({ length: 8 }).map((_, i) => {
-              const u = (t * 2.6 + i / 8) % 1, a = -Math.PI * (0.08 + 0.84 * (i / 7));
-              return <circle key={i} cx={540 + Math.cos(a) * (150 + 190 * u)} cy={680 + Math.sin(a) * (110 + 150 * u)} r={(18 - 9 * u) * r} fill="#fff" stroke={OUTLINE} strokeWidth={5} opacity={1 - u * u} />;
-            })}
             {w > 0.02 && (
               <g>
                 {BUBBLES.map(([dx, ph, rad], i) => {
@@ -143,7 +143,7 @@ export const Ep014ScrubbingAcne: React.FC = () => {
         );
       }}
       clip={{
-        at: E.clipboard, title: "FACE WASHING RULES", titleSize: 66, footer: "Spots not clearing up? Ask a pharmacist or GP.",
+        at: E.clipboard, title: "FACE WASHING RULES", titleSize: 66, footer: "Not clearing up? Ask a pharmacist or GP.",
         rules: [
           { good: false, text: "SCRUBBING YOUR FACE", at: E.rule1 },
           { good: true, text: "FINGERTIPS + GENTLE CLEANSER", at: E.rule2 },

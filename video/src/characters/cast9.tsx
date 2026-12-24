@@ -19,25 +19,27 @@ export const Blackhead: React.FC<Base & { sore?: number; foam?: number; calm?: n
     <path transform={`translate(${x} ${y}) scale(${s})`} d="M -196 -8 C -160 0 -164 60 -140 120 C -110 210 -50 250 0 252 C 50 250 110 210 140 120 C 164 60 160 0 196 -8 Z"
       fill="#E9A08C" stroke={OUTLINE} strokeWidth={9} strokeLinejoin="round" />
     <g transform={tf(x, y, s, rot, squash)}>
-      <Arm x0={-128} y0={-70} cx={-196} cy={-60} x1={-190} y1={-34 - wave * 120} hand="#8A7280" />
-      <Arm x0={128} y0={-70} cx={196} cy={-60} x1={190} y1={-34 - wave * 120} hand="#8A7280" />
-      <path d={PLUG} fill="#6B5562" stroke={OUTLINE} strokeWidth={10} strokeLinejoin="round" />
-      <path d="M 108 -40 C 112 -110 92 -172 54 -202" stroke="#4D3B47" strokeWidth={14} strokeLinecap="round" fill="none" />
-      <path d="M -92 -150 C -80 -184 -62 -200 -44 -208" stroke="#A08A98" strokeWidth={13} strokeLinecap="round" fill="none" />
-      {sore > 0.02 && <path d={PLUG} fill="#F0302F" opacity={0.28 * sore} />}
+      <Arm x0={-128} y0={-70} cx={-196} cy={-60} x1={-190} y1={-34 - wave * 120} hand="#FBC3A6" />
+      <Arm x0={128} y0={-70} cx={196} cy={-60} x1={190} y1={-34 - wave * 120} hand="#FBC3A6" />
+      <path d={PLUG} fill="#F9A98C" stroke={OUTLINE} strokeWidth={10} strokeLinejoin="round" />
+      <path d="M 108 -40 C 112 -110 92 -172 54 -202" stroke="#DE8468" strokeWidth={14} strokeLinecap="round" fill="none" />
+      {sore > 0.02 && <path d={PLUG} fill="#F0302F" opacity={0.42 * sore} />}
+      {/* the dark plug: only the top of a blackhead is dark */}
+      <path d="M -72 -206 C -52 -258 52 -258 72 -206 C 44 -186 -44 -186 -72 -206 Z" fill="#54444E" stroke={OUTLINE} strokeWidth={9} strokeLinejoin="round" />
+      <path d="M -40 -222 Q -18 -236 6 -236" stroke="#9C8794" strokeWidth={9} strokeLinecap="round" fill="none" />
       {foam > 0.02 && FOAM.map(([fx, fy, r], i) => (
         <circle key={i} cx={fx} cy={fy + 4 * Math.sin(t * 5 + i)} r={r * foam} fill="#fff" stroke={OUTLINE} strokeWidth={7} />
       ))}
       {foam > 0.02 && <ellipse cx={0} cy={-206} rx={84 * foam} ry={28 * foam} fill="#fff" />}
       <g transform="translate(0 34)">
-        <path d="M 0 0 L -58 -30 L -58 30 Z M 0 0 L 58 -30 L 58 30 Z" fill="#F0524F" stroke={OUTLINE} strokeWidth={8} strokeLinejoin="round" />
-        <circle r={15} fill="#FF8C86" stroke={OUTLINE} strokeWidth={7} />
+        <path d="M 0 0 L -58 -30 L -58 30 Z M 0 0 L 58 -30 L 58 30 Z" fill="#2FB7B0" stroke={OUTLINE} strokeWidth={8} strokeLinejoin="round" />
+        <circle r={15} fill="#7FE0DA" stroke={OUTLINE} strokeWidth={7} />
       </g>
       {calm > 0.02 && [[-205, -190], [205, -215], [-150, -300]].map(([gx, gy], i) => (
         <path key={i} transform={`translate(${gx} ${gy}) scale(${calm * (0.9 + 0.25 * Math.sin(t * 6 + i))})`}
           d="M 0 -26 L 7 -7 L 26 0 L 7 7 L 0 26 L -7 7 L -26 0 L -7 -7 Z" fill="#FFF6A8" stroke={OUTLINE} strokeWidth={4} />
       ))}
-      <Face id="dot" y={-118} s={0.82} eyeGap={100} eyeRx={37} eyeRy={42} mouthY={72} mouthW={60} lidColor="#6B5562" {...face} />
+      <Face id="dot" y={-118} s={0.82} eyeGap={100} eyeRx={37} eyeRy={42} mouthY={72} mouthW={60} lidColor="#F9A98C" {...face} />
     </g>
   </g>
 );
