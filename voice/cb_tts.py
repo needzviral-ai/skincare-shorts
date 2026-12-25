@@ -82,6 +82,11 @@ CAST = {
     "brush":      {"exaggeration": 0.95, "cfg": 0.30, "temperature": 0.85, "pitch": 0.0, "gain": 1.0},
     "flannel":    {"exaggeration": 0.80, "cfg": 0.35, "temperature": 0.85, "pitch": 0.0, "gain": 0.0},
     "duck":       {"exaggeration": 0.45, "cfg": 0.50, "temperature": 0.75, "pitch": 0.0, "gain": 0.0},
+    # 015
+    "chin":       {"exaggeration": 0.75, "cfg": 0.37, "temperature": 0.85, "pitch": 0.0, "gain": 0.0},
+    "foundation": {"exaggeration": 0.95, "cfg": 0.30, "temperature": 0.85, "pitch": 0.0, "gain": 1.0},
+    "pillow":     {"exaggeration": 0.50, "cfg": 0.45, "temperature": 0.8, "pitch": 0.0, "gain": 0.0},
+    "pad":        {"exaggeration": 0.45, "cfg": 0.50, "temperature": 0.75, "pitch": 0.0, "gain": 0.0},
 }
 DEFAULT = {"exaggeration": 0.6, "cfg": 0.4, "temperature": 0.8, "pitch": 0.0, "gain": 0.0}
 GAP_MAX = {"none": 0.06, "comma": 0.18, "stop": 0.32}

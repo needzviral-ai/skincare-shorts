@@ -1,0 +1,27 @@
+{
+ "lines": [
+  {"id": "hi", "char": "chin", "text": "Hi, I'm a chin. [pause 0.3] And I'm home from the party!", "gap": 0.35},
+  {"id": "bed", "char": "foundation", "text": "Best night ever! Let's go straight to bed!", "gap": 0.3},
+  {"id": "still", "char": "chin", "text": "With you still on me?", "gap": 0.3},
+  {"id": "allnight", "char": "foundation", "text": "Of course! I last all night, baby!", "gap": 0.35},
+  {"id": "washed", "char": "pillow", "text": "[gasp] Wait! I've just been washed!", "gap": 0.3},
+  {"id": "late", "char": "foundation", "text": "Too late. Good night!", "gap": 1.2},
+  {"id": "morning", "char": "chin", "text": "[sigh] Morning. Why do I feel so clogged up?", "gap": 0.35},
+  {"id": "wearing", "char": "pillow", "text": "And why am I wearing your face?", "gap": 0.4},
+  {"id": "because", "char": "pad", "text": "Because somebody slept in their make-up, love.", "gap": 0.3},
+  {"id": "clog", "char": "pad", "text": "Overnight, it can clog your pores and lead to spots.", "gap": 0.3},
+  {"id": "mascara", "char": "pad", "text": "And leftover mascara can irritate your eyes.", "gap": 0.35},
+  {"id": "one", "char": "foundation", "text": "But it was only one night!", "gap": 0.3},
+  {"id": "habit", "char": "pad", "text": "One night isn't a disaster. Just don't make it a habit.", "gap": 0.35},
+  {"id": "scruboff", "char": "chin", "text": "So should I scrub it all off?", "gap": 0.3},
+  {"id": "gently", "char": "pad", "text": "No scrubbing. Just wipe it away gently, then wash your face.", "gap": 0.35},
+  {"id": "new", "char": "chin", "text": "[laugh] I feel like a brand new chin!", "gap": 0.6},
+  {"id": "remember", "char": "pad", "text": "Bedtime rules.", "gap": 0.3},
+  {"id": "rule1", "char": "pad", "text": "Don't sleep in your make-up.", "gap": 0.3},
+  {"id": "rule2", "char": "pad", "text": "Take it off gently, and don't forget your eyes.", "gap": 0.3},
+  {"id": "rule3", "char": "pad", "text": "Then use a gentle cleanser.", "gap": 0.3},
+  {"id": "rule4", "char": "pad", "text": "And choose make-up that won't clog pores.", "gap": 0.3},
+  {"id": "gp", "char": "pad", "text": "Spots not clearing up? Ask a pharmacist or GP.", "gap": 0.4},
+  {"id": "outro", "char": "pillow", "text": "Great. [pause 0.4] So, who's washing me?", "gap": 1.0}
+ ]
+}
