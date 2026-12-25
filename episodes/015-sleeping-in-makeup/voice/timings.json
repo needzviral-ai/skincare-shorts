@@ -1,0 +1,1055 @@
+[
+ {
+  "i": 0,
+  "char": "chin",
+  "text": "Hi, I'm a chin.  And I'm home from the party!",
+  "start": 0.25,
+  "end": 3.197,
+  "file": "00_chin.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Hi,",
+    "start": 0.25,
+    "end": 0.55
+   },
+   {
+    "w": "I'm",
+    "start": 0.91,
+    "end": 1.13
+   },
+   {
+    "w": "a",
+    "start": 1.13,
+    "end": 1.17
+   },
+   {
+    "w": "chin.",
+    "start": 1.17,
+    "end": 1.41
+   },
+   {
+    "w": "And",
+    "start": 1.96,
+    "end": 2.0
+   },
+   {
+    "w": "I'm",
+    "start": 2.0,
+    "end": 2.14
+   },
+   {
+    "w": "home",
+    "start": 2.14,
+    "end": 2.3
+   },
+   {
+    "w": "from",
+    "start": 2.3,
+    "end": 2.5
+   },
+   {
+    "w": "the",
+    "start": 2.5,
+    "end": 2.6
+   },
+   {
+    "w": "party!",
+    "start": 2.6,
+    "end": 2.84
+   }
+  ]
+ },
+ {
+  "i": 1,
+  "char": "foundation",
+  "text": "Best night ever! Let's go straight to bed!",
+  "start": 3.547,
+  "end": 6.315,
+  "file": "01_foundation.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Best",
+    "start": 3.547,
+    "end": 3.747
+   },
+   {
+    "w": "night",
+    "start": 3.747,
+    "end": 4.007
+   },
+   {
+    "w": "ever!",
+    "start": 4.007,
+    "end": 4.427
+   },
+   {
+    "w": "Let's",
+    "start": 4.987,
+    "end": 5.087
+   },
+   {
+    "w": "go",
+    "start": 5.087,
+    "end": 5.207
+   },
+   {
+    "w": "straight",
+    "start": 5.207,
+    "end": 5.487
+   },
+   {
+    "w": "to",
+    "start": 5.487,
+    "end": 5.787
+   },
+   {
+    "w": "bed!",
+    "start": 5.787,
+    "end": 6.027
+   }
+  ]
+ },
+ {
+  "i": 2,
+  "char": "chin",
+  "text": "With you still on me?",
+  "start": 6.615,
+  "end": 7.686,
+  "file": "02_chin.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "With",
+    "start": 6.615,
+    "end": 6.755
+   },
+   {
+    "w": "you",
+    "start": 6.755,
+    "end": 6.875
+   },
+   {
+    "w": "still",
+    "start": 6.875,
+    "end": 7.115
+   },
+   {
+    "w": "on",
+    "start": 7.115,
+    "end": 7.355
+   },
+   {
+    "w": "me?",
+    "start": 7.355,
+    "end": 7.515
+   }
+  ]
+ },
+ {
+  "i": 3,
+  "char": "foundation",
+  "text": "Of course! I last all night, baby!",
+  "start": 7.986,
+  "end": 10.794,
+  "file": "03_foundation.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Of",
+    "start": 7.986,
+    "end": 8.166
+   },
+   {
+    "w": "course!",
+    "start": 8.166,
+    "end": 8.386
+   },
+   {
+    "w": "I",
+    "start": 9.086,
+    "end": 9.426
+   },
+   {
+    "w": "last",
+    "start": 9.426,
+    "end": 9.666
+   },
+   {
+    "w": "all",
+    "start": 9.666,
+    "end": 9.906
+   },
+   {
+    "w": "night,",
+    "start": 9.906,
+    "end": 10.146
+   },
+   {
+    "w": "baby!",
+    "start": 10.246,
+    "end": 10.466
+   }
+  ]
+ },
+ {
+  "i": 4,
+  "char": "pillow",
+  "text": "Wait! I've just been washed!",
+  "start": 11.144,
+  "end": 13.427,
+  "file": "04_pillow.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Wait!",
+    "start": 11.144,
+    "end": 11.664
+   },
+   {
+    "w": "I've",
+    "start": 12.184,
+    "end": 12.444
+   },
+   {
+    "w": "just",
+    "start": 12.444,
+    "end": 12.624
+   },
+   {
+    "w": "been",
+    "start": 12.624,
+    "end": 12.804
+   },
+   {
+    "w": "washed!",
+    "start": 12.804,
+    "end": 13.104
+   }
+  ]
+ },
+ {
+  "i": 5,
+  "char": "foundation",
+  "text": "Too late. Good night!",
+  "start": 13.727,
+  "end": 15.084,
+  "file": "05_foundation.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Too",
+    "start": 13.727,
+    "end": 13.847
+   },
+   {
+    "w": "late.",
+    "start": 13.847,
+    "end": 14.067
+   },
+   {
+    "w": "Good",
+    "start": 14.567,
+    "end": 14.567
+   },
+   {
+    "w": "night!",
+    "start": 14.567,
+    "end": 14.847
+   }
+  ]
+ },
+ {
+  "i": 6,
+  "char": "chin",
+  "text": "Morning. Why do I feel so clogged up?",
+  "start": 16.284,
+  "end": 18.905,
+  "file": "06_chin.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Morning.",
+    "start": 16.824,
+    "end": 17.184
+   },
+   {
+    "w": "Why",
+    "start": 17.184,
+    "end": 17.544
+   },
+   {
+    "w": "do",
+    "start": 17.544,
+    "end": 17.684
+   },
+   {
+    "w": "I",
+    "start": 17.684,
+    "end": 17.784
+   },
+   {
+    "w": "feel",
+    "start": 17.784,
+    "end": 17.964
+   },
+   {
+    "w": "so",
+    "start": 17.964,
+    "end": 18.144
+   },
+   {
+    "w": "clogged",
+    "start": 18.144,
+    "end": 18.524
+   },
+   {
+    "w": "up?",
+    "start": 18.524,
+    "end": 18.704
+   }
+  ]
+ },
+ {
+  "i": 7,
+  "char": "pillow",
+  "text": "And why am I wearing your face?",
+  "start": 19.255,
+  "end": 21.046,
+  "file": "07_pillow.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "And",
+    "start": 19.255,
+    "end": 19.375
+   },
+   {
+    "w": "why",
+    "start": 19.375,
+    "end": 19.595
+   },
+   {
+    "w": "am",
+    "start": 19.595,
+    "end": 19.755
+   },
+   {
+    "w": "I",
+    "start": 19.755,
+    "end": 19.895
+   },
+   {
+    "w": "wearing",
+    "start": 19.895,
+    "end": 20.135
+   },
+   {
+    "w": "your",
+    "start": 20.135,
+    "end": 20.395
+   },
+   {
+    "w": "face?",
+    "start": 20.395,
+    "end": 20.695
+   }
+  ]
+ },
+ {
+  "i": 8,
+  "char": "pad",
+  "text": "Because somebody slept in their make-up, love.",
+  "start": 21.446,
+  "end": 23.493,
+  "file": "08_pad.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Because",
+    "start": 21.446,
+    "end": 21.646
+   },
+   {
+    "w": "somebody",
+    "start": 21.646,
+    "end": 21.906
+   },
+   {
+    "w": "slept",
+    "start": 21.906,
+    "end": 22.266
+   },
+   {
+    "w": "in",
+    "start": 22.266,
+    "end": 22.506
+   },
+   {
+    "w": "their",
+    "start": 22.506,
+    "end": 22.626
+   },
+   {
+    "w": "make-up,",
+    "start": 22.626,
+    "end": 23.026
+   },
+   {
+    "w": "love.",
+    "start": 23.026,
+    "end": 23.246
+   }
+  ]
+ },
+ {
+  "i": 9,
+  "char": "pad",
+  "text": "Overnight, it can clog each pore and lead to spots.",
+  "start": 23.793,
+  "end": 27.407,
+  "file": "09_pad.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Overnight,",
+    "start": 23.793,
+    "end": 24.073
+   },
+   {
+    "w": "it",
+    "start": 24.753,
+    "end": 24.863
+   },
+   {
+    "w": "can",
+    "start": 24.863,
+    "end": 25.023
+   },
+   {
+    "w": "clog",
+    "start": 25.023,
+    "end": 25.383
+   },
+   {
+    "w": "each",
+    "start": 25.383,
+    "end": 25.723
+   },
+   {
+    "w": "pore",
+    "start": 25.723,
+    "end": 26.003
+   },
+   {
+    "w": "and",
+    "start": 26.003,
+    "end": 26.323
+   },
+   {
+    "w": "lead",
+    "start": 26.323,
+    "end": 26.523
+   },
+   {
+    "w": "to",
+    "start": 26.523,
+    "end": 26.743
+   },
+   {
+    "w": "spots.",
+    "start": 26.743,
+    "end": 26.983
+   }
+  ]
+ },
+ {
+  "i": 10,
+  "char": "pad",
+  "text": "And leftover mascara can irritate your eyes.",
+  "start": 27.707,
+  "end": 29.999,
+  "file": "10_pad.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "And",
+    "start": 27.707,
+    "end": 27.807
+   },
+   {
+    "w": "leftover",
+    "start": 27.807,
+    "end": 28.087
+   },
+   {
+    "w": "mascara",
+    "start": 28.087,
+    "end": 28.607
+   },
+   {
+    "w": "can",
+    "start": 28.607,
+    "end": 28.987
+   },
+   {
+    "w": "irritate",
+    "start": 28.987,
+    "end": 29.427
+   },
+   {
+    "w": "your",
+    "start": 29.427,
+    "end": 29.547
+   },
+   {
+    "w": "eyes.",
+    "start": 29.547,
+    "end": 29.767
+   }
+  ]
+ },
+ {
+  "i": 11,
+  "char": "foundation",
+  "text": "But it was only one night!",
+  "start": 30.349,
+  "end": 31.61,
+  "file": "11_foundation.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "But",
+    "start": 30.349,
+    "end": 30.409
+   },
+   {
+    "w": "it",
+    "start": 30.409,
+    "end": 30.469
+   },
+   {
+    "w": "was",
+    "start": 30.469,
+    "end": 30.549
+   },
+   {
+    "w": "only",
+    "start": 30.549,
+    "end": 30.849
+   },
+   {
+    "w": "one",
+    "start": 30.849,
+    "end": 31.129
+   },
+   {
+    "w": "night!",
+    "start": 31.129,
+    "end": 31.409
+   }
+  ]
+ },
+ {
+  "i": 12,
+  "char": "pad",
+  "text": "One night isn't a disaster. Just don't make it a habit.",
+  "start": 31.91,
+  "end": 34.743,
+  "file": "12_pad.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "One",
+    "start": 31.91,
+    "end": 32.05
+   },
+   {
+    "w": "night",
+    "start": 32.05,
+    "end": 32.31
+   },
+   {
+    "w": "isn't",
+    "start": 32.31,
+    "end": 32.69
+   },
+   {
+    "w": "a",
+    "start": 32.69,
+    "end": 32.77
+   },
+   {
+    "w": "disaster.",
+    "start": 32.77,
+    "end": 33.05
+   },
+   {
+    "w": "Just",
+    "start": 33.57,
+    "end": 33.79
+   },
+   {
+    "w": "don't",
+    "start": 33.79,
+    "end": 34.01
+   },
+   {
+    "w": "make",
+    "start": 34.01,
+    "end": 34.15
+   },
+   {
+    "w": "it",
+    "start": 34.15,
+    "end": 34.33
+   },
+   {
+    "w": "a",
+    "start": 34.33,
+    "end": 34.39
+   },
+   {
+    "w": "habit.",
+    "start": 34.39,
+    "end": 34.61
+   }
+  ]
+ },
+ {
+  "i": 13,
+  "char": "chin",
+  "text": "So should I scrub it all off?",
+  "start": 35.093,
+  "end": 36.289,
+  "file": "13_chin.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "So",
+    "start": 35.093,
+    "end": 35.233
+   },
+   {
+    "w": "should",
+    "start": 35.233,
+    "end": 35.373
+   },
+   {
+    "w": "I",
+    "start": 35.373,
+    "end": 35.473
+   },
+   {
+    "w": "scrub",
+    "start": 35.473,
+    "end": 35.693
+   },
+   {
+    "w": "it",
+    "start": 35.693,
+    "end": 35.853
+   },
+   {
+    "w": "all",
+    "start": 35.853,
+    "end": 35.953
+   },
+   {
+    "w": "off?",
+    "start": 35.953,
+    "end": 36.133
+   }
+  ]
+ },
+ {
+  "i": 14,
+  "char": "pad",
+  "text": "No scrubbing. Just wipe it away gently, then wash your face.",
+  "start": 36.589,
+  "end": 40.052,
+  "file": "14_pad.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "No",
+    "start": 36.589,
+    "end": 36.729
+   },
+   {
+    "w": "scrubbing.",
+    "start": 36.729,
+    "end": 37.169
+   },
+   {
+    "w": "Just",
+    "start": 37.639,
+    "end": 37.799
+   },
+   {
+    "w": "wipe",
+    "start": 37.799,
+    "end": 37.999
+   },
+   {
+    "w": "it",
+    "start": 37.999,
+    "end": 38.179
+   },
+   {
+    "w": "away",
+    "start": 38.179,
+    "end": 38.339
+   },
+   {
+    "w": "gently,",
+    "start": 38.339,
+    "end": 38.719
+   },
+   {
+    "w": "then",
+    "start": 38.719,
+    "end": 39.159
+   },
+   {
+    "w": "wash",
+    "start": 39.159,
+    "end": 39.359
+   },
+   {
+    "w": "your",
+    "start": 39.359,
+    "end": 39.539
+   },
+   {
+    "w": "face.",
+    "start": 39.539,
+    "end": 39.719
+   }
+  ]
+ },
+ {
+  "i": 15,
+  "char": "chin",
+  "text": "I feel like a brand new chin!",
+  "start": 40.402,
+  "end": 42.723,
+  "file": "15_chin.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "I",
+    "start": 40.402,
+    "end": 40.662
+   },
+   {
+    "w": "feel",
+    "start": 40.662,
+    "end": 41.262
+   },
+   {
+    "w": "like",
+    "start": 41.262,
+    "end": 41.402
+   },
+   {
+    "w": "a",
+    "start": 41.402,
+    "end": 41.502
+   },
+   {
+    "w": "brand",
+    "start": 41.502,
+    "end": 41.762
+   },
+   {
+    "w": "new",
+    "start": 41.762,
+    "end": 42.102
+   },
+   {
+    "w": "chin!",
+    "start": 42.102,
+    "end": 42.362
+   }
+  ]
+ },
+ {
+  "i": 16,
+  "char": "pad",
+  "text": "Bedtime rules.",
+  "start": 43.223,
+  "end": 44.095,
+  "file": "16_pad.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Bedtime",
+    "start": 43.223,
+    "end": 43.563
+   },
+   {
+    "w": "rules.",
+    "start": 43.563,
+    "end": 43.783
+   }
+  ]
+ },
+ {
+  "i": 17,
+  "char": "pad",
+  "text": "Don't sleep in your make-up.",
+  "start": 44.395,
+  "end": 45.914,
+  "file": "17_pad.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Don't",
+    "start": 44.395,
+    "end": 44.655
+   },
+   {
+    "w": "sleep",
+    "start": 44.655,
+    "end": 44.875
+   },
+   {
+    "w": "in",
+    "start": 44.875,
+    "end": 45.135
+   },
+   {
+    "w": "your",
+    "start": 45.135,
+    "end": 45.255
+   },
+   {
+    "w": "make-up.",
+    "start": 45.255,
+    "end": 45.475
+   }
+  ]
+ },
+ {
+  "i": 18,
+  "char": "pad",
+  "text": "Take it off gently, eyes too.",
+  "start": 46.214,
+  "end": 47.988,
+  "file": "18_pad.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Take",
+    "start": 46.214,
+    "end": 46.394
+   },
+   {
+    "w": "it",
+    "start": 46.394,
+    "end": 46.494
+   },
+   {
+    "w": "off",
+    "start": 46.494,
+    "end": 46.614
+   },
+   {
+    "w": "gently,",
+    "start": 46.614,
+    "end": 46.994
+   },
+   {
+    "w": "eyes",
+    "start": 47.274,
+    "end": 47.454
+   },
+   {
+    "w": "too.",
+    "start": 47.454,
+    "end": 47.794
+   }
+  ]
+ },
+ {
+  "i": 19,
+  "char": "pad",
+  "text": "Then use a gentle cleanser.",
+  "start": 48.288,
+  "end": 49.852,
+  "file": "19_pad.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Then",
+    "start": 48.288,
+    "end": 48.428
+   },
+   {
+    "w": "use",
+    "start": 48.428,
+    "end": 48.628
+   },
+   {
+    "w": "a",
+    "start": 48.628,
+    "end": 48.928
+   },
+   {
+    "w": "gentle",
+    "start": 48.928,
+    "end": 49.148
+   },
+   {
+    "w": "cleanser.",
+    "start": 49.148,
+    "end": 49.748
+   }
+  ]
+ },
+ {
+  "i": 20,
+  "char": "pad",
+  "text": "And pick make-up that won't clog your skin.",
+  "start": 50.152,
+  "end": 52.419,
+  "file": "20_pad.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "And",
+    "start": 50.152,
+    "end": 50.352
+   },
+   {
+    "w": "pick",
+    "start": 50.352,
+    "end": 50.552
+   },
+   {
+    "w": "make-up",
+    "start": 50.552,
+    "end": 51.032
+   },
+   {
+    "w": "that",
+    "start": 51.032,
+    "end": 51.192
+   },
+   {
+    "w": "won't",
+    "start": 51.192,
+    "end": 51.492
+   },
+   {
+    "w": "clog",
+    "start": 51.492,
+    "end": 51.752
+   },
+   {
+    "w": "your",
+    "start": 51.752,
+    "end": 51.872
+   },
+   {
+    "w": "skin.",
+    "start": 51.872,
+    "end": 52.152
+   }
+  ]
+ },
+ {
+  "i": 21,
+  "char": "pad",
+  "text": "Spots not clearing up? Ask a pharmacist or GP.",
+  "start": 52.719,
+  "end": 56.006,
+  "file": "21_pad.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Spots",
+    "start": 52.719,
+    "end": 53.059
+   },
+   {
+    "w": "not",
+    "start": 53.059,
+    "end": 53.219
+   },
+   {
+    "w": "clearing",
+    "start": 53.219,
+    "end": 53.499
+   },
+   {
+    "w": "up?",
+    "start": 53.499,
+    "end": 53.859
+   },
+   {
+    "w": "Ask",
+    "start": 54.289,
+    "end": 54.469
+   },
+   {
+    "w": "a",
+    "start": 54.469,
+    "end": 54.609
+   },
+   {
+    "w": "pharmacist",
+    "start": 54.609,
+    "end": 55.089
+   },
+   {
+    "w": "or",
+    "start": 55.089,
+    "end": 55.369
+   },
+   {
+    "w": "GP.",
+    "start": 55.369,
+    "end": 55.589
+   }
+  ]
+ },
+ {
+  "i": 22,
+  "char": "pillow",
+  "text": "Great.  So, who's washing me?",
+  "start": 56.406,
+  "end": 58.661,
+  "file": "22_pillow.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Great.",
+    "start": 56.406,
+    "end": 56.666
+   },
+   {
+    "w": "So,",
+    "start": 57.156,
+    "end": 57.276
+   },
+   {
+    "w": "who's",
+    "start": 57.276,
+    "end": 57.976
+   },
+   {
+    "w": "washing",
+    "start": 57.976,
+    "end": 58.356
+   },
+   {
+    "w": "me?",
+    "start": 58.356,
+    "end": 58.556
+   }
+  ]
+ }
+]

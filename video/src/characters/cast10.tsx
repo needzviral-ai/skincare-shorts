@@ -8,11 +8,11 @@ type Base = { x: number; y: number; s?: number; rot?: number; squash?: number; f
 const tf = (x: number, y: number, s = 1, rot = 0, squash = 1) =>
   `translate(${x} ${y}) rotate(${rot}) scale(${s / Math.sqrt(squash)} ${s * squash})`;
 
-const SKIN = "#F9B79E", MAKEUP = "#D9985F", CREAM = "#E3A872";
-const CHIN = "M -196 12 C -166 -20 -178 -268 -66 -268 C -24 -268 -12 -244 0 -232 C 12 -244 24 -268 66 -268 C 178 -268 166 -20 196 12 Z";
+const SKIN = "#FBA9A0", MAKEUP = "#F6CB8E", CREAM = "#F3C48A";
+const CHIN = "M -206 12 C -168 -14 -186 -256 0 -256 C 186 -256 168 -14 206 12 Z";
 const STAR = "M 0 -26 L 7 -7 L 26 0 L 7 7 L 0 26 L -7 7 L -26 0 L -7 -7 Z";
 
-/** Party-going chin with a cleft and a tinsel scarf. (x, y) = where it meets the skin.
+/** Party-going chin in a tinsel scarf. (x, y) = where it meets the skin.
  *  `wiped` 0..1 clears the make-up from left to right, `smudge` = morning-after mascara, `bumps` = little spots. */
 export const Chin: React.FC<Base & { wiped?: number; smudge?: number; bumps?: number; wave?: number; fresh?: number; t?: number }> = ({
   x, y, s = 1, rot = 0, squash = 1, face, wiped = 0, smudge = 0, bumps = 0, wave = 0, fresh = 0, t = 0,
@@ -36,16 +36,15 @@ export const Chin: React.FC<Base & { wiped?: number; smudge?: number; bumps?: nu
             {smudge > 0.02 && [-41, 41].map((ex) => (
               <path key={ex} d={`M ${ex - 44} -134 C ${ex - 46} -84 ${ex - 22} -74 ${ex - 12} -82 C ${ex - 8} -58 ${ex + 6} -58 ${ex + 10} -82 C ${ex + 26} -74 ${ex + 46} -90 ${ex + 44} -134 Z`} fill="#3B2E3A" opacity={0.75 * smudge} />
             ))}
-            {[[-120, -150], [128, -172], [-84, -222], [92, -230], [126, -40], [-134, -44]].map(([a, b], i) => (
+            {[[-120, -150], [128, -172], [-70, -216], [40, -232], [126, -40], [-134, -44]].map(([a, b], i) => (
               <path key={i} transform={`translate(${a} ${b}) scale(${0.32 + 0.1 * Math.sin(t * 5 + i * 2)})`} d={STAR} fill="#FFF2A0" />
             ))}
           </g>
         </g>
       )}
-      <path d="M 140 -60 C 144 -140 132 -200 100 -234" stroke="#000" opacity={0.16} strokeWidth={15} strokeLinecap="round" fill="none" />
-      <path d="M 0 -230 C 4 -216 3 -206 0 -198" stroke={OUTLINE} strokeWidth={9} strokeLinecap="round" fill="none" />
+      <path d="M 142 -60 C 142 -130 126 -180 88 -214" stroke="#000" opacity={0.16} strokeWidth={15} strokeLinecap="round" fill="none" />
       <path d={CHIN} fill="none" stroke={OUTLINE} strokeWidth={10} strokeLinejoin="round" />
-      {bumps > 0.02 && [[-118, -196], [124, -128], [66, -252]].map(([a, b], i) => (
+      {bumps > 0.02 && [[-118, -196], [124, -128], [72, -234]].map(([a, b], i) => (
         <g key={i} transform={`translate(${a} ${b}) scale(${bumps})`}>
           <circle r={17} fill="#F2766F" stroke={OUTLINE} strokeWidth={6} /><circle cx={-4} cy={-5} r={5} fill="#FFD9CF" />
         </g>
@@ -77,7 +76,7 @@ export const Foundation: React.FC<Base & { wave?: number }> = ({ x, y, s = 1, ro
     <path d="M 38 -416 L 38 -346" stroke="#D9A92B" strokeWidth={12} strokeLinecap="round" />
     <rect x={-120} y={-300} width={240} height={300} rx={48} fill="#F7E3D0" stroke={OUTLINE} strokeWidth={10} />
     <path d="M -100 -238 Q -50 -256 0 -240 T 100 -240 L 100 -50 Q 100 -20 70 -20 L -70 -20 Q -100 -20 -100 -50 Z" fill={CREAM} />
-    <path d="M 84 -210 L 84 -60" stroke="#C08650" strokeWidth={14} strokeLinecap="round" />
+    <path d="M 84 -210 L 84 -60" stroke="#D9A062" strokeWidth={14} strokeLinecap="round" />
     <path d="M -90 -250 L -90 -272" stroke="#fff" strokeWidth={14} strokeLinecap="round" />
     <g transform="translate(0 -44)">
       <path d="M 0 0 L -52 -26 L -52 26 Z M 0 0 L 52 -26 L 52 26 Z" fill="#7B5CE0" stroke={OUTLINE} strokeWidth={8} strokeLinejoin="round" />

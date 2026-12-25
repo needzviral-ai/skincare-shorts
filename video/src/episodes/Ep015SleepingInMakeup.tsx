@@ -25,18 +25,18 @@ const chinPose = (t: number) => {
 const foundPose = (t: number) => {
   const enter = easeOutBack(clamp((t - E.found_in) / 0.65));
   const party = 1 - ramp(t, E.night, 0.3);
-  const x = lerp(1330, 868, enter), y = GROUND - 26 * party * Math.abs(Math.sin(t * 5.6));
-  return { x, y, fx: x, fy: y - 182 * 0.82, s: 0.82, rot: 4 * Math.sin(t * 2.8) * party + 9 * night(t), show: t > E.found_in - 0.1 };
+  const x = lerp(1330, 862, enter), y = GROUND - 26 * party * Math.abs(Math.sin(t * 5.6));
+  return { x, y, fx: x, fy: y - 182 * 0.76, s: 0.76, rot: 4 * Math.sin(t * 2.8) * party + 9 * night(t), show: t > E.found_in - 0.1 };
 };
 const pillowPose = (t: number) => {
   const enter = easeOutBack(clamp((t - E.pillow_in) / 0.65)), k = flop(t);
-  const x = lerp(lerp(-260, 206, enter), 300, k), y = GROUND;
-  return { x, y, fx: x, fy: y - 138 * 0.8, s: 0.8, rot: lerp(1.5 * Math.sin(t * 1.9), 13, k), show: t > E.pillow_in - 0.1 };
+  const x = lerp(lerp(-260, 214, enter), 300, k), y = GROUND;
+  return { x, y, fx: x, fy: y - 138 * 0.76, s: 0.76, rot: lerp(1.5 * Math.sin(t * 1.9), 13, k), show: t > E.pillow_in - 0.1 };
 };
 const padPose = (t: number) => {
   const enter = easeOutBack(clamp((t - E.pad_in) / 0.7)), w = wiping(t);
   const x = lerp(262 + 8 * Math.sin(t * 1.6), lerp(400, 690, wiped(t)) + 26 * Math.sin(t * 9), w);
-  const y = lerp(lerp(-260, 318, enter), 486, w);
+  const y = lerp(lerp(-260, 318, enter), 486, w) - 620 * ramp(t, E.clipboard - 0.1, 0.5);
   return { x, y, fx: x, fy: y - 20, s: 0.8, rot: 3 * Math.sin(t * 1.6) + 7 * w * Math.sin(t * 9), show: t > E.pad_in - 0.1 };
 };
 
@@ -118,11 +118,11 @@ export const Ep015SleepingInMakeup: React.FC = () => {
           <g>
             {[310, 770].map((x) => (
               <g key={x} transform={`translate(${x} ${SURFACE_Y + 18}) scale(${open})`}>
-                <path d="M -58 -8 C -34 6 -40 60 -44 110 C -48 176 48 176 44 110 C 40 60 34 6 58 -8 Z" fill="#E48E7C" stroke={OUTLINE} strokeWidth={9} strokeLinejoin="round" />
+                <path d="M -58 -8 C -34 6 -40 60 -44 110 C -48 176 48 176 44 110 C 40 60 34 6 58 -8 Z" fill="#EC8F8C" stroke={OUTLINE} strokeWidth={9} strokeLinejoin="round" />
                 {k > 0.02 && (
                   <g transform={`scale(${k}) rotate(${2 * Math.sin(t * 6)})`}>
-                    <path d="M -44 -12 C -52 -34 52 -34 44 -12 C 28 8 36 60 34 112 C 28 146 -28 146 -34 112 C -36 60 -28 8 -44 -12 Z" fill="#D9985F" stroke={OUTLINE} strokeWidth={8} strokeLinejoin="round" />
-                    <path d="M -14 10 L -14 60" stroke="#F2C594" strokeWidth={10} strokeLinecap="round" />
+                    <path d="M -44 -12 C -52 -34 52 -34 44 -12 C 28 8 36 60 34 112 C 28 146 -28 146 -34 112 C -36 60 -28 8 -44 -12 Z" fill="#F6CB8E" stroke={OUTLINE} strokeWidth={8} strokeLinejoin="round" />
+                    <path d="M -14 10 L -14 60" stroke="#FFE9C4" strokeWidth={10} strokeLinecap="round" />
                   </g>
                 )}
               </g>
@@ -163,7 +163,7 @@ export const Ep015SleepingInMakeup: React.FC = () => {
         ),
         peek: {
           at: E.peek, draw: (t, frame, x) => (
-            <Pillow x={840 + (x - 985) * 1.7} y={1350} s={0.62} rot={-6 + 3 * Math.sin(t * 3)} print={1} squash={1 + 0.06 * mouthAt(tl, frame, "pillow")}
+            <Pillow x={952 + (x - 985) * 1.7} y={1385} s={0.52} rot={-6 + 3 * Math.sin(t * 3)} print={1} squash={1 + 0.06 * mouthAt(tl, frame, "pillow")}
               face={{ lid: 0.38, brow: 0.4, browLift: 3, smile: -0.4, pupil: 1.05, blink: blinkAt(frame, "pillow"), mouth: mouthAt(tl, frame, "pillow"), lookX: -0.5, lookY: 0.1 }} />
           ),
         },
