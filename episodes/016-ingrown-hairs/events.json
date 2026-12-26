@@ -8,7 +8,7 @@
  {"name": "tweez_in",  "sfx": "whoosh",      "line": "found",    "anchor": "start", "offset": -0.4, "gain": 0.55},
  {"name": "foam_in",   "sfx": "whoosh_down", "line": "down",     "anchor": "start", "offset": -0.4, "gain": 0.5},
  {"name": "pick_hit",  "sfx": "buzzer",      "line": "pick",     "anchor": "word", "word": "damage", "offset": 0.0, "gain": 0.2},
- {"name": "label",     "sfx": "ding",        "line": "ingrown",  "anchor": "word", "word": "ingrown", "offset": 0.0, "gain": 0.3},
+ {"name": "label",     "sfx": "ding",        "line": "ingrown",  "anchor": "word", "word": "curled", "offset": 0.0, "gain": 0.3},
  {"name": "blunt_hit", "sfx": "pop_low",     "line": "blunt",    "anchor": "word", "word": "blunt", "offset": 0.0, "gain": 0.35},
  {"name": "free",      "sfx": "pop",         "line": "free",     "anchor": "start", "offset": -0.15, "gain": 0.5},
  {"name": "clipboard", "sfx": "whoosh",      "line": "remember", "anchor": "start", "offset": -0.3, "gain": 0.55},

@@ -9,8 +9,8 @@
   {"id": "found", "char": "tweezers", "text": "Found him! Let's dig him out!", "gap": 0.3},
   {"id": "down", "char": "foam", "text": "Step away from the hair, tweezers.", "gap": 0.3},
   {"id": "pick", "char": "foam", "text": "Picking at it can damage your skin and lead to infection.", "gap": 0.35},
-  {"id": "where", "char": "curl", "text": "So what happened to me?", "gap": 0.3},
-  {"id": "ingrown", "char": "foam", "text": "You're an ingrown hair. You curled back into the skin.", "gap": 0.35},
+  {"id": "where", "char": "curl", "text": "What happened to me?", "gap": 0.3},
+  {"id": "ingrown", "char": "foam", "text": "You curled back into the skin.", "gap": 0.35},
   {"id": "blunt", "char": "foam", "text": "And a blunt razor doesn't help.", "gap": 0.3},
   {"id": "honest", "char": "razor", "text": "Blunt? [pause 0.4] I prefer honest.", "gap": 0.4},
   {"id": "break", "char": "foam", "text": "Give that patch a break from shaving, and leave it alone.", "gap": 0.4},
@@ -20,7 +20,7 @@
   {"id": "rule2", "char": "foam", "text": "Shave the way your hair grows.", "gap": 0.3},
   {"id": "rule3", "char": "foam", "text": "Use a sharp razor, and rinse it after every stroke.", "gap": 0.3},
   {"id": "rule4", "char": "foam", "text": "Don't pick at ingrown hairs.", "gap": 0.3},
-  {"id": "gp", "char": "foam", "text": "Painful, hot or swollen? Ask a pharmacist or GP.", "gap": 0.4},
-  {"id": "outro", "char": "razor", "text": "Retired? [pause 0.4] But I've got so much rust to give!", "gap": 0.8}
+  {"id": "gp", "char": "foam", "text": "Painful or swollen? Ask a pharmacist or GP.", "gap": 0.4},
+  {"id": "outro", "char": "razor", "text": "Retired? [pause 0.4] But I've got so much rust to give!", "gap": 0.6}
  ]
 }

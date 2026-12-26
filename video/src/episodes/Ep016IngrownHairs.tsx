@@ -144,7 +144,7 @@ export const Ep016IngrownHairs: React.FC = () => {
                 <path d="M 330 822 C 410 816 430 724 540 724 C 650 724 670 816 750 822 L 750 850 L 330 850 Z" fill="#F07A78" stroke={OUTLINE} strokeWidth={10} strokeLinejoin="round" />
                 <rect x={322} y={828} width={436} height={30} fill="#F07A78" />
                 <path d="M 470 780 C 486 758 508 748 530 746" stroke="#FFC2BC" strokeWidth={14} strokeLinecap="round" fill="none" />
-                {[[OUTLINE, 36], ["#A9683C", 20]].map(([c, w]) => (
+                {([[OUTLINE, 36], ["#A9683C", 20]] as [string, number][]).map(([c, w]) => (
                   <path key={c} d="M 612 850 C 614 690 520 610 470 690 C 448 730 456 790 474 850" stroke={c} strokeWidth={w} strokeLinecap="round" fill="none" />
                 ))}
               </g>
