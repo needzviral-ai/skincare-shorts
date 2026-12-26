@@ -49,8 +49,9 @@ export const CoiledHair: React.FC<Base & { t?: number }> = ({ x, y, s = 1, rot =
       <circle r={112} fill={HAIR} stroke={OUTLINE} strokeWidth={10} />
       <path d="M -96 -46 C -66 -104 10 -120 62 -86" stroke={HAIR_LIGHT} strokeWidth={13} strokeLinecap="round" fill="none" />
       <path d="M 98 28 C 82 84 20 112 -34 96 C -64 86 -84 66 -92 40" stroke={HAIR_DARK} strokeWidth={13} strokeLinecap="round" fill="none" />
-      <path d="M 104 -40 C 150 -60 150 20 118 30" stroke={OUTLINE} strokeWidth={34} strokeLinecap="round" fill="none" />
-      <path d="M 104 -40 C 150 -60 150 20 118 30" stroke={HAIR} strokeWidth={18} strokeLinecap="round" fill="none" />
+      <path d="M 26 -108 C 20 -140 26 -168 34 -196" stroke={OUTLINE} strokeWidth={38} strokeLinecap="round" fill="none" />
+      <path d="M 24 -96 C 20 -140 26 -168 34 -196" stroke={HAIR} strokeWidth={21} strokeLinecap="round" fill="none" />
+      <path d="M 84 -52 C 112 0 88 66 30 84 C -10 94 -50 82 -70 54" stroke={HAIR_DARK} strokeWidth={9} strokeLinecap="round" fill="none" />
     </g>
     <Face id="curl" y={-20} s={0.8} eyeGap={92} eyeRx={36} eyeRy={42} mouthY={70} mouthW={54} lidColor={HAIR} {...face} />
   </g>

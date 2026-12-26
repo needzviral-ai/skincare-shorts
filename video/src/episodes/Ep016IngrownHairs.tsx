@@ -27,8 +27,8 @@ const razorPose = (t: number) => {
 const tweezPose = (t: number) => {
   const enter = easeOutBack(clamp((t - E.tweez_in) / 0.65)), back = ramp(t, L.down.start + 0.5, 0.5);
   const x = lerp(540, 858, back);
-  const y = lerp(lerp(-330, 470, enter), 226, back) - 620 * ramp(t, L.free.start - 0.5, 0.5) + 12 * Math.sin(t * 5) * (1 - back);
-  return { x, y, fx: x, fy: y - 26, s: 0.78, rot: 3 * Math.sin(t * 2.2), show: t > E.tweez_in - 0.1 && t < L.free.start + 0.2 };
+  const y = lerp(lerp(-330, 470, enter), 188, back) - 620 * ramp(t, L.free.start - 0.5, 0.5) + 12 * Math.sin(t * 5) * (1 - back);
+  return { x, y, fx: x, fy: y - 26, s: lerp(0.78, 0.64, back), rot: 3 * Math.sin(t * 2.2), show: t > E.tweez_in - 0.1 && t < L.free.start + 0.2 };
 };
 const foamPose = (t: number) => {
   const x = lerp(1330, 872, easeOutBack(clamp((t - E.foam_in) / 0.7)));
@@ -63,14 +63,14 @@ export const Ep016IngrownHairs: React.FC = () => {
       ],
       talkLook: { x: 0, y: 0 },
       draw: (p, face, sq, t) => {
-        const u = under(t), up = (p.s ?? 1) * HS * (1 - u);
+        const u = under(t), up = (p.s ?? 1) * HS * (1 - clamp(u * 2));
         return (
           <g>
             {up > 0.03 && <LegHair x={p.x} y={p.y} s={up} rot={p.rot} t={t} face={face}
               tuft={cut(t) ? 0.55 * ramp(t, E.free, 0.5) : 1} joy={ramp(t, E.free + 0.1, 0.4)}
               wave={Math.max(window_(t, L.hi.start, L.hi.start + 1.1, 0.3) * flap(t), window_(t, L.wrong.start, L.closer.end, 0.25) * (0.6 + 0.4 * flap(t)), window_(t, L.chop.start, L.chop.end, 0.2), window_(t, E.free, L.free.end + 0.2, 0.25) * (0.5 + 0.5 * flap(t)))}
               squash={sq + boing(t, E.curl_pop, 0.15) + boing(t, E.cut, 0.14) + boing(t, E.free, 0.2)} />}
-            {u > 0.03 && <CoiledHair x={540} y={COIL_Y} s={u} t={t} face={face} squash={sq + boing(t, E.bump, 0.1)} />}
+            {u > 0.52 && <CoiledHair x={540} y={COIL_Y} s={u * 2 - 1} t={t} face={face} squash={sq + boing(t, E.bump, 0.1)} />}
           </g>
         );
       },
@@ -128,10 +128,12 @@ export const Ep016IngrownHairs: React.FC = () => {
         return (
           <g>
             {/* follicle of the star hair */}
+            <g opacity={1 - clamp(u * 2)}>
             <path d="M 540 1150 C 536 1040 540 940 540 822" stroke={OUTLINE} strokeWidth={104} fill="none" />
             <path d="M 540 1150 C 536 1040 540 940 540 818" stroke="#D98476" strokeWidth={86} fill="none" />
             <path d="M 540 1150 L 540 818" stroke={OUTLINE} strokeWidth={54} fill="none" />
             <path d="M 540 1150 L 540 818" stroke="#A9683C" strokeWidth={36} fill="none" />
+            </g>
             <ellipse cx={540} cy={1160} rx={78} ry={56} fill="#C96A5E" stroke={OUTLINE} strokeWidth={9} />
             {/* small neighbours, all growing to the right; the razor shortens them as it passes */}
             {STUBBLE.map((x, i) => {
@@ -140,13 +142,20 @@ export const Ep016IngrownHairs: React.FC = () => {
             })}
             {/* sore bump, with the hair looping out of the skin and back in */}
             {u > 0.02 && (
-              <g transform={`translate(0 ${SURFACE_Y}) scale(1 ${u}) translate(0 ${-SURFACE_Y})`}>
-                <path d="M 330 822 C 410 816 430 724 540 724 C 650 724 670 816 750 822 L 750 850 L 330 850 Z" fill="#F07A78" stroke={OUTLINE} strokeWidth={10} strokeLinejoin="round" />
-                <rect x={322} y={828} width={436} height={30} fill="#F07A78" />
-                <path d="M 470 780 C 486 758 508 748 530 746" stroke="#FFC2BC" strokeWidth={14} strokeLinecap="round" fill="none" />
-                {([[OUTLINE, 36], ["#A9683C", 20]] as [string, number][]).map(([c, w]) => (
-                  <path key={c} d="M 612 850 C 614 690 520 610 470 690 C 448 730 456 790 474 850" stroke={c} strokeWidth={w} strokeLinecap="round" fill="none" />
+              <g opacity={clamp(u * 2)}>
+                <path d="M 540 1150 C 372 1120 334 960 376 822" stroke={OUTLINE} strokeWidth={84} fill="none" />
+                <path d="M 540 1150 C 372 1120 334 960 376 818" stroke="#D98476" strokeWidth={66} fill="none" />
+                {([[OUTLINE, 38], ["#A9683C", 21]] as [string, number][]).map(([c, w]) => (
+                  <path key={c} d="M 540 1150 C 372 1120 334 960 376 822 C 400 640 540 590 566 770" stroke={c} strokeWidth={w} strokeLinecap="round" fill="none" />
                 ))}
+                <ellipse cx={540} cy={1160} rx={78} ry={56} fill="#C96A5E" stroke={OUTLINE} strokeWidth={9} />
+              </g>
+            )}
+            {u > 0.02 && (
+              <g transform={`translate(0 ${SURFACE_Y}) scale(1 ${u}) translate(0 ${-SURFACE_Y})`}>
+                <path d="M 410 822 C 460 814 480 736 575 736 C 665 736 690 816 750 822 L 750 850 L 410 850 Z" fill="#F07A78" stroke={OUTLINE} strokeWidth={10} strokeLinejoin="round" />
+                <rect x={402} y={828} width={356} height={30} fill="#F07A78" />
+                <path d="M 610 764 C 636 770 652 784 664 798" stroke="#FFC2BC" strokeWidth={14} strokeLinecap="round" fill="none" />
               </g>
             )}
           </g>
