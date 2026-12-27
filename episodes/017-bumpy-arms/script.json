@@ -14,7 +14,7 @@
   {"id": "harsh", "char": "tub", "text": "Harsh scrubbing just irritates them.", "gap": 0.3},
   {"id": "urea", "char": "tub", "text": "Try a moisturiser with urea.", "gap": 0.35},
   {"id": "wee", "char": "jumper", "text": "Urea? [pause 0.5] Isn't that in wee?", "gap": 0.4},
-  {"id": "lab", "char": "tub", "text": "Mine is made in a lab, thank you.", "gap": 1.1},
+  {"id": "lab", "char": "tub", "text": "Mine is made in a lab, thank you.", "gap": 1.6},
   {"id": "soft", "char": "bump", "text": "[laugh] We're still here, but so much softer!", "gap": 0.45},
   {"id": "remember", "char": "tub", "text": "Bumpy arm rules.", "gap": 0.3},
   {"id": "rule1", "char": "tub", "text": "Use a mild soap with no perfume.", "gap": 0.3},

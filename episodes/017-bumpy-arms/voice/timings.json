@@ -1,0 +1,955 @@
+[
+ {
+  "i": 0,
+  "char": "bump",
+  "text": "Hi, we're the bumps on your arm!",
+  "start": 0.25,
+  "end": 1.66,
+  "file": "00_bump.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Hi,",
+    "start": 0.25,
+    "end": 0.49
+   },
+   {
+    "w": "we're",
+    "start": 0.55,
+    "end": 0.67
+   },
+   {
+    "w": "the",
+    "start": 0.67,
+    "end": 0.75
+   },
+   {
+    "w": "bumps",
+    "start": 0.75,
+    "end": 0.91
+   },
+   {
+    "w": "on",
+    "start": 0.91,
+    "end": 1.11
+   },
+   {
+    "w": "your",
+    "start": 1.11,
+    "end": 1.23
+   },
+   {
+    "w": "arm!",
+    "start": 1.23,
+    "end": 1.45
+   }
+  ]
+ },
+ {
+  "i": 1,
+  "char": "jumper",
+  "text": "Goosebumps? Are you cold, love?",
+  "start": 1.96,
+  "end": 3.319,
+  "file": "01_jumper.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Goosebumps?",
+    "start": 1.96,
+    "end": 2.46
+   },
+   {
+    "w": "Are",
+    "start": 2.46,
+    "end": 2.54
+   },
+   {
+    "w": "you",
+    "start": 2.54,
+    "end": 2.62
+   },
+   {
+    "w": "cold,",
+    "start": 2.62,
+    "end": 2.84
+   },
+   {
+    "w": "love?",
+    "start": 2.84,
+    "end": 3.1
+   }
+  ]
+ },
+ {
+  "i": 2,
+  "char": "bump",
+  "text": "We're not goosebumps.  We live here.",
+  "start": 3.619,
+  "end": 6.52,
+  "file": "02_bump.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "We're",
+    "start": 3.619,
+    "end": 4.339
+   },
+   {
+    "w": "not",
+    "start": 4.339,
+    "end": 4.419
+   },
+   {
+    "w": "goosebumps.",
+    "start": 4.419,
+    "end": 5.119
+   },
+   {
+    "w": "We",
+    "start": 5.479,
+    "end": 5.749
+   },
+   {
+    "w": "live",
+    "start": 5.749,
+    "end": 5.949
+   },
+   {
+    "w": "here.",
+    "start": 5.949,
+    "end": 6.309
+   }
+  ]
+ },
+ {
+  "i": 3,
+  "char": "pumice",
+  "text": "Stand back! I'll sand them flat!",
+  "start": 6.87,
+  "end": 9.449,
+  "file": "03_pumice.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Stand",
+    "start": 6.87,
+    "end": 7.17
+   },
+   {
+    "w": "back!",
+    "start": 7.17,
+    "end": 7.67
+   },
+   {
+    "w": "I'll",
+    "start": 7.97,
+    "end": 8.29
+   },
+   {
+    "w": "sand",
+    "start": 8.29,
+    "end": 8.57
+   },
+   {
+    "w": "them",
+    "start": 8.57,
+    "end": 8.89
+   },
+   {
+    "w": "flat!",
+    "start": 8.89,
+    "end": 9.23
+   }
+  ]
+ },
+ {
+  "i": 4,
+  "char": "jumper",
+  "text": "Don't you normally do feet?",
+  "start": 9.749,
+  "end": 11.031,
+  "file": "04_jumper.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Don't",
+    "start": 9.749,
+    "end": 9.929
+   },
+   {
+    "w": "you",
+    "start": 9.929,
+    "end": 10.009
+   },
+   {
+    "w": "normally",
+    "start": 10.009,
+    "end": 10.269
+   },
+   {
+    "w": "do",
+    "start": 10.269,
+    "end": 10.509
+   },
+   {
+    "w": "feet?",
+    "start": 10.509,
+    "end": 10.769
+   }
+  ]
+ },
+ {
+  "i": 5,
+  "char": "pumice",
+  "text": "Feet, arms...  I'm very flexible!",
+  "start": 11.331,
+  "end": 13.354,
+  "file": "05_pumice.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Feet,",
+    "start": 11.331,
+    "end": 11.531
+   },
+   {
+    "w": "arms...",
+    "start": 11.731,
+    "end": 11.951
+   },
+   {
+    "w": "I'm",
+    "start": 12.491,
+    "end": 12.571
+   },
+   {
+    "w": "very",
+    "start": 12.571,
+    "end": 12.731
+   },
+   {
+    "w": "flexible!",
+    "start": 12.731,
+    "end": 13.051
+   }
+  ]
+ },
+ {
+  "i": 6,
+  "char": "bump",
+  "text": "Ow! Now we're bumpy and angry!",
+  "start": 14.054,
+  "end": 16.751,
+  "file": "06_bump.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Ow!",
+    "start": 14.054,
+    "end": 14.374
+   },
+   {
+    "w": "Now",
+    "start": 15.274,
+    "end": 15.514
+   },
+   {
+    "w": "we're",
+    "start": 15.514,
+    "end": 15.674
+   },
+   {
+    "w": "bumpy",
+    "start": 15.674,
+    "end": 16.074
+   },
+   {
+    "w": "and",
+    "start": 16.074,
+    "end": 16.194
+   },
+   {
+    "w": "angry!",
+    "start": 16.194,
+    "end": 16.494
+   }
+  ]
+ },
+ {
+  "i": 7,
+  "char": "tub",
+  "text": "Put the stone down, please.",
+  "start": 17.101,
+  "end": 18.524,
+  "file": "07_tub.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Put",
+    "start": 17.101,
+    "end": 17.241
+   },
+   {
+    "w": "the",
+    "start": 17.241,
+    "end": 17.361
+   },
+   {
+    "w": "stone",
+    "start": 17.361,
+    "end": 17.541
+   },
+   {
+    "w": "down,",
+    "start": 17.541,
+    "end": 17.861
+   },
+   {
+    "w": "please.",
+    "start": 17.861,
+    "end": 18.181
+   }
+  ]
+ },
+ {
+  "i": 8,
+  "char": "tub",
+  "text": "This is keratosis pilaris. It's harmless, and really common.",
+  "start": 18.874,
+  "end": 23.02,
+  "file": "08_tub.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "This",
+    "start": 18.874,
+    "end": 19.094
+   },
+   {
+    "w": "is",
+    "start": 19.094,
+    "end": 19.214
+   },
+   {
+    "w": "keratosis",
+    "start": 19.214,
+    "end": 19.934
+   },
+   {
+    "w": "pilaris.",
+    "start": 19.934,
+    "end": 20.754
+   },
+   {
+    "w": "It's",
+    "start": 21.054,
+    "end": 21.294
+   },
+   {
+    "w": "harmless,",
+    "start": 21.294,
+    "end": 21.634
+   },
+   {
+    "w": "and",
+    "start": 21.634,
+    "end": 22.194
+   },
+   {
+    "w": "really",
+    "start": 22.194,
+    "end": 22.434
+   },
+   {
+    "w": "common.",
+    "start": 22.434,
+    "end": 22.774
+   }
+  ]
+ },
+ {
+  "i": 9,
+  "char": "bump",
+  "text": "Ooh, we've got a fancy name!",
+  "start": 23.32,
+  "end": 25.102,
+  "file": "09_bump.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Ooh,",
+    "start": 23.32,
+    "end": 23.64
+   },
+   {
+    "w": "we've",
+    "start": 23.94,
+    "end": 24.13
+   },
+   {
+    "w": "got",
+    "start": 24.13,
+    "end": 24.23
+   },
+   {
+    "w": "a",
+    "start": 24.23,
+    "end": 24.31
+   },
+   {
+    "w": "fancy",
+    "start": 24.31,
+    "end": 24.57
+   },
+   {
+    "w": "name!",
+    "start": 24.57,
+    "end": 24.87
+   }
+  ]
+ },
+ {
+  "i": 10,
+  "char": "tub",
+  "text": "Keratin plugs up the hair follicles, and you get little bumps.",
+  "start": 25.452,
+  "end": 28.969,
+  "file": "10_tub.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Keratin",
+    "start": 25.452,
+    "end": 25.792
+   },
+   {
+    "w": "plugs",
+    "start": 25.792,
+    "end": 26.132
+   },
+   {
+    "w": "up",
+    "start": 26.132,
+    "end": 26.412
+   },
+   {
+    "w": "the",
+    "start": 26.412,
+    "end": 26.552
+   },
+   {
+    "w": "hair",
+    "start": 26.552,
+    "end": 26.772
+   },
+   {
+    "w": "follicles,",
+    "start": 26.772,
+    "end": 27.232
+   },
+   {
+    "w": "and",
+    "start": 27.232,
+    "end": 27.752
+   },
+   {
+    "w": "you",
+    "start": 27.752,
+    "end": 27.852
+   },
+   {
+    "w": "get",
+    "start": 27.852,
+    "end": 27.992
+   },
+   {
+    "w": "little",
+    "start": 27.992,
+    "end": 28.332
+   },
+   {
+    "w": "bumps.",
+    "start": 28.332,
+    "end": 28.532
+   }
+  ]
+ },
+ {
+  "i": 11,
+  "char": "tub",
+  "text": "Harsh scrubbing just irritates them.",
+  "start": 29.269,
+  "end": 31.019,
+  "file": "11_tub.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Harsh",
+    "start": 29.269,
+    "end": 29.489
+   },
+   {
+    "w": "scrubbing",
+    "start": 29.489,
+    "end": 29.949
+   },
+   {
+    "w": "just",
+    "start": 29.949,
+    "end": 30.169
+   },
+   {
+    "w": "irritates",
+    "start": 30.169,
+    "end": 30.729
+   },
+   {
+    "w": "them.",
+    "start": 30.729,
+    "end": 30.869
+   }
+  ]
+ },
+ {
+  "i": 12,
+  "char": "tub",
+  "text": "Try a moisturiser with urea.",
+  "start": 31.319,
+  "end": 33.189,
+  "file": "12_tub.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Try",
+    "start": 31.319,
+    "end": 31.519
+   },
+   {
+    "w": "a",
+    "start": 31.519,
+    "end": 31.599
+   },
+   {
+    "w": "moisturiser",
+    "start": 31.599,
+    "end": 32.259
+   },
+   {
+    "w": "with",
+    "start": 32.259,
+    "end": 32.439
+   },
+   {
+    "w": "urea.",
+    "start": 32.439,
+    "end": 32.779
+   }
+  ]
+ },
+ {
+  "i": 13,
+  "char": "jumper",
+  "text": "Urea?  Isn't that in wee?",
+  "start": 33.539,
+  "end": 35.475,
+  "file": "13_jumper.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Urea?",
+    "start": 33.539,
+    "end": 33.959
+   },
+   {
+    "w": "Isn't",
+    "start": 34.319,
+    "end": 34.829
+   },
+   {
+    "w": "that",
+    "start": 34.829,
+    "end": 34.909
+   },
+   {
+    "w": "in",
+    "start": 34.909,
+    "end": 35.029
+   },
+   {
+    "w": "wee?",
+    "start": 35.029,
+    "end": 35.209
+   }
+  ]
+ },
+ {
+  "i": 14,
+  "char": "tub",
+  "text": "Mine is made in a lab, thank you.",
+  "start": 35.875,
+  "end": 37.68,
+  "file": "14_tub.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Mine",
+    "start": 35.875,
+    "end": 36.075
+   },
+   {
+    "w": "is",
+    "start": 36.075,
+    "end": 36.255
+   },
+   {
+    "w": "made",
+    "start": 36.255,
+    "end": 36.475
+   },
+   {
+    "w": "in",
+    "start": 36.475,
+    "end": 36.655
+   },
+   {
+    "w": "a",
+    "start": 36.655,
+    "end": 36.755
+   },
+   {
+    "w": "lab,",
+    "start": 36.755,
+    "end": 36.935
+   },
+   {
+    "w": "thank",
+    "start": 37.135,
+    "end": 37.255
+   },
+   {
+    "w": "you.",
+    "start": 37.255,
+    "end": 37.535
+   }
+  ]
+ },
+ {
+  "i": 15,
+  "char": "bump",
+  "text": "We're still here, but so much softer!",
+  "start": 39.28,
+  "end": 41.61,
+  "file": "15_bump.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "We're",
+    "start": 39.28,
+    "end": 40.02
+   },
+   {
+    "w": "still",
+    "start": 40.02,
+    "end": 40.22
+   },
+   {
+    "w": "here,",
+    "start": 40.22,
+    "end": 40.46
+   },
+   {
+    "w": "but",
+    "start": 40.46,
+    "end": 40.64
+   },
+   {
+    "w": "so",
+    "start": 40.64,
+    "end": 40.82
+   },
+   {
+    "w": "much",
+    "start": 40.82,
+    "end": 40.96
+   },
+   {
+    "w": "softer!",
+    "start": 40.96,
+    "end": 41.34
+   }
+  ]
+ },
+ {
+  "i": 16,
+  "char": "tub",
+  "text": "Bumpy arm rules.",
+  "start": 42.06,
+  "end": 43.265,
+  "file": "16_tub.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Bumpy",
+    "start": 42.06,
+    "end": 42.32
+   },
+   {
+    "w": "arm",
+    "start": 42.32,
+    "end": 42.62
+   },
+   {
+    "w": "rules.",
+    "start": 42.62,
+    "end": 42.92
+   }
+  ]
+ },
+ {
+  "i": 17,
+  "char": "tub",
+  "text": "Use a mild soap with no perfume.",
+  "start": 43.565,
+  "end": 45.499,
+  "file": "17_tub.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Use",
+    "start": 43.565,
+    "end": 43.745
+   },
+   {
+    "w": "a",
+    "start": 43.745,
+    "end": 43.825
+   },
+   {
+    "w": "mild",
+    "start": 43.825,
+    "end": 44.005
+   },
+   {
+    "w": "soap",
+    "start": 44.005,
+    "end": 44.325
+   },
+   {
+    "w": "with",
+    "start": 44.325,
+    "end": 44.625
+   },
+   {
+    "w": "no",
+    "start": 44.625,
+    "end": 44.785
+   },
+   {
+    "w": "perfume.",
+    "start": 44.785,
+    "end": 45.065
+   }
+  ]
+ },
+ {
+  "i": 18,
+  "char": "tub",
+  "text": "Keep showers lukewarm, not hot.",
+  "start": 45.799,
+  "end": 47.846,
+  "file": "18_tub.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Keep",
+    "start": 45.799,
+    "end": 45.959
+   },
+   {
+    "w": "showers",
+    "start": 45.959,
+    "end": 46.259
+   },
+   {
+    "w": "lukewarm,",
+    "start": 46.259,
+    "end": 46.939
+   },
+   {
+    "w": "not",
+    "start": 47.219,
+    "end": 47.299
+   },
+   {
+    "w": "hot.",
+    "start": 47.299,
+    "end": 47.539
+   }
+  ]
+ },
+ {
+  "i": 19,
+  "char": "tub",
+  "text": "Moisturise every day.",
+  "start": 48.146,
+  "end": 49.518,
+  "file": "19_tub.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Moisturise",
+    "start": 48.146,
+    "end": 48.706
+   },
+   {
+    "w": "every",
+    "start": 48.706,
+    "end": 49.066
+   },
+   {
+    "w": "day.",
+    "start": 49.066,
+    "end": 49.306
+   }
+  ]
+ },
+ {
+  "i": 20,
+  "char": "tub",
+  "text": "Don't scrub hard or pick.",
+  "start": 49.818,
+  "end": 51.54,
+  "file": "20_tub.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Don't",
+    "start": 49.818,
+    "end": 50.098
+   },
+   {
+    "w": "scrub",
+    "start": 50.098,
+    "end": 50.338
+   },
+   {
+    "w": "hard",
+    "start": 50.338,
+    "end": 50.718
+   },
+   {
+    "w": "or",
+    "start": 50.718,
+    "end": 50.998
+   },
+   {
+    "w": "pick.",
+    "start": 50.998,
+    "end": 51.278
+   }
+  ]
+ },
+ {
+  "i": 21,
+  "char": "tub",
+  "text": "Not sure what it is? Ask a pharmacist or GP.",
+  "start": 51.84,
+  "end": 55.147,
+  "file": "21_tub.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Not",
+    "start": 51.84,
+    "end": 51.98
+   },
+   {
+    "w": "sure",
+    "start": 51.98,
+    "end": 52.2
+   },
+   {
+    "w": "what",
+    "start": 52.2,
+    "end": 52.5
+   },
+   {
+    "w": "it",
+    "start": 52.5,
+    "end": 52.6
+   },
+   {
+    "w": "is?",
+    "start": 52.6,
+    "end": 52.9
+   },
+   {
+    "w": "Ask",
+    "start": 53.26,
+    "end": 53.48
+   },
+   {
+    "w": "a",
+    "start": 53.48,
+    "end": 53.64
+   },
+   {
+    "w": "pharmacist",
+    "start": 53.64,
+    "end": 54.16
+   },
+   {
+    "w": "or",
+    "start": 54.16,
+    "end": 54.48
+   },
+   {
+    "w": "GP.",
+    "start": 54.48,
+    "end": 54.72
+   }
+  ]
+ },
+ {
+  "i": 22,
+  "char": "pumice",
+  "text": "Fine.  Has anyone got a heel?",
+  "start": 55.547,
+  "end": 57.648,
+  "file": "22_pumice.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Fine.",
+    "start": 55.547,
+    "end": 55.927
+   },
+   {
+    "w": "Has",
+    "start": 56.687,
+    "end": 56.767
+   },
+   {
+    "w": "anyone",
+    "start": 56.767,
+    "end": 56.887
+   },
+   {
+    "w": "got",
+    "start": 56.887,
+    "end": 57.087
+   },
+   {
+    "w": "a",
+    "start": 57.087,
+    "end": 57.167
+   },
+   {
+    "w": "heel?",
+    "start": 57.167,
+    "end": 57.347
+   }
+  ]
+ }
+]
