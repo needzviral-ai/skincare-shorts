@@ -1,0 +1,27 @@
+{
+ "lines": [
+  {"id": "hi", "char": "bump", "text": "Hi, we're the bumps on your arm!", "gap": 0.3},
+  {"id": "cold", "char": "jumper", "text": "Goosebumps? Are you cold, love?", "gap": 0.3},
+  {"id": "live", "char": "bump", "text": "[sigh] We're not goosebumps. [pause 0.4] We live here.", "gap": 0.35},
+  {"id": "sand", "char": "pumice", "text": "Stand back! I'll sand them flat!", "gap": 0.3},
+  {"id": "feet", "char": "jumper", "text": "Don't you normally do feet?", "gap": 0.3},
+  {"id": "flex", "char": "pumice", "text": "Feet, arms... [pause 0.3] I'm very flexible!", "gap": 0.7},
+  {"id": "ow", "char": "bump", "text": "[gasp] Ow! Now we're bumpy and angry!", "gap": 0.35},
+  {"id": "down", "char": "tub", "text": "Put the stone down, please.", "gap": 0.35},
+  {"id": "name", "char": "tub", "text": "This is keratosis pilaris. It's harmless, and really common.", "gap": 0.3},
+  {"id": "fancy", "char": "bump", "text": "Ooh, we've got a fancy name!", "gap": 0.35},
+  {"id": "plug", "char": "tub", "text": "Keratin plugs up the hair follicles, and you get little bumps.", "gap": 0.3},
+  {"id": "harsh", "char": "tub", "text": "Harsh scrubbing just irritates them.", "gap": 0.3},
+  {"id": "urea", "char": "tub", "text": "Try a moisturiser with urea.", "gap": 0.35},
+  {"id": "wee", "char": "jumper", "text": "Urea? [pause 0.5] Isn't that in wee?", "gap": 0.4},
+  {"id": "lab", "char": "tub", "text": "Mine is made in a lab, thank you.", "gap": 1.1},
+  {"id": "soft", "char": "bump", "text": "[laugh] We're still here, but so much softer!", "gap": 0.45},
+  {"id": "remember", "char": "tub", "text": "Bumpy arm rules.", "gap": 0.3},
+  {"id": "rule1", "char": "tub", "text": "Use a mild soap with no perfume.", "gap": 0.3},
+  {"id": "rule2", "char": "tub", "text": "Keep showers lukewarm, not hot.", "gap": 0.3},
+  {"id": "rule3", "char": "tub", "text": "Moisturise every day.", "gap": 0.3},
+  {"id": "rule4", "char": "tub", "text": "Don't scrub hard or pick.", "gap": 0.3},
+  {"id": "gp", "char": "tub", "text": "Not sure what it is? Ask a pharmacist or GP.", "gap": 0.4},
+  {"id": "outro", "char": "pumice", "text": "Fine. [pause 0.4] Has anyone got a heel?", "gap": 0.7}
+ ]
+}

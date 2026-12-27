@@ -1,0 +1,20 @@
+[
+ {"name": "bump_pop",  "sfx": "pop",         "line": "hi",       "anchor": "start", "offset": -0.3, "gain": 0.55},
+ {"name": "jumper_in", "sfx": "whoosh_down", "line": "cold",     "anchor": "start", "offset": -0.4, "gain": 0.5},
+ {"name": "stone_in",  "sfx": "whoosh",      "line": "sand",     "anchor": "start", "offset": -0.4, "gain": 0.6},
+ {"name": "scrub",     "sfx": "whoosh_down", "line": "flex",     "anchor": "end",   "offset": -0.05, "gain": 0.55},
+ {"name": "scrape",    "sfx": "crack",       "line": "flex",     "anchor": "end",   "offset": 0.2, "gain": 0.4},
+ {"name": "tub_in",    "sfx": "whoosh",      "line": "down",     "anchor": "start", "offset": -0.4, "gain": 0.5},
+ {"name": "name_tag",  "sfx": "ding",        "line": "name",     "anchor": "word", "word": "keratosis", "offset": 0.0, "gain": 0.3},
+ {"name": "plug_tag",  "sfx": "pop_low",     "line": "plug",     "anchor": "start", "offset": 0.05, "gain": 0.4},
+ {"name": "harsh_hit", "sfx": "buzzer",      "line": "harsh",    "anchor": "word", "word": "scrubbing", "offset": 0.0, "gain": 0.2},
+ {"name": "urea_tag",  "sfx": "ding",        "line": "urea",     "anchor": "word", "word": "urea", "offset": 0.0, "gain": 0.3},
+ {"name": "apply",     "sfx": "squirt",      "line": "lab",      "anchor": "end",   "offset": 0.0, "gain": 0.35},
+ {"name": "dab",       "sfx": "splat",       "line": "lab",      "anchor": "end",   "offset": 0.4, "gain": 0.4},
+ {"name": "clipboard", "sfx": "whoosh",      "line": "remember", "anchor": "start", "offset": -0.3, "gain": 0.55},
+ {"name": "rule1",     "sfx": "ding",        "line": "rule1",    "anchor": "start", "offset": 0.1, "gain": 0.4},
+ {"name": "rule2",     "sfx": "ding",        "line": "rule2",    "anchor": "start", "offset": 0.1, "gain": 0.4},
+ {"name": "rule3",     "sfx": "ding",        "line": "rule3",    "anchor": "start", "offset": 0.1, "gain": 0.4},
+ {"name": "rule4",     "sfx": "buzzer",      "line": "rule4",    "anchor": "start", "offset": 0.1, "gain": 0.3},
+ {"name": "peek",      "sfx": "pop",         "line": "outro",    "anchor": "start", "offset": 0.0, "gain": 0.3}
+]
