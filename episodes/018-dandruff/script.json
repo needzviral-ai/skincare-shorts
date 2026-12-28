@@ -1,0 +1,27 @@
+{
+ "lines": [
+  {"id": "snow", "char": "flake", "text": "Look, it's snowing! [pause 0.4] Oh wait, it's me!", "gap": 0.35},
+  {"id": "again", "char": "beanie", "text": "[sigh] That's not snow, that's dandruff.", "gap": 0.3},
+  {"id": "wash", "char": "shower", "text": "Somebody needs a good wash!", "gap": 0.3},
+  {"id": "dirt", "char": "flake", "text": "Excuse me! We're not dirt!", "gap": 0.35},
+  {"id": "right", "char": "shampoo", "text": "Dandruff isn't caused by poor hygiene.", "gap": 0.3},
+  {"id": "what", "char": "beanie", "text": "So what is it, then?", "gap": 0.3},
+  {"id": "yeast", "char": "shampoo", "text": "There's often a yeast involved, living on your scalp.", "gap": 0.3},
+  {"id": "lodger", "char": "flake", "text": "[gasp] We've got a lodger?", "gap": 0.35},
+  {"id": "worse", "char": "shampoo", "text": "Cold weather and stress can make it worse.", "gap": 0.3},
+  {"id": "january", "char": "beanie", "text": "Cold and stress? [pause 0.5] So, January.", "gap": 0.45},
+  {"id": "try", "char": "shampoo", "text": "Try an anti-dandruff shampoo.", "gap": 0.7},
+  {"id": "rinse", "char": "shower", "text": "Lovely! And rinse!", "gap": 0.5},
+  {"id": "notyet", "char": "shampoo", "text": "Not yet! I need a few minutes.", "gap": 0.3},
+  {"id": "minutes", "char": "shower", "text": "Minutes? [pause 0.4] But I'm so good at rinsing!", "gap": 0.3},
+  {"id": "five", "char": "shampoo", "text": "About five, but check the bottle.", "gap": 1.4},
+  {"id": "less", "char": "flake", "text": "[laugh] There's a lot less of me now!", "gap": 0.45},
+  {"id": "rules", "char": "shampoo", "text": "Here are the dandruff rules.", "gap": 0.3},
+  {"id": "rule1", "char": "shampoo", "text": "Use an anti-dandruff shampoo.", "gap": 0.3},
+  {"id": "rule2", "char": "shampoo", "text": "Leave it on as long as the label says.", "gap": 0.3},
+  {"id": "rule3", "char": "shampoo", "text": "Give it up to four weeks.", "gap": 0.3},
+  {"id": "rule4", "char": "shampoo", "text": "Don't blame dirty hair.", "gap": 0.3},
+  {"id": "gp", "char": "shampoo", "text": "Still flaky or very itchy? Ask a pharmacist or GP.", "gap": 0.4},
+  {"id": "outro", "char": "shower", "text": "So, can I rinse now?", "gap": 0.7}
+ ]
+}

@@ -16,6 +16,7 @@ import { Ep014ScrubbingAcne, tl as tl014 } from "./episodes/Ep014ScrubbingAcne";
 import { Ep015SleepingInMakeup, tl as tl015 } from "./episodes/Ep015SleepingInMakeup";
 import { Ep016IngrownHairs, tl as tl016 } from "./episodes/Ep016IngrownHairs";
 import { Ep017BumpyArms, tl as tl017 } from "./episodes/Ep017BumpyArms";
+import { Ep018Dandruff, tl as tl018 } from "./episodes/Ep018Dandruff";
 
 export const RemotionRoot: React.FC = () => (
   <>
@@ -52,6 +53,8 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="Ep016-IngrownHairs" component={Ep016IngrownHairs} durationInFrames={tl016.durationInFrames}
       fps={30} width={1080} height={1920} />
     <Composition id="Ep017-BumpyArms" component={Ep017BumpyArms} durationInFrames={tl017.durationInFrames}
+      fps={30} width={1080} height={1920} />
+    <Composition id="Ep018-Dandruff" component={Ep018Dandruff} durationInFrames={tl018.durationInFrames}
       fps={30} width={1080} height={1920} />
   </>
 );

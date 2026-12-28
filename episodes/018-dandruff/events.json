@@ -1,0 +1,21 @@
+[
+ {"name": "flake_pop",  "sfx": "pop",         "line": "snow",    "anchor": "start", "offset": -0.3, "gain": 0.55},
+ {"name": "beanie_in",  "sfx": "whoosh",      "line": "again",   "anchor": "start", "offset": -0.4, "gain": 0.5},
+ {"name": "shower_in",  "sfx": "whoosh_down", "line": "wash",    "anchor": "start", "offset": -0.4, "gain": 0.6},
+ {"name": "bottle_in",  "sfx": "whoosh",      "line": "right",   "anchor": "start", "offset": -0.4, "gain": 0.5},
+ {"name": "yeast_tag",  "sfx": "pop_low",     "line": "yeast",   "anchor": "word", "word": "yeast", "offset": 0.0, "gain": 0.4},
+ {"name": "cold_tag",   "sfx": "pop",         "line": "worse",   "anchor": "start", "offset": 0.05, "gain": 0.3},
+ {"name": "january",    "sfx": "ding",        "line": "january", "anchor": "word", "word": "January", "offset": 0.0, "gain": 0.3},
+ {"name": "apply",      "sfx": "squirt",      "line": "try",     "anchor": "end",   "offset": 0.05, "gain": 0.35},
+ {"name": "lather",     "sfx": "splat",       "line": "try",     "anchor": "end",   "offset": 0.4, "gain": 0.4},
+ {"name": "spray",      "sfx": "whoosh_down", "line": "rinse",   "anchor": "end",   "offset": -0.05, "gain": 0.55},
+ {"name": "stop",       "sfx": "buzzer",      "line": "notyet",  "anchor": "start", "offset": -0.05, "gain": 0.2},
+ {"name": "five_tag",   "sfx": "ding",        "line": "five",    "anchor": "word", "word": "five", "offset": 0.0, "gain": 0.3},
+ {"name": "rinse_ok",   "sfx": "whoosh_down", "line": "five",    "anchor": "end",   "offset": 0.1, "gain": 0.45},
+ {"name": "clipboard",  "sfx": "whoosh",      "line": "rules",   "anchor": "start", "offset": -0.3, "gain": 0.55},
+ {"name": "rule1",      "sfx": "ding",        "line": "rule1",   "anchor": "start", "offset": 0.1, "gain": 0.4},
+ {"name": "rule2",      "sfx": "ding",        "line": "rule2",   "anchor": "start", "offset": 0.1, "gain": 0.4},
+ {"name": "rule3",      "sfx": "ding",        "line": "rule3",   "anchor": "start", "offset": 0.1, "gain": 0.4},
+ {"name": "rule4",      "sfx": "buzzer",      "line": "rule4",   "anchor": "start", "offset": 0.1, "gain": 0.3},
+ {"name": "peek",       "sfx": "pop",         "line": "outro",   "anchor": "start", "offset": 0.0, "gain": 0.3}
+]

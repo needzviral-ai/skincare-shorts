@@ -1,0 +1,935 @@
+[
+ {
+  "i": 0,
+  "char": "flake",
+  "text": "Look, it's snowing!  Oh wait, it's me!",
+  "start": 0.25,
+  "end": 2.827,
+  "file": "00_flake.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Look,",
+    "start": 0.25,
+    "end": 0.45
+   },
+   {
+    "w": "it's",
+    "start": 0.55,
+    "end": 0.71
+   },
+   {
+    "w": "snowing!",
+    "start": 0.71,
+    "end": 1.21
+   },
+   {
+    "w": "Oh",
+    "start": 1.78,
+    "end": 1.82
+   },
+   {
+    "w": "wait,",
+    "start": 1.82,
+    "end": 2.0
+   },
+   {
+    "w": "it's",
+    "start": 2.14,
+    "end": 2.3
+   },
+   {
+    "w": "me!",
+    "start": 2.3,
+    "end": 2.44
+   }
+  ]
+ },
+ {
+  "i": 1,
+  "char": "beanie",
+  "text": "That's not snow, that's dandruff.",
+  "start": 3.177,
+  "end": 5.908,
+  "file": "01_beanie.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "That's",
+    "start": 3.797,
+    "end": 4.237
+   },
+   {
+    "w": "not",
+    "start": 4.237,
+    "end": 4.377
+   },
+   {
+    "w": "snow,",
+    "start": 4.377,
+    "end": 4.717
+   },
+   {
+    "w": "that's",
+    "start": 4.937,
+    "end": 5.137
+   },
+   {
+    "w": "dandruff.",
+    "start": 5.137,
+    "end": 5.677
+   }
+  ]
+ },
+ {
+  "i": 2,
+  "char": "shower",
+  "text": "Somebody needs a good wash!",
+  "start": 6.208,
+  "end": 7.867,
+  "file": "02_shower.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Somebody",
+    "start": 6.208,
+    "end": 6.528
+   },
+   {
+    "w": "needs",
+    "start": 6.528,
+    "end": 6.748
+   },
+   {
+    "w": "a",
+    "start": 6.748,
+    "end": 6.908
+   },
+   {
+    "w": "good",
+    "start": 6.908,
+    "end": 7.048
+   },
+   {
+    "w": "wash!",
+    "start": 7.048,
+    "end": 7.388
+   }
+  ]
+ },
+ {
+  "i": 3,
+  "char": "flake",
+  "text": "Excuse me! We're not dirt!",
+  "start": 8.167,
+  "end": 10.267,
+  "file": "03_flake.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Excuse",
+    "start": 8.167,
+    "end": 8.627
+   },
+   {
+    "w": "me!",
+    "start": 8.627,
+    "end": 8.867
+   },
+   {
+    "w": "We're",
+    "start": 8.867,
+    "end": 9.427
+   },
+   {
+    "w": "not",
+    "start": 9.427,
+    "end": 9.647
+   },
+   {
+    "w": "dirt!",
+    "start": 9.647,
+    "end": 9.927
+   }
+  ]
+ },
+ {
+  "i": 4,
+  "char": "shampoo",
+  "text": "Dandruff isn't caused by poor hygiene.",
+  "start": 10.617,
+  "end": 12.686,
+  "file": "04_shampoo.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Dandruff",
+    "start": 10.617,
+    "end": 10.937
+   },
+   {
+    "w": "isn't",
+    "start": 10.937,
+    "end": 11.277
+   },
+   {
+    "w": "caused",
+    "start": 11.277,
+    "end": 11.477
+   },
+   {
+    "w": "by",
+    "start": 11.477,
+    "end": 11.797
+   },
+   {
+    "w": "poor",
+    "start": 11.797,
+    "end": 11.997
+   },
+   {
+    "w": "hygiene.",
+    "start": 11.997,
+    "end": 12.317
+   }
+  ]
+ },
+ {
+  "i": 5,
+  "char": "beanie",
+  "text": "So what is it, then?",
+  "start": 12.986,
+  "end": 14.022,
+  "file": "05_beanie.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "So",
+    "start": 12.986,
+    "end": 13.166
+   },
+   {
+    "w": "what",
+    "start": 13.166,
+    "end": 13.346
+   },
+   {
+    "w": "is",
+    "start": 13.346,
+    "end": 13.486
+   },
+   {
+    "w": "it,",
+    "start": 13.486,
+    "end": 13.646
+   },
+   {
+    "w": "then?",
+    "start": 13.646,
+    "end": 13.826
+   }
+  ]
+ },
+ {
+  "i": 6,
+  "char": "shampoo",
+  "text": "There's often a yeast involved, living on your scalp.",
+  "start": 14.322,
+  "end": 16.844,
+  "file": "06_shampoo.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "There's",
+    "start": 14.322,
+    "end": 14.502
+   },
+   {
+    "w": "often",
+    "start": 14.502,
+    "end": 14.702
+   },
+   {
+    "w": "a",
+    "start": 14.702,
+    "end": 14.842
+   },
+   {
+    "w": "yeast",
+    "start": 14.842,
+    "end": 15.062
+   },
+   {
+    "w": "involved,",
+    "start": 15.062,
+    "end": 15.442
+   },
+   {
+    "w": "living",
+    "start": 15.442,
+    "end": 15.982
+   },
+   {
+    "w": "on",
+    "start": 15.982,
+    "end": 16.182
+   },
+   {
+    "w": "your",
+    "start": 16.182,
+    "end": 16.282
+   },
+   {
+    "w": "scalp.",
+    "start": 16.282,
+    "end": 16.522
+   }
+  ]
+ },
+ {
+  "i": 7,
+  "char": "flake",
+  "text": "We've got a lodger?",
+  "start": 17.144,
+  "end": 18.659,
+  "file": "07_flake.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "We've",
+    "start": 17.544,
+    "end": 17.824
+   },
+   {
+    "w": "got",
+    "start": 17.824,
+    "end": 17.964
+   },
+   {
+    "w": "a",
+    "start": 17.964,
+    "end": 18.084
+   },
+   {
+    "w": "lodger?",
+    "start": 18.084,
+    "end": 18.524
+   }
+  ]
+ },
+ {
+  "i": 8,
+  "char": "shampoo",
+  "text": "Cold weather and stress can make it worse.",
+  "start": 19.009,
+  "end": 21.628,
+  "file": "08_shampoo.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Cold",
+    "start": 19.009,
+    "end": 19.269
+   },
+   {
+    "w": "weather",
+    "start": 19.269,
+    "end": 19.509
+   },
+   {
+    "w": "and",
+    "start": 19.509,
+    "end": 19.909
+   },
+   {
+    "w": "stress",
+    "start": 19.909,
+    "end": 20.269
+   },
+   {
+    "w": "can",
+    "start": 20.269,
+    "end": 20.709
+   },
+   {
+    "w": "make",
+    "start": 20.709,
+    "end": 20.889
+   },
+   {
+    "w": "it",
+    "start": 20.889,
+    "end": 21.069
+   },
+   {
+    "w": "worse.",
+    "start": 21.069,
+    "end": 21.309
+   }
+  ]
+ },
+ {
+  "i": 9,
+  "char": "beanie",
+  "text": "Cold and stress?  So, January.",
+  "start": 21.928,
+  "end": 24.789,
+  "file": "09_beanie.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Cold",
+    "start": 21.928,
+    "end": 22.348
+   },
+   {
+    "w": "and",
+    "start": 22.348,
+    "end": 22.548
+   },
+   {
+    "w": "stress?",
+    "start": 22.548,
+    "end": 22.888
+   },
+   {
+    "w": "So,",
+    "start": 23.428,
+    "end": 23.808
+   },
+   {
+    "w": "January.",
+    "start": 24.108,
+    "end": 24.428
+   }
+  ]
+ },
+ {
+  "i": 10,
+  "char": "shampoo",
+  "text": "Try an anti-dandruff shampoo.",
+  "start": 25.239,
+  "end": 27.425,
+  "file": "10_shampoo.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Try",
+    "start": 25.239,
+    "end": 25.539
+   },
+   {
+    "w": "an",
+    "start": 25.539,
+    "end": 25.799
+   },
+   {
+    "w": "anti-dandruff",
+    "start": 25.799,
+    "end": 26.679
+   },
+   {
+    "w": "shampoo.",
+    "start": 26.679,
+    "end": 27.039
+   }
+  ]
+ },
+ {
+  "i": 11,
+  "char": "shower",
+  "text": "Lovely! And rinse!",
+  "start": 28.125,
+  "end": 30.256,
+  "file": "11_shower.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Lovely!",
+    "start": 28.125,
+    "end": 28.625
+   },
+   {
+    "w": "And",
+    "start": 28.625,
+    "end": 29.485
+   },
+   {
+    "w": "rinse!",
+    "start": 29.485,
+    "end": 29.765
+   }
+  ]
+ },
+ {
+  "i": 12,
+  "char": "shampoo",
+  "text": "Not yet! I need a few minutes.",
+  "start": 30.756,
+  "end": 33.064,
+  "file": "12_shampoo.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Not",
+    "start": 30.756,
+    "end": 30.936
+   },
+   {
+    "w": "yet!",
+    "start": 30.936,
+    "end": 31.136
+   },
+   {
+    "w": "I",
+    "start": 31.716,
+    "end": 31.816
+   },
+   {
+    "w": "need",
+    "start": 31.816,
+    "end": 31.996
+   },
+   {
+    "w": "a",
+    "start": 31.996,
+    "end": 32.156
+   },
+   {
+    "w": "few",
+    "start": 32.156,
+    "end": 32.316
+   },
+   {
+    "w": "minutes.",
+    "start": 32.316,
+    "end": 32.596
+   }
+  ]
+ },
+ {
+  "i": 13,
+  "char": "shower",
+  "text": "Minutes?  But I'm so good at rinsing!",
+  "start": 33.364,
+  "end": 35.975,
+  "file": "13_shower.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Minutes?",
+    "start": 33.364,
+    "end": 33.744
+   },
+   {
+    "w": "But",
+    "start": 34.124,
+    "end": 34.374
+   },
+   {
+    "w": "I'm",
+    "start": 34.374,
+    "end": 34.514
+   },
+   {
+    "w": "so",
+    "start": 34.514,
+    "end": 34.834
+   },
+   {
+    "w": "good",
+    "start": 34.834,
+    "end": 35.194
+   },
+   {
+    "w": "at",
+    "start": 35.194,
+    "end": 35.314
+   },
+   {
+    "w": "rinsing!",
+    "start": 35.314,
+    "end": 35.774
+   }
+  ]
+ },
+ {
+  "i": 14,
+  "char": "shampoo",
+  "text": "About five, but check the bottle.",
+  "start": 36.275,
+  "end": 38.297,
+  "file": "14_shampoo.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "About",
+    "start": 36.275,
+    "end": 36.515
+   },
+   {
+    "w": "five,",
+    "start": 36.515,
+    "end": 36.855
+   },
+   {
+    "w": "but",
+    "start": 36.855,
+    "end": 37.415
+   },
+   {
+    "w": "check",
+    "start": 37.415,
+    "end": 37.595
+   },
+   {
+    "w": "the",
+    "start": 37.595,
+    "end": 37.815
+   },
+   {
+    "w": "bottle.",
+    "start": 37.815,
+    "end": 38.115
+   }
+  ]
+ },
+ {
+  "i": 15,
+  "char": "flake",
+  "text": "There's a lot less of me now!",
+  "start": 39.697,
+  "end": 41.432,
+  "file": "15_flake.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "There's",
+    "start": 40.277,
+    "end": 40.497
+   },
+   {
+    "w": "a",
+    "start": 40.497,
+    "end": 40.577
+   },
+   {
+    "w": "lot",
+    "start": 40.577,
+    "end": 40.677
+   },
+   {
+    "w": "less",
+    "start": 40.677,
+    "end": 40.897
+   },
+   {
+    "w": "of",
+    "start": 40.897,
+    "end": 41.017
+   },
+   {
+    "w": "me",
+    "start": 41.017,
+    "end": 41.097
+   },
+   {
+    "w": "now!",
+    "start": 41.097,
+    "end": 41.317
+   }
+  ]
+ },
+ {
+  "i": 16,
+  "char": "shampoo",
+  "text": "Here are the dandruff rules.",
+  "start": 41.882,
+  "end": 43.434,
+  "file": "16_shampoo.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Here",
+    "start": 41.882,
+    "end": 42.122
+   },
+   {
+    "w": "are",
+    "start": 42.122,
+    "end": 42.322
+   },
+   {
+    "w": "the",
+    "start": 42.322,
+    "end": 42.482
+   },
+   {
+    "w": "dandruff",
+    "start": 42.482,
+    "end": 42.882
+   },
+   {
+    "w": "rules.",
+    "start": 42.882,
+    "end": 43.122
+   }
+  ]
+ },
+ {
+  "i": 17,
+  "char": "shampoo",
+  "text": "Use an anti-dandruff shampoo.",
+  "start": 43.734,
+  "end": 45.968,
+  "file": "17_shampoo.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Use",
+    "start": 43.734,
+    "end": 44.074
+   },
+   {
+    "w": "an",
+    "start": 44.074,
+    "end": 44.214
+   },
+   {
+    "w": "anti-dandruff",
+    "start": 44.214,
+    "end": 45.134
+   },
+   {
+    "w": "shampoo.",
+    "start": 45.134,
+    "end": 45.574
+   }
+  ]
+ },
+ {
+  "i": 18,
+  "char": "shampoo",
+  "text": "Leave it on as long as the label says.",
+  "start": 46.268,
+  "end": 48.278,
+  "file": "18_shampoo.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Leave",
+    "start": 46.268,
+    "end": 46.468
+   },
+   {
+    "w": "it",
+    "start": 46.468,
+    "end": 46.568
+   },
+   {
+    "w": "on",
+    "start": 46.568,
+    "end": 46.748
+   },
+   {
+    "w": "as",
+    "start": 46.748,
+    "end": 47.008
+   },
+   {
+    "w": "long",
+    "start": 47.008,
+    "end": 47.188
+   },
+   {
+    "w": "as",
+    "start": 47.188,
+    "end": 47.348
+   },
+   {
+    "w": "the",
+    "start": 47.348,
+    "end": 47.448
+   },
+   {
+    "w": "label",
+    "start": 47.448,
+    "end": 47.608
+   },
+   {
+    "w": "says.",
+    "start": 47.608,
+    "end": 47.988
+   }
+  ]
+ },
+ {
+  "i": 19,
+  "char": "shampoo",
+  "text": "Give it up to four weeks.",
+  "start": 48.578,
+  "end": 50.052,
+  "file": "19_shampoo.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Give",
+    "start": 48.578,
+    "end": 48.698
+   },
+   {
+    "w": "it",
+    "start": 48.698,
+    "end": 48.798
+   },
+   {
+    "w": "up",
+    "start": 48.798,
+    "end": 48.958
+   },
+   {
+    "w": "to",
+    "start": 48.958,
+    "end": 49.178
+   },
+   {
+    "w": "four",
+    "start": 49.178,
+    "end": 49.418
+   },
+   {
+    "w": "weeks.",
+    "start": 49.418,
+    "end": 49.678
+   }
+  ]
+ },
+ {
+  "i": 20,
+  "char": "shampoo",
+  "text": "Don't blame dirty hair.",
+  "start": 50.352,
+  "end": 51.844,
+  "file": "20_shampoo.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Don't",
+    "start": 50.352,
+    "end": 50.632
+   },
+   {
+    "w": "blame",
+    "start": 50.632,
+    "end": 50.812
+   },
+   {
+    "w": "dirty",
+    "start": 50.812,
+    "end": 51.192
+   },
+   {
+    "w": "hair.",
+    "start": 51.192,
+    "end": 51.652
+   }
+  ]
+ },
+ {
+  "i": 21,
+  "char": "shampoo",
+  "text": "Still flaky or very itchy? Ask a pharmacist or GP.",
+  "start": 52.144,
+  "end": 56.256,
+  "file": "21_shampoo.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Still",
+    "start": 52.144,
+    "end": 52.364
+   },
+   {
+    "w": "flaky",
+    "start": 52.364,
+    "end": 52.864
+   },
+   {
+    "w": "or",
+    "start": 52.864,
+    "end": 53.224
+   },
+   {
+    "w": "very",
+    "start": 53.224,
+    "end": 53.404
+   },
+   {
+    "w": "itchy?",
+    "start": 53.404,
+    "end": 53.964
+   },
+   {
+    "w": "Ask",
+    "start": 54.434,
+    "end": 54.614
+   },
+   {
+    "w": "a",
+    "start": 54.614,
+    "end": 54.774
+   },
+   {
+    "w": "pharmacist",
+    "start": 54.774,
+    "end": 55.294
+   },
+   {
+    "w": "or",
+    "start": 55.294,
+    "end": 55.594
+   },
+   {
+    "w": "GP.",
+    "start": 55.594,
+    "end": 55.814
+   }
+  ]
+ },
+ {
+  "i": 22,
+  "char": "shower",
+  "text": "So, can I rinse now?",
+  "start": 56.656,
+  "end": 57.882,
+  "file": "22_shower.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "So,",
+    "start": 56.656,
+    "end": 56.836
+   },
+   {
+    "w": "can",
+    "start": 57.036,
+    "end": 57.136
+   },
+   {
+    "w": "I",
+    "start": 57.136,
+    "end": 57.256
+   },
+   {
+    "w": "rinse",
+    "start": 57.256,
+    "end": 57.396
+   },
+   {
+    "w": "now?",
+    "start": 57.396,
+    "end": 57.676
+   }
+  ]
+ }
+]
