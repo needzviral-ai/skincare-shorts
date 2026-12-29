@@ -13,7 +13,7 @@ const GROUND = SURFACE_Y + 8;
 const flap = (t: number) => 0.5 + 0.5 * Math.sin(t * 16);
 const cosy = (t: number) => popIn(t, E.wrap, 0.55);
 /** cold = 1 at the start, thaws once the sock is on */
-const cold = (t: number) => 1 - 0.45 * ramp(t, E.itch, 0.5) - 0.55 * ramp(t, E.snug, 0.8);
+const cold = (t: number) => 1 - 0.78 * ramp(t, E.itch, 0.5) - 0.22 * ramp(t, E.snug, 0.8);
 const itchy = (t: number) => ramp(t, E.itch, 0.35) * (1 - 0.55 * ramp(t, E.snug, 0.6));
 
 const toePose = (t: number) => {
@@ -24,15 +24,15 @@ const toePose = (t: number) => {
   return { x, y: GROUND, fx: x, fy: GROUND - 166 * 0.74, s: 0.74 * p, rot: Math.sin(t * 1.9) * 1.5 - 9 * lean + 1.2 * shiver * Math.sin(t * 37), show: p > 0.02 };
 };
 const radPose = (t: number) => {
-  const x = lerp(lerp(-300, 196, easeOutBack(clamp((t - E.rad_in) / 0.65))), -340, ramp(t, E.rad_out, 0.45));
-  return { x, y: GROUND, fx: x, fy: GROUND - 184 * 0.72, s: 0.72, rot: 1.4 * Math.sin(t * 2), show: t > E.rad_in - 0.1 && t < E.rad_out + 0.6 };
+  const x = lerp(lerp(-300, 226, easeOutBack(clamp((t - E.rad_in) / 0.65))), -340, ramp(t, E.rad_out, 0.45));
+  return { x, y: GROUND, fx: x, fy: GROUND - 184 * 0.68, s: 0.68, rot: 1.4 * Math.sin(t * 2), show: t > E.rad_in - 0.1 && t < E.rad_out + 0.6 };
 };
 const hottiePose = (t: number) => {
-  const x = lerp(-280, 190, easeOutBack(clamp((t - E.hottie_in + 0.35) / 0.65)));
+  const x = lerp(-280, 212, easeOutBack(clamp((t - E.hottie_in + 0.35) / 0.65)));
   return { x, y: GROUND, fx: x, fy: GROUND - 188 * 0.7, s: 0.7, rot: 1.6 * Math.sin(t * 1.6) - 5 * window_(t, L.story.start, L.rules.start, 0.4), show: t > E.hottie_in - 0.4 };
 };
 const sockPose = (t: number) => {
-  const x = lerp(1360, 922, easeOutBack(clamp((t - E.sock_in) / 0.6)));
+  const x = lerp(1360, 896, easeOutBack(clamp((t - E.sock_in) / 0.6)));
   return { x, y: GROUND, fx: x, fy: GROUND - 222 * 0.7, s: 0.7, rot: 1.4 * Math.sin(t * 1.7), show: t > E.sock_in - 0.1 };
 };
 
@@ -139,7 +139,7 @@ export const Ep019Chilblains: React.FC = () => {
         const d = "M -20 1300 C 250 1240 400 1380 640 1300 S 1000 1250 1100 1320";
         return (
           <g>
-            <SnowWindow t={t} />
+            <g transform="translate(36 0)"><SnowWindow t={t} /></g>
             {wide > 0.02 && (
               <g>
                 <path d={d} stroke={OUTLINE} strokeWidth={26 + (w + 16) * wide} fill="none" />
@@ -156,10 +156,10 @@ export const Ep019Chilblains: React.FC = () => {
         const z = window_(t, L.duvet.start, L.rules.start, 0.3);
         return (
           <g>
-            {fast > 0.02 && <Sign x={745} y={310} k={fast} text="TOO FAST!" w={350} fill="#FFB199" size={60} />}
-            {chil > 0.02 && <Sign x={745} y={310} k={chil} text="CHILBLAINS" w={400} fill="#D9C2FF" size={62} />}
-            {itch > 0.02 && <Sign x={745} y={310} k={itch} text="ITCHY + SWOLLEN" w={490} fill="#FFC2CF" size={54} />}
-            {slow > 0.02 && <Sign x={745} y={310} k={slow} text="NICE AND SLOW" w={450} fill="#BDF2DA" size={54} />}
+            {fast > 0.02 && <Sign x={728} y={310} k={fast} text="TOO FAST!" w={350} fill="#FFB199" size={60} />}
+            {chil > 0.02 && <Sign x={728} y={310} k={chil} text="CHILBLAINS" w={400} fill="#D9C2FF" size={62} />}
+            {itch > 0.02 && <Sign x={728} y={310} k={itch} text="ITCHY + SWOLLEN" w={490} fill="#FFC2CF" size={54} />}
+            {slow > 0.02 && <Sign x={728} y={310} k={slow} text="NICE AND SLOW" w={450} fill="#BDF2DA" size={54} />}
             {z > 0.02 && [0, 1, 2].map((i) => {
               const q = (t * 0.6 + i / 3) % 1;
               return <path key={i} transform={`translate(${470 + i * 90 + 14 * Math.sin(t * 3 + i)} ${lerp(470, 330, q)}) scale(${0.7 + 0.5 * q})`} opacity={z * Math.sin(Math.PI * q)}
@@ -169,7 +169,7 @@ export const Ep019Chilblains: React.FC = () => {
         );
       }}
       clip={{
-        at: E.clipboard, title: "COLD TOE RULES", titleSize: 84, footer: "Not better in 2-3 weeks, or diabetic? See a GP.",
+        at: E.clipboard, title: "COLD TOE RULES", titleSize: 84, footer: "Diabetic or no better in 3 weeks? See a GP.",
         rules: [
           { good: true, text: "WARM UP SLOWLY", at: E.rule1 },
           { good: true, text: "WARM SOCKS, ROOMY SHOES", at: E.rule2 },
