@@ -1,0 +1,21 @@
+[
+ {"name": "toe_pop",   "sfx": "pop",         "line": "cold",    "anchor": "start", "offset": -0.3, "gain": 0.55},
+ {"name": "rad_in",    "sfx": "whoosh",      "line": "toasty",  "anchor": "start", "offset": -0.4, "gain": 0.5},
+ {"name": "lean",      "sfx": "pop_low",     "line": "toasty",  "anchor": "end",   "offset": -0.35, "gain": 0.35},
+ {"name": "sock_in",   "sfx": "whoosh",      "line": "stop",    "anchor": "start", "offset": -0.3, "gain": 0.5},
+ {"name": "stop",      "sfx": "buzzer",      "line": "stop",    "anchor": "start", "offset": 0.0, "gain": 0.2},
+ {"name": "toofast",   "sfx": "pop",         "line": "fast",    "anchor": "word", "word": "too", "offset": 0.0, "gain": 0.3},
+ {"name": "chil",      "sfx": "ding",        "line": "fast",    "anchor": "word", "word": "chilblains", "offset": 0.0, "gain": 0.3},
+ {"name": "itch",      "sfx": "pop_low",     "line": "patches", "anchor": "start", "offset": 0.05, "gain": 0.45},
+ {"name": "rad_out",   "sfx": "whoosh_down", "line": "patches", "anchor": "end",   "offset": -0.4, "gain": 0.4},
+ {"name": "hottie_in", "sfx": "splat",       "line": "cuddle",  "anchor": "start", "offset": -0.1, "gain": 0.35},
+ {"name": "noscratch", "sfx": "buzzer",      "line": "noscratch","anchor": "start", "offset": -0.05, "gain": 0.2},
+ {"name": "wrap",      "sfx": "whoosh_down", "line": "slowly",  "anchor": "end",   "offset": 0.1, "gain": 0.5},
+ {"name": "snug",      "sfx": "pop",         "line": "slowly",  "anchor": "end",   "offset": 0.55, "gain": 0.45},
+ {"name": "clipboard", "sfx": "whoosh",      "line": "rules",   "anchor": "start", "offset": -0.3, "gain": 0.55},
+ {"name": "rule1",     "sfx": "ding",        "line": "rule1",   "anchor": "start", "offset": 0.1, "gain": 0.4},
+ {"name": "rule2",     "sfx": "ding",        "line": "rule2",   "anchor": "start", "offset": 0.1, "gain": 0.4},
+ {"name": "rule3",     "sfx": "buzzer",      "line": "rule3",   "anchor": "start", "offset": 0.1, "gain": 0.3},
+ {"name": "rule4",     "sfx": "buzzer",      "line": "rule4",   "anchor": "start", "offset": 0.1, "gain": 0.3},
+ {"name": "peek",      "sfx": "pop",         "line": "outro",   "anchor": "start", "offset": 0.0, "gain": 0.3}
+]

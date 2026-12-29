@@ -102,6 +102,11 @@ CAST = {
     "beanie":     {"exaggeration": 0.45, "cfg": 0.45, "temperature": 0.8, "pitch": 0.0, "gain": 0.0},
     "shower":     {"exaggeration": 0.95, "cfg": 0.30, "temperature": 0.85, "pitch": 0.0, "gain": 1.0},
     "shampoo":    {"exaggeration": 0.45, "cfg": 0.50, "temperature": 0.75, "pitch": 0.0, "gain": 0.0},
+    # 019
+    "toe":        {"exaggeration": 0.80, "cfg": 0.35, "temperature": 0.85, "pitch": 0.0, "gain": 0.0},
+    "rad":        {"exaggeration": 0.95, "cfg": 0.30, "temperature": 0.85, "pitch": 0.0, "gain": 1.0},
+    "hottie":     {"exaggeration": 0.45, "cfg": 0.45, "temperature": 0.8, "pitch": 0.0, "gain": 0.0},
+    "sock":       {"exaggeration": 0.45, "cfg": 0.50, "temperature": 0.75, "pitch": 0.0, "gain": 0.0},
 }
 DEFAULT = {"exaggeration": 0.6, "cfg": 0.4, "temperature": 0.8, "pitch": 0.0, "gain": 0.0}
 GAP_MAX = {"none": 0.06, "comma": 0.18, "stop": 0.32}
