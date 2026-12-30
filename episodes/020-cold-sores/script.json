@@ -1,0 +1,23 @@
+{
+ "lines": [
+  {"id": "midnight", "char": "popper", "text": "It's nearly midnight! Everybody get ready to kiss!", "gap": 0.3},
+  {"id": "me", "char": "sore", "text": "Ooh, me first! [pause 0.4] I love meeting new people!", "gap": 0.25},
+  {"id": "stop", "char": "bud", "text": "Stop! No kissing. You're a cold sore.", "gap": 0.25},
+  {"id": "tiny", "char": "sore", "text": "So what? I'm only tiny!", "gap": 0.25},
+  {"id": "tingle", "char": "bud", "text": "You're contagious from the very first tingle.", "gap": 0.3},
+  {"id": "sip", "char": "flute", "text": "[sigh] And everyone's been sipping from me.", "gap": 0.25},
+  {"id": "share", "char": "bud", "text": "That's why we don't share drinks.", "gap": 0.25},
+  {"id": "friends", "char": "sore", "text": "[gasp] Then how will I make friends?", "gap": 0.3},
+  {"id": "wont", "char": "bud", "text": "You won't. [pause 0.5] That's the whole point.", "gap": 0.4},
+  {"id": "pop", "char": "popper", "text": "I could pop it! Popping is my whole job!", "gap": 0.25},
+  {"id": "hands", "char": "bud", "text": "No! Hands off. Dab on antiviral cream, and don't rub.", "gap": 1.0},
+  {"id": "cupcake", "char": "sore", "text": "[laugh] I look like a cupcake!", "gap": 0.4},
+  {"id": "rules", "char": "bud", "text": "Here are the cold sore rules.", "gap": 0.25},
+  {"id": "rule1", "char": "bud", "text": "Use the cream at the first tingle.", "gap": 0.25},
+  {"id": "rule2", "char": "bud", "text": "Wash your hands before and after.", "gap": 0.25},
+  {"id": "rule3", "char": "bud", "text": "Don't kiss anyone until it's healed, especially babies.", "gap": 0.25},
+  {"id": "rule4", "char": "bud", "text": "Don't share drinks or lip balm.", "gap": 0.25},
+  {"id": "gp", "char": "bud", "text": "Not healing after ten days? See a GP.", "gap": 0.35},
+  {"id": "outro", "char": "popper", "text": "Fine! Elbow bumps at midnight!", "gap": 0.7}
+ ]
+}
