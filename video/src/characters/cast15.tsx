@@ -27,15 +27,18 @@ export const Popper: React.FC<Base & { wave?: number; burst?: number }> = ({ x, 
         })}
       </g>
     )}
-    <Arm x0={-116} y0={-150} cx={-196} cy={-150} x1={-196} y1={-90 - 150 * wave} hand="#FFE9A8" />
-    <Arm x0={116} y0={-150} cx={200} cy={-150} x1={204} y1={-90 - 150 * wave} hand="#FFE9A8" />
-    <clipPath id="popbody"><path d="M -166 -322 L 166 -322 L 84 0 L -84 0 Z" /></clipPath>
-    <path d="M -166 -322 L 166 -322 L 84 0 L -84 0 Z" fill="#7A5CE0" />
+    <Arm x0={-98} y0={-150} cx={-190} cy={-150} x1={-196} y1={-90 - 150 * wave} hand="#FFE9A8" />
+    <Arm x0={98} y0={-150} cx={194} cy={-150} x1={204} y1={-90 - 150 * wave} hand="#FFE9A8" />
+    <path d="M 30 -14 C 74 -40 92 -6 122 -20" stroke={OUTLINE} strokeWidth={9} strokeLinecap="round" fill="none" />
+    <circle cx={138} cy={-22} r={16} fill="none" stroke={OUTLINE} strokeWidth={17} />
+    <circle cx={138} cy={-22} r={16} fill="none" stroke="#FF6F8E" strokeWidth={7} />
+    <clipPath id="popbody"><path d="M -166 -322 L 166 -322 L 50 0 L -50 0 Z" /></clipPath>
+    <path d="M -166 -322 L 166 -322 L 50 0 L -50 0 Z" fill="#7A5CE0" />
     <g clipPath="url(#popbody)">
       <path d="M -190 -20 L 190 -90 L 190 -40 L -190 30 Z" fill="#FFD84D" />
-      <path d="M 100 -340 L 180 -340 L 90 10 L 40 10 Z" fill="#5A3FBC" opacity={0.55} />
+      <path d="M 100 -340 L 180 -340 L 60 10 L 20 10 Z" fill="#5A3FBC" opacity={0.55} />
     </g>
-    <path d="M -166 -322 L 166 -322 L 84 0 L -84 0 Z" fill="none" stroke={OUTLINE} strokeWidth={10} strokeLinejoin="round" />
+    <path d="M -166 -322 L 166 -322 L 50 0 L -50 0 Z" fill="none" stroke={OUTLINE} strokeWidth={10} strokeLinejoin="round" />
     <rect x={-182} y={-352} width={364} height={50} rx={20} fill="#FFD84D" stroke={OUTLINE} strokeWidth={10} />
     {[-130, -65, 0, 65, 130].map((a) => <circle key={a} cx={a} cy={-327} r={9} fill="#FF6F8E" />)}
     <Face id="popper" y={-206} s={0.84} eyeGap={96} eyeRx={37} eyeRy={41} mouthY={70} mouthW={74} lidColor="#7A5CE0" teeth {...face} />

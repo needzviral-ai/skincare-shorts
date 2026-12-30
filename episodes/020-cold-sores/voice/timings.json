@@ -1,0 +1,856 @@
+[
+ {
+  "i": 0,
+  "char": "popper",
+  "text": "It's nearly midnight! Everybody get ready to kiss!",
+  "start": 0.25,
+  "end": 3.106,
+  "file": "00_popper.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "It's",
+    "start": 0.25,
+    "end": 0.45
+   },
+   {
+    "w": "nearly",
+    "start": 0.45,
+    "end": 0.59
+   },
+   {
+    "w": "midnight!",
+    "start": 0.59,
+    "end": 1.11
+   },
+   {
+    "w": "Everybody",
+    "start": 1.55,
+    "end": 1.77
+   },
+   {
+    "w": "get",
+    "start": 1.77,
+    "end": 2.07
+   },
+   {
+    "w": "ready",
+    "start": 2.07,
+    "end": 2.23
+   },
+   {
+    "w": "to",
+    "start": 2.23,
+    "end": 2.43
+   },
+   {
+    "w": "kiss!",
+    "start": 2.43,
+    "end": 2.65
+   }
+  ]
+ },
+ {
+  "i": 1,
+  "char": "sore",
+  "text": "Ooh, me first!  I love meeting new people!",
+  "start": 3.406,
+  "end": 6.847,
+  "file": "01_sore.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Ooh,",
+    "start": 3.406,
+    "end": 3.826
+   },
+   {
+    "w": "me",
+    "start": 4.046,
+    "end": 4.106
+   },
+   {
+    "w": "first!",
+    "start": 4.106,
+    "end": 4.506
+   },
+   {
+    "w": "I",
+    "start": 5.296,
+    "end": 5.376
+   },
+   {
+    "w": "love",
+    "start": 5.376,
+    "end": 5.696
+   },
+   {
+    "w": "meeting",
+    "start": 5.696,
+    "end": 6.016
+   },
+   {
+    "w": "new",
+    "start": 6.016,
+    "end": 6.276
+   },
+   {
+    "w": "people!",
+    "start": 6.276,
+    "end": 6.556
+   }
+  ]
+ },
+ {
+  "i": 2,
+  "char": "bud",
+  "text": "Stop! No kissing. You're a cold sore.",
+  "start": 7.097,
+  "end": 9.701,
+  "file": "02_bud.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Stop!",
+    "start": 7.097,
+    "end": 7.437
+   },
+   {
+    "w": "No",
+    "start": 7.817,
+    "end": 8.057
+   },
+   {
+    "w": "kissing.",
+    "start": 8.057,
+    "end": 8.397
+   },
+   {
+    "w": "You're",
+    "start": 8.837,
+    "end": 8.957
+   },
+   {
+    "w": "a",
+    "start": 8.957,
+    "end": 9.017
+   },
+   {
+    "w": "cold",
+    "start": 9.017,
+    "end": 9.217
+   },
+   {
+    "w": "sore.",
+    "start": 9.217,
+    "end": 9.517
+   }
+  ]
+ },
+ {
+  "i": 3,
+  "char": "sore",
+  "text": "So what? I'm only tiny!",
+  "start": 9.951,
+  "end": 11.483,
+  "file": "03_sore.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "So",
+    "start": 9.951,
+    "end": 10.111
+   },
+   {
+    "w": "what?",
+    "start": 10.111,
+    "end": 10.331
+   },
+   {
+    "w": "I'm",
+    "start": 10.611,
+    "end": 10.731
+   },
+   {
+    "w": "only",
+    "start": 10.731,
+    "end": 10.851
+   },
+   {
+    "w": "tiny!",
+    "start": 10.851,
+    "end": 11.111
+   }
+  ]
+ },
+ {
+  "i": 4,
+  "char": "bud",
+  "text": "You're contagious from the very first tingle.",
+  "start": 11.733,
+  "end": 13.958,
+  "file": "04_bud.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "You're",
+    "start": 11.733,
+    "end": 11.913
+   },
+   {
+    "w": "contagious",
+    "start": 11.913,
+    "end": 12.233
+   },
+   {
+    "w": "from",
+    "start": 12.233,
+    "end": 12.793
+   },
+   {
+    "w": "the",
+    "start": 12.793,
+    "end": 12.913
+   },
+   {
+    "w": "very",
+    "start": 12.913,
+    "end": 13.113
+   },
+   {
+    "w": "first",
+    "start": 13.113,
+    "end": 13.373
+   },
+   {
+    "w": "tingle.",
+    "start": 13.373,
+    "end": 13.753
+   }
+  ]
+ },
+ {
+  "i": 5,
+  "char": "flute",
+  "text": "And everyone's been sipping from me.",
+  "start": 14.258,
+  "end": 16.372,
+  "file": "05_flute.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "And",
+    "start": 14.258,
+    "end": 14.938
+   },
+   {
+    "w": "everyone's",
+    "start": 14.938,
+    "end": 15.418
+   },
+   {
+    "w": "been",
+    "start": 15.418,
+    "end": 15.518
+   },
+   {
+    "w": "sipping",
+    "start": 15.518,
+    "end": 15.838
+   },
+   {
+    "w": "from",
+    "start": 15.838,
+    "end": 16.118
+   },
+   {
+    "w": "me.",
+    "start": 16.118,
+    "end": 16.338
+   }
+  ]
+ },
+ {
+  "i": 6,
+  "char": "bud",
+  "text": "That's why we don't share drinks.",
+  "start": 16.622,
+  "end": 18.433,
+  "file": "06_bud.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "That's",
+    "start": 16.622,
+    "end": 16.862
+   },
+   {
+    "w": "why",
+    "start": 16.862,
+    "end": 17.022
+   },
+   {
+    "w": "we",
+    "start": 17.022,
+    "end": 17.362
+   },
+   {
+    "w": "don't",
+    "start": 17.362,
+    "end": 17.602
+   },
+   {
+    "w": "share",
+    "start": 17.602,
+    "end": 17.782
+   },
+   {
+    "w": "drinks.",
+    "start": 17.782,
+    "end": 18.042
+   }
+  ]
+ },
+ {
+  "i": 7,
+  "char": "sore",
+  "text": "Then how will I make friends?",
+  "start": 18.683,
+  "end": 20.162,
+  "file": "07_sore.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Then",
+    "start": 18.683,
+    "end": 18.803
+   },
+   {
+    "w": "how",
+    "start": 18.803,
+    "end": 18.983
+   },
+   {
+    "w": "will",
+    "start": 18.983,
+    "end": 19.123
+   },
+   {
+    "w": "I",
+    "start": 19.123,
+    "end": 19.263
+   },
+   {
+    "w": "make",
+    "start": 19.263,
+    "end": 19.403
+   },
+   {
+    "w": "friends?",
+    "start": 19.403,
+    "end": 19.743
+   }
+  ]
+ },
+ {
+  "i": 8,
+  "char": "bud",
+  "text": "You won't.  That's the whole point.",
+  "start": 20.462,
+  "end": 22.659,
+  "file": "08_bud.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "You",
+    "start": 20.462,
+    "end": 20.622
+   },
+   {
+    "w": "won't.",
+    "start": 20.622,
+    "end": 21.042
+   },
+   {
+    "w": "That's",
+    "start": 21.632,
+    "end": 21.792
+   },
+   {
+    "w": "the",
+    "start": 21.792,
+    "end": 21.872
+   },
+   {
+    "w": "whole",
+    "start": 21.872,
+    "end": 22.012
+   },
+   {
+    "w": "point.",
+    "start": 22.012,
+    "end": 22.332
+   }
+  ]
+ },
+ {
+  "i": 9,
+  "char": "popper",
+  "text": "I could pop it! Popping is my whole job!",
+  "start": 23.059,
+  "end": 25.288,
+  "file": "09_popper.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "I",
+    "start": 23.059,
+    "end": 23.159
+   },
+   {
+    "w": "could",
+    "start": 23.159,
+    "end": 23.279
+   },
+   {
+    "w": "pop",
+    "start": 23.279,
+    "end": 23.479
+   },
+   {
+    "w": "it!",
+    "start": 23.479,
+    "end": 23.679
+   },
+   {
+    "w": "Popping",
+    "start": 23.919,
+    "end": 24.119
+   },
+   {
+    "w": "is",
+    "start": 24.119,
+    "end": 24.399
+   },
+   {
+    "w": "my",
+    "start": 24.399,
+    "end": 24.519
+   },
+   {
+    "w": "whole",
+    "start": 24.519,
+    "end": 24.719
+   },
+   {
+    "w": "job!",
+    "start": 24.719,
+    "end": 25.039
+   }
+  ]
+ },
+ {
+  "i": 10,
+  "char": "bud",
+  "text": "No! Hands off. Dab on antiviral cream, and don't rub.",
+  "start": 25.538,
+  "end": 29.37,
+  "file": "10_bud.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "No!",
+    "start": 25.538,
+    "end": 25.798
+   },
+   {
+    "w": "Hands",
+    "start": 26.288,
+    "end": 26.458
+   },
+   {
+    "w": "off.",
+    "start": 26.458,
+    "end": 26.778
+   },
+   {
+    "w": "Dab",
+    "start": 27.158,
+    "end": 27.278
+   },
+   {
+    "w": "on",
+    "start": 27.278,
+    "end": 27.438
+   },
+   {
+    "w": "antiviral",
+    "start": 27.438,
+    "end": 27.998
+   },
+   {
+    "w": "cream,",
+    "start": 27.998,
+    "end": 28.358
+   },
+   {
+    "w": "and",
+    "start": 28.358,
+    "end": 28.698
+   },
+   {
+    "w": "don't",
+    "start": 28.698,
+    "end": 29.038
+   },
+   {
+    "w": "rub.",
+    "start": 29.038,
+    "end": 29.178
+   }
+  ]
+ },
+ {
+  "i": 11,
+  "char": "sore",
+  "text": "I look like a cupcake!",
+  "start": 30.37,
+  "end": 32.454,
+  "file": "11_sore.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "I",
+    "start": 30.37,
+    "end": 30.61
+   },
+   {
+    "w": "look",
+    "start": 30.61,
+    "end": 31.33
+   },
+   {
+    "w": "like",
+    "start": 31.33,
+    "end": 31.55
+   },
+   {
+    "w": "a",
+    "start": 31.55,
+    "end": 31.67
+   },
+   {
+    "w": "cupcake!",
+    "start": 31.67,
+    "end": 32.19
+   }
+  ]
+ },
+ {
+  "i": 12,
+  "char": "bud",
+  "text": "Here are the cold sore rules.",
+  "start": 32.854,
+  "end": 34.547,
+  "file": "12_bud.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Here",
+    "start": 32.854,
+    "end": 33.114
+   },
+   {
+    "w": "are",
+    "start": 33.114,
+    "end": 33.334
+   },
+   {
+    "w": "the",
+    "start": 33.334,
+    "end": 33.434
+   },
+   {
+    "w": "cold",
+    "start": 33.434,
+    "end": 33.654
+   },
+   {
+    "w": "sore",
+    "start": 33.654,
+    "end": 33.934
+   },
+   {
+    "w": "rules.",
+    "start": 33.934,
+    "end": 34.294
+   }
+  ]
+ },
+ {
+  "i": 13,
+  "char": "bud",
+  "text": "Use the cream at the first tingle.",
+  "start": 34.797,
+  "end": 36.974,
+  "file": "13_bud.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Use",
+    "start": 34.797,
+    "end": 35.057
+   },
+   {
+    "w": "the",
+    "start": 35.057,
+    "end": 35.197
+   },
+   {
+    "w": "cream",
+    "start": 35.197,
+    "end": 35.437
+   },
+   {
+    "w": "at",
+    "start": 35.437,
+    "end": 35.897
+   },
+   {
+    "w": "the",
+    "start": 35.897,
+    "end": 36.017
+   },
+   {
+    "w": "first",
+    "start": 36.017,
+    "end": 36.297
+   },
+   {
+    "w": "tingle.",
+    "start": 36.297,
+    "end": 36.717
+   }
+  ]
+ },
+ {
+  "i": 14,
+  "char": "bud",
+  "text": "Wash your hands before and after.",
+  "start": 37.224,
+  "end": 39.158,
+  "file": "14_bud.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Wash",
+    "start": 37.224,
+    "end": 37.424
+   },
+   {
+    "w": "your",
+    "start": 37.424,
+    "end": 37.624
+   },
+   {
+    "w": "hands",
+    "start": 37.624,
+    "end": 37.864
+   },
+   {
+    "w": "before",
+    "start": 37.864,
+    "end": 38.264
+   },
+   {
+    "w": "and",
+    "start": 38.264,
+    "end": 38.584
+   },
+   {
+    "w": "after.",
+    "start": 38.584,
+    "end": 38.944
+   }
+  ]
+ },
+ {
+  "i": 15,
+  "char": "bud",
+  "text": "Don't kiss anyone until it's healed, especially babies.",
+  "start": 39.408,
+  "end": 42.626,
+  "file": "15_bud.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Don't",
+    "start": 39.408,
+    "end": 39.648
+   },
+   {
+    "w": "kiss",
+    "start": 39.648,
+    "end": 39.768
+   },
+   {
+    "w": "anyone",
+    "start": 39.768,
+    "end": 40.168
+   },
+   {
+    "w": "until",
+    "start": 40.168,
+    "end": 40.688
+   },
+   {
+    "w": "it's",
+    "start": 40.688,
+    "end": 40.888
+   },
+   {
+    "w": "healed,",
+    "start": 40.888,
+    "end": 41.148
+   },
+   {
+    "w": "especially",
+    "start": 41.428,
+    "end": 41.768
+   },
+   {
+    "w": "babies.",
+    "start": 41.768,
+    "end": 42.268
+   }
+  ]
+ },
+ {
+  "i": 16,
+  "char": "bud",
+  "text": "Don't share drinks or lip balm.",
+  "start": 42.876,
+  "end": 44.505,
+  "file": "16_bud.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Don't",
+    "start": 42.876,
+    "end": 43.136
+   },
+   {
+    "w": "share",
+    "start": 43.136,
+    "end": 43.296
+   },
+   {
+    "w": "drinks",
+    "start": 43.296,
+    "end": 43.596
+   },
+   {
+    "w": "or",
+    "start": 43.596,
+    "end": 43.876
+   },
+   {
+    "w": "lip",
+    "start": 43.876,
+    "end": 44.016
+   },
+   {
+    "w": "balm.",
+    "start": 44.016,
+    "end": 44.416
+   }
+  ]
+ },
+ {
+  "i": 17,
+  "char": "bud",
+  "text": "Not healing after ten days? See a GP.",
+  "start": 44.755,
+  "end": 47.621,
+  "file": "17_bud.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Not",
+    "start": 44.755,
+    "end": 44.935
+   },
+   {
+    "w": "healing",
+    "start": 44.935,
+    "end": 45.175
+   },
+   {
+    "w": "after",
+    "start": 45.175,
+    "end": 45.475
+   },
+   {
+    "w": "ten",
+    "start": 45.475,
+    "end": 45.795
+   },
+   {
+    "w": "days?",
+    "start": 45.795,
+    "end": 46.095
+   },
+   {
+    "w": "See",
+    "start": 46.705,
+    "end": 46.905
+   },
+   {
+    "w": "a",
+    "start": 46.905,
+    "end": 47.065
+   },
+   {
+    "w": "GP.",
+    "start": 47.065,
+    "end": 47.245
+   }
+  ]
+ },
+ {
+  "i": 18,
+  "char": "popper",
+  "text": "Fine! Elbow bumps at midnight!",
+  "start": 47.971,
+  "end": 49.846,
+  "file": "18_popper.wav",
+  "match": 1.0,
+  "words": [
+   {
+    "w": "Fine!",
+    "start": 47.971,
+    "end": 48.331
+   },
+   {
+    "w": "Elbow",
+    "start": 48.551,
+    "end": 48.671
+   },
+   {
+    "w": "bumps",
+    "start": 48.671,
+    "end": 49.051
+   },
+   {
+    "w": "at",
+    "start": 49.051,
+    "end": 49.251
+   },
+   {
+    "w": "midnight!",
+    "start": 49.251,
+    "end": 49.471
+   }
+  ]
+ }
+]
