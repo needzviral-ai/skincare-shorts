@@ -12,7 +12,7 @@ const L = Object.fromEntries(tl.lines.map((l) => [l.id, l]));
 const GROUND = SURFACE_Y + 8;
 const SHELF = 452;
 const flap = (t: number) => 0.5 + 0.5 * Math.sin(t * 16);
-const HX = 214;
+const HX = 240;
 
 const hoopPose = (t: number) => {
   const out = ramp(t, E.hoop_out, 0.6);
@@ -26,7 +26,7 @@ const lobePose = (t: number) => {
   return { x: 556, y: GROUND, fx: 556, fy: GROUND - 190 * 0.72, s: 0.72 * p, rot: 1.4 * Math.sin(t * 1.9) + 2.4 * itch * Math.sin(t * 30), show: p > 0.02 };
 };
 const titanPose = (t: number) => {
-  const x = lerp(1380, 888, easeOutBack(clamp((t - E.titan_in) / 0.6)));
+  const x = lerp(1380, 872, easeOutBack(clamp((t - E.titan_in) / 0.6)));
   return { x, y: GROUND, fx: x, fy: GROUND - 318 * 0.76, s: 0.76, rot: 1.4 * Math.sin(t * 1.7), show: t > E.titan_in - 0.1 };
 };
 const varnishPose = (t: number) => {
@@ -46,15 +46,15 @@ const Twinkle: React.FC<{ x: number; y: number; s: number; fill?: string }> = ({
 );
 
 /** Little flakes that burst out and fall: gold plating or varnish. */
-const Flakes: React.FC<{ t: number; at: number; x: number; y: number; n: number; fill: string; drop?: number }> = ({ t, at, x, y, n, fill, drop = 300 }) => {
+const Flakes: React.FC<{ t: number; at: number; x: number; y: number; n: number; fill: string; drop?: number; spread?: number; inner?: number }> = ({ t, at, x, y, n, fill, drop = 300, spread = 150, inner = 0 }) => {
   const q = (t - at) / 1.1;
   if (q <= 0 || q >= 1) return null;
   return (
     <g opacity={Math.min(1, (1 - q) * 4)}>
       {Array.from({ length: n }).map((_, i) => {
-        const a = (i / (n - 1) - 0.5) * 2;
+        const u = (i / (n - 1) - 0.5) * 2, a = (u < 0 ? -1 : 1) * (inner + (1 - inner) * Math.abs(u));
         return <path key={i} d="M -15 -7 L 3 -14 L 16 -2 L 6 13 L -11 9 Z" fill={fill} stroke={OUTLINE} strokeWidth={5} strokeLinejoin="round"
-          transform={`translate(${x + a * 150 * Math.sqrt(q)} ${y - 110 * Math.sin(Math.PI * Math.min(1, q * 1.5)) * (0.6 + 0.4 * ((i * 7) % 3)) + drop * q * q}) rotate(${i * 50 + q * 400})`} />;
+          transform={`translate(${x + a * spread * Math.sqrt(Math.min(1, 0.35 + q))} ${y - 110 * Math.sin(Math.PI * Math.min(1, q * 1.5)) * (0.6 + 0.4 * ((i * 7) % 3)) + drop * q * q}) rotate(${i * 50 + q * 400})`} />;
       })}
     </g>
   );
@@ -148,13 +148,13 @@ export const Ep021ItchyEarrings: React.FC = () => {
             {Math.max(tw, sk) > 0.02 && [[60, 560], [330, 520], [84, 790], [196, 470], [350, 700]].map(([x, y], i) => (
               <Twinkle key={i} x={x} y={y} s={Math.max(tw, sk) * (0.55 + 0.45 * Math.sin(t * 9 + i * 1.7))} />
             ))}
-            {itch > 0.02 && [-1, 1].map((sg) => [0, 1].map((i) => {
-              const j = 7 * Math.sin(t * 36 + i * 2), d = `M ${556 + sg * (172 + i * 44) + j} ${520 + i * 24} q ${sg * 22} 18 0 36 q ${-sg * 22} 18 0 36 q ${sg * 22} 18 0 36`;
+            {itch > 0.02 && [-1, 1].map((sg) => (sg > 0 ? [0] : [0, 1]).map((i) => {
+              const j = 7 * Math.sin(t * 36 + i * 2), d = `M ${556 + sg * (168 + i * 44) + j} ${520 + i * 24} q ${sg * 22} 18 0 36 q ${-sg * 22} 18 0 36 q ${sg * 22} 18 0 36`;
               return <g key={`${sg}${i}`} opacity={itch}><path d={d} stroke={OUTLINE} strokeWidth={24} strokeLinecap="round" fill="none" /><path d={d} stroke="#FF5A5F" strokeWidth={12} strokeLinecap="round" fill="none" /></g>;
             }))}
-            <Flakes t={t} at={E.peel} x={290} y={760} n={7} fill="#FFD84D" drop={200} />
-            <Flakes t={t} at={E.chip1} x={HX} y={690} n={9} fill="#EAFBFF" />
-            <Flakes t={t} at={E.chip2} x={232} y={240} n={8} fill="#E0559A" />
+            <Flakes t={t} at={E.peel} x={362} y={770} n={6} fill="#FFD84D" drop={50} spread={78} />
+            <Flakes t={t} at={E.chip1} x={HX} y={690} n={8} fill="#EAFBFF" spread={165} inner={0.75} />
+            <Flakes t={t} at={E.chip2} x={232} y={240} n={8} fill="#E0559A" spread={150} inner={0.75} />
             {nick > 0.02 && <Sign x={720} y={300} k={nick} text="NICKEL ALLERGY?" w={500} fill="#D6E2EE" size={56} />}
             {pl > 0.02 && <Sign x={720} y={300} k={pl} text="GOLD PLATED" w={420} fill="#FFE58A" size={60} />}
             {yr > 0.02 && <Sign x={720} y={300} k={yr} text="EVEN AFTER YEARS" w={520} fill="#FFC2B0" size={54} />}
@@ -164,7 +164,7 @@ export const Ep021ItchyEarrings: React.FC = () => {
         );
       }}
       clip={{
-        at: E.clipboard, title: "ITCHY EARRING RULES", titleSize: 66, footer: "Rash not clearing up? Ask a pharmacist or GP.",
+        at: E.clipboard, title: "ITCHY EARRING RULES", titleSize: 66, footer: "Not clearing up? Ask a pharmacist or GP.",
         rules: [
           { good: true, text: "ITCHY? TAKE THEM OUT", at: E.rule1 },
           { good: true, text: "NICKEL-FREE METALS", at: E.rule2 },
