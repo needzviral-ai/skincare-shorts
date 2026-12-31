@@ -1,0 +1,25 @@
+{
+ "lines": [
+  {"id": "hello", "char": "hoop", "text": "Hello, gorgeous! I'm your sparkly new earring!", "gap": 0.3},
+  {"id": "itchy", "char": "lobe", "text": "Ooh, so shiny! [pause 0.5] Why am I so itchy?", "gap": 0.25},
+  {"id": "sparkle", "char": "hoop", "text": "That's just my sparkle sinking in!", "gap": 0.25},
+  {"id": "nickel", "char": "titan", "text": "Or it could be a nickel allergy.", "gap": 0.3},
+  {"id": "gold", "char": "hoop", "text": "[gasp] How dare you? I'm gold!", "gap": 0.25},
+  {"id": "plated", "char": "titan", "text": "You're gold plated. There can be nickel underneath.", "gap": 0.3},
+  {"id": "sale", "char": "hoop", "text": "[sigh] I was in the sale.", "gap": 0.35},
+  {"id": "years", "char": "lobe", "text": "But I've worn earrings for years!", "gap": 0.25},
+  {"id": "anytime", "char": "titan", "text": "It can start even after years of wearing them.", "gap": 0.3},
+  {"id": "paint", "char": "varnish", "text": "Just paint him with clear nail varnish. Problem solved.", "gap": 0.25},
+  {"id": "chip", "char": "titan", "text": "Varnish soon chips off.", "gap": 0.3},
+  {"id": "true", "char": "varnish", "text": "It's true. [pause 0.5] I'm chipping right now.", "gap": 0.35},
+  {"id": "out", "char": "titan", "text": "Take him out, and give your skin a break.", "gap": 0.9},
+  {"id": "relief", "char": "lobe", "text": "[sigh] Oh, that's such a relief!", "gap": 0.4},
+  {"id": "rules", "char": "titan", "text": "Here are the itchy earring rules.", "gap": 0.25},
+  {"id": "rule1", "char": "titan", "text": "If they itch, take them out.", "gap": 0.25},
+  {"id": "rule2", "char": "titan", "text": "Pick nickel free metals, like titanium.", "gap": 0.25},
+  {"id": "rule3", "char": "titan", "text": "Don't rely on gold plating, because it wears off.", "gap": 0.25},
+  {"id": "rule4", "char": "titan", "text": "Check your watch and belt buckle too.", "gap": 0.25},
+  {"id": "gp", "char": "titan", "text": "Rash not clearing up? Ask a pharmacist or GP.", "gap": 0.35},
+  {"id": "outro", "char": "hoop", "text": "Fine! I'll go and live on the Christmas tree!", "gap": 0.7}
+ ]
+}
