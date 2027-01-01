@@ -15,7 +15,7 @@ const flap = (t: number) => 0.5 + 0.5 * Math.sin(t * 16);
 
 const fungusPose = (t: number) => {
   const out = ramp(t, E.fungus_out, 0.6);
-  const x = lerp(lerp(-300, 212, easeOutBack(clamp((t - E.fungus_in) / 0.5))), -420, out);
+  const x = lerp(lerp(-300, 226, easeOutBack(clamp((t - E.fungus_in) / 0.5))), -420, out);
   const hop = window_(t, E.hop, L.best.end, 0.15) * Math.abs(Math.sin((t - E.hop) * 9)) * 42 + window_(t, L.party.start, L.party.end, 0.2) * Math.abs(Math.sin(t * 7)) * 22;
   const s = 0.76 * (1 - 0.18 * ramp(t, E.gasp, 0.4));
   const y = GROUND - hop - 60 * Math.sin(Math.PI * out);
@@ -155,7 +155,7 @@ export const Ep022AthletesFoot: React.FC = () => {
         return (
           <g>
             {itch > 0.02 && [-1, 1].map((sg) => {
-              const j = 7 * Math.sin(t * 36 + sg), d = `M ${556 + sg * 176 + j} ${500} q ${sg * 22} 18 0 36 q ${-sg * 22} 18 0 36 q ${sg * 22} 18 0 36`;
+              const j = 7 * Math.sin(t * 36 + sg), d = `M ${556 + sg * 58 + j} ${412} q ${sg * 22} 18 0 36 q ${-sg * 22} 18 0 36 q ${sg * 22} 18 0 36`;
               return <g key={sg} opacity={itch}><path d={d} stroke={OUTLINE} strokeWidth={24} strokeLinecap="round" fill="none" /><path d={d} stroke="#FF5A5F" strokeWidth={12} strokeLinecap="round" fill="none" /></g>;
             })}
             <Spores k={window_(t, E.spread, L.tour.end, 0.3)} t={t} x={f.x} y={f.y - 190} />
@@ -184,7 +184,7 @@ export const Ep022AthletesFoot: React.FC = () => {
         ),
         peek: {
           at: E.peek, draw: (t, frame, x) => (
-            <Trainer x={880 + (x - 985) * 1.9} y={1400} s={0.66} rot={-5 + 2 * Math.sin(t * 3)} t={t} stink={0.9} wave={0.4 * flap(t * 0.5)} squash={1 + 0.06 * mouthAt(tl, frame, "trainer")}
+            <Trainer x={896 + (x - 985) * 1.9} y={1520} s={0.66} rot={-5 + 2 * Math.sin(t * 3)} t={t} stink={0} wave={0.4 * flap(t * 0.5)} squash={1 + 0.06 * mouthAt(tl, frame, "trainer")}
               face={{ lid: 0.42, brow: -0.7, browLift: 5, smile: 0.1, pupil: 1.05, blink: blinkAt(frame, "trainer"), mouth: mouthAt(tl, frame, "trainer"), lookX: -0.3, lookY: 0.1 }} />
           ),
         },
