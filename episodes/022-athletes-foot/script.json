@@ -1,0 +1,26 @@
+{
+ "lines": [
+  {"id": "hello", "char": "fungus", "text": "New year, new me! I've joined the gym!", "gap": 0.28},
+  {"id": "itchy", "char": "pinky", "text": "Aww, you're cute! [pause 0.5] Why am I so itchy?", "gap": 0.25},
+  {"id": "reveal", "char": "flop", "text": "Because that's athlete's foot. He's a fungus.", "gap": 0.28},
+  {"id": "party", "char": "fungus", "text": "[laugh] And I'm great at parties!", "gap": 0.25},
+  {"id": "athlete", "char": "pinky", "text": "But I'm not even an athlete!", "gap": 0.28},
+  {"id": "damp", "char": "flop", "text": "He doesn't mind. He just loves warm, damp places.", "gap": 0.35},
+  {"id": "me", "char": "trainer", "text": "[sigh] So basically, me.", "gap": 0.35},
+  {"id": "how", "char": "pinky", "text": "How did he even get here?", "gap": 0.25},
+  {"id": "barefoot", "char": "flop", "text": "You probably walked barefoot in the changing room.", "gap": 0.25},
+  {"id": "best", "char": "fungus", "text": "Best day of my life!", "gap": 0.28},
+  {"id": "scratch", "char": "pinky", "text": "Can I just scratch him off?", "gap": 0.22},
+  {"id": "spread", "char": "flop", "text": "No! Scratching can spread him to other places.", "gap": 0.25},
+  {"id": "tour", "char": "fungus", "text": "Ooh, I'd love a world tour!", "gap": 0.28},
+  {"id": "cream", "char": "flop", "text": "Ask a pharmacist for an antifungal cream, and keep your toes dry.", "gap": 0.3},
+  {"id": "dry", "char": "fungus", "text": "[gasp] Dry? That's my worst nightmare!", "gap": 0.75},
+  {"id": "rules", "char": "flop", "text": "Here are the rules for happy toes.", "gap": 0.25},
+  {"id": "rule1", "char": "flop", "text": "Wear flip-flops in changing rooms.", "gap": 0.25},
+  {"id": "rule2", "char": "flop", "text": "Gently dry between your toes.", "gap": 0.25},
+  {"id": "rule3", "char": "flop", "text": "Put on clean socks every day.", "gap": 0.25},
+  {"id": "rule4", "char": "flop", "text": "Don't share your towel.", "gap": 0.25},
+  {"id": "gp", "char": "flop", "text": "Not clearing up? Ask a pharmacist or GP.", "gap": 0.35},
+  {"id": "outro", "char": "trainer", "text": "And please, [pause 0.5] let me dry out too.", "gap": 0.7}
+ ]
+}

@@ -20,6 +20,7 @@ import { Ep018Dandruff, tl as tl018 } from "./episodes/Ep018Dandruff";
 import { Ep019Chilblains, tl as tl019 } from "./episodes/Ep019Chilblains";
 import { Ep020ColdSores, tl as tl020 } from "./episodes/Ep020ColdSores";
 import { Ep021ItchyEarrings, tl as tl021 } from "./episodes/Ep021ItchyEarrings";
+import { Ep022AthletesFoot, tl as tl022 } from "./episodes/Ep022AthletesFoot";
 
 export const RemotionRoot: React.FC = () => (
   <>
@@ -64,6 +65,8 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="Ep020-ColdSores" component={Ep020ColdSores} durationInFrames={tl020.durationInFrames}
       fps={30} width={1080} height={1920} />
     <Composition id="Ep021-ItchyEarrings" component={Ep021ItchyEarrings} durationInFrames={tl021.durationInFrames}
+      fps={30} width={1080} height={1920} />
+    <Composition id="Ep022-AthletesFoot" component={Ep022AthletesFoot} durationInFrames={tl022.durationInFrames}
       fps={30} width={1080} height={1920} />
   </>
 );
